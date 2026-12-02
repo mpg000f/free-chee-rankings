@@ -5,7 +5,6 @@ import json
 import math
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
-from zoneinfo import ZoneInfo
 
 from build_engagement_data import REG_SEASON_LAST_WEEK
 from optimize_playoff_lineups import attach_optimized_projections, nfl_kickoffs
@@ -92,7 +91,9 @@ def main():
     ):
         print("No regular-season NFL game window.")
         return
-    refresh_titles = args.weekly_board and now.astimezone(ZoneInfo("America/New_York")).weekday() == 1
+    # Rebuild the title board on every daily pass, not just Tuesdays: an injury
+    # designation that lands mid-week otherwise sits in the posted odds for six days.
+    refresh_titles = args.weekly_board
     feed = read_json(ROOT / "docs/data/matchups_all.json")
     schedule = {
         group: [game for game in feed[group] if str(game["season"]) == season
