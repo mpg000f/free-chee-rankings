@@ -3092,16 +3092,16 @@ week,team_key,player_key,player_name,display_position,points
 13,470.l.165433.t.16,470.p.33423,Javonte Williams,RB,0.0
 13,470.l.165433.t.16,470.p.33966,Chris Olave,WR,0.0
 13,470.l.165433.t.16,470.p.33963,Drake London,WR,0.0
-13,470.l.165433.t.16,470.p.31056,Mark Andrews,TE,0.0
+13,470.l.165433.t.16,470.p.42691,Sam Roush,TE,0.0
 13,470.l.165433.t.16,470.p.40962,Blake Corum,RB,0.0
 13,470.l.165433.t.16,470.p.34320,Jordan Mason,RB,0.0
+13,470.l.165433.t.16,470.p.31056,Mark Andrews,TE,0.0
 13,470.l.165433.t.16,470.p.29325,Jacoby Brissett,QB,0.0
 13,470.l.165433.t.16,470.p.40084,Rashee Rice,WR,0.0
 13,470.l.165433.t.16,470.p.40908,Ladd McConkey,WR,0.0
 13,470.l.165433.t.16,470.p.31965,Jarrett Stidham,QB,0.0
 13,470.l.165433.t.16,470.p.41881,Kaleb Johnson,RB,0.0
 13,470.l.165433.t.16,470.p.29754,Wil Lutz,K,0.0
-13,470.l.165433.t.16,470.p.100017,Patriots,DEF,0.0
 13,470.l.165433.t.16,470.p.100003,Bears,DEF,0.0
 13,470.l.165433.t.1,470.p.40896,Jayden Daniels,QB,0.0
 13,470.l.165433.t.1,470.p.32705,D'Andre Swift,RB,0.0
@@ -3162,11 +3162,11 @@ week,team_key,player_key,player_name,display_position,points
 13,470.l.165433.t.12,470.p.40114,Tre Tucker,WR,0.0
 13,470.l.165433.t.12,470.p.40078,Brenton Strange,TE,0.0
 13,470.l.165433.t.12,470.p.31874,Drew Lock,QB,0.0
-13,470.l.165433.t.12,470.p.33415,Rashod Bateman,WR,0.0
 13,470.l.165433.t.12,470.p.30197,Chris Godwin Jr.,WR,0.0
 13,470.l.165433.t.12,470.p.30423,Austin Ekeler,RB,0.0
+13,470.l.165433.t.12,470.p.40042,Jordan Addison,WR,0.0
 13,470.l.165433.t.12,470.p.43370,Drew Stevens,K,0.0
-13,470.l.165433.t.12,470.p.100020,Jets,DEF,0.0
+13,470.l.165433.t.12,470.p.100021,Eagles,DEF,0.0
 13,470.l.165433.t.2,470.p.32676,Justin Herbert,QB,0.0
 13,470.l.165433.t.2,470.p.40059,Jahmyr Gibbs,RB,0.0
 13,470.l.165433.t.2,470.p.40231,Chris Rodriguez Jr.,RB,0.0
@@ -3176,11 +3176,11 @@ week,team_key,player_key,player_name,display_position,points
 13,470.l.165433.t.2,470.p.42646,KC Concepcion Jr.,WR,0.0
 13,470.l.165433.t.2,470.p.41900,Bhayshul Tuten,RB,0.0
 13,470.l.165433.t.2,470.p.41825,Tyler Shough,QB,0.0
-13,470.l.165433.t.2,470.p.42693,Antonio Williams,WR,0.0
 13,470.l.165433.t.2,470.p.33403,Mac Jones,QB,0.0
 13,470.l.165433.t.2,470.p.42079,DJ Uiagalelei,QB,0.0
 13,470.l.165433.t.2,470.p.31906,Devin Singletary,RB,0.0
-13,470.l.165433.t.2,470.p.34357,Bam Knight,RB,0.0
+13,470.l.165433.t.2,470.p.30182,Cooper Kupp,WR,0.0
+13,470.l.165433.t.2,470.p.40893,Marvin Harrison Jr.,WR,0.0
 13,470.l.165433.t.2,470.p.41062,Cam Little,K,0.0
 13,470.l.165433.t.2,470.p.100016,Vikings,DEF,0.0
 13,470.l.165433.t.10,470.p.29235,Jared Goff,QB,0.0
@@ -3194,8 +3194,8 @@ week,team_key,player_key,player_name,display_position,points
 13,470.l.165433.t.10,470.p.40039,Zay Flowers,WR,0.0
 13,470.l.165433.t.10,470.p.40981,Braelon Allen,RB,0.0
 13,470.l.165433.t.10,470.p.42744,Mike Washington Jr.,RB,0.0
-13,470.l.165433.t.10,470.p.40911,Keon Coleman,WR,0.0
 13,470.l.165433.t.10,470.p.42801,Cole Payton,QB,0.0
+13,470.l.165433.t.10,470.p.32417,Chase McLaughlin,K,0.0
 13,470.l.165433.t.10,470.p.41499,Spencer Shrader,K,0.0
 13,470.l.165433.t.10,470.p.100007,Broncos,DEF,0.0
 13,470.l.165433.t.10,470.p.100002,Bills,DEF,0.0
@@ -3211,7 +3211,7 @@ week,team_key,player_key,player_name,display_position,points
 13,470.l.165433.t.9,470.p.26662,Geno Smith,QB,0.0
 13,470.l.165433.t.9,470.p.40430,Emari Demercado,RB,0.0
 13,470.l.165433.t.9,470.p.42389,Myles Price,WR,0.0
-13,470.l.165433.t.9,470.p.41843,Jack Bech,WR,0.0
+13,470.l.165433.t.9,470.p.40707,Emanuel Wilson,RB,0.0
 13,470.l.165433.t.9,470.p.32384,Joey Slye,K,0.0
 13,470.l.165433.t.9,470.p.100004,Bengals,DEF,0.0
 13,470.l.165433.t.9,470.p.100012,Chiefs,DEF,0.0
@@ -3242,9 +3242,9 @@ week,team_key,player_key,player_name,display_position,points
 13,470.l.165433.t.14,470.p.41902,Woody Marks,RB,0.0
 13,470.l.165433.t.14,470.p.40878,Brock Bowers,TE,0.0
 13,470.l.165433.t.14,470.p.33973,Treylon Burks,WR,0.0
-13,470.l.165433.t.14,470.p.26699,Keenan Allen,WR,0.0
 13,470.l.165433.t.14,470.p.33399,Justin Fields,QB,0.0
 13,470.l.165433.t.14,470.p.42037,Quinn Ewers,QB,0.0
+13,470.l.165433.t.14,470.p.29344,Tyler Higbee,TE,0.0
 13,470.l.165433.t.14,470.p.41093,Will Reichard,K,0.0
 13,470.l.165433.t.14,470.p.100028,Commanders,DEF,0.0
 13,470.l.165433.t.7,470.p.40029,Bryce Young,QB,0.0
@@ -3268,11 +3268,11 @@ week,team_key,player_key,player_name,display_position,points
 13,470.l.165433.t.11,470.p.40075,Zach Charbonnet,RB,0.0
 13,470.l.165433.t.11,470.p.33477,Nico Collins,WR,0.0
 13,470.l.165433.t.11,470.p.41824,Luther Burden III,WR,0.0
-13,470.l.165433.t.11,470.p.41799,Tyler Warren,TE,0.0
+13,470.l.165433.t.11,470.p.41001,AJ Barner,TE,0.0
 13,470.l.165433.t.11,470.p.41922,Cam Skattebo,RB,0.0
 13,470.l.165433.t.11,470.p.42654,Jadarian Price,RB,0.0
+13,470.l.165433.t.11,470.p.41799,Tyler Warren,TE,0.0
 13,470.l.165433.t.11,470.p.40040,Anthony Richardson Sr.,QB,0.0
-13,470.l.165433.t.11,470.p.41904,Elic Ayomanor,WR,0.0
 13,470.l.165433.t.11,470.p.31010,Courtland Sutton,WR,0.0
 13,470.l.165433.t.11,470.p.31838,Daniel Jones,QB,0.0
 13,470.l.165433.t.11,470.p.40222,DeMario Douglas,WR,0.0
