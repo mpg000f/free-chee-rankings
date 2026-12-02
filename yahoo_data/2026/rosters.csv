@@ -3167,15 +3167,15 @@ week,team_key,player_key,player_name,display_position,points
 13,470.l.165433.t.12,470.p.30423,Austin Ekeler,RB,0.0
 13,470.l.165433.t.12,470.p.43370,Drew Stevens,K,0.0
 13,470.l.165433.t.12,470.p.100020,Jets,DEF,0.0
-13,470.l.165433.t.2,470.p.41825,Tyler Shough,QB,0.0
+13,470.l.165433.t.2,470.p.32676,Justin Herbert,QB,0.0
 13,470.l.165433.t.2,470.p.40059,Jahmyr Gibbs,RB,0.0
 13,470.l.165433.t.2,470.p.40231,Chris Rodriguez Jr.,RB,0.0
 13,470.l.165433.t.2,470.p.34104,Khalil Shakir,WR,0.0
 13,470.l.165433.t.2,470.p.41293,Jalen Coker,WR,0.0
 13,470.l.165433.t.2,470.p.41877,Harold Fannin Jr.,TE,0.0
 13,470.l.165433.t.2,470.p.42646,KC Concepcion Jr.,WR,0.0
-13,470.l.165433.t.2,470.p.32676,Justin Herbert,QB,0.0
 13,470.l.165433.t.2,470.p.41900,Bhayshul Tuten,RB,0.0
+13,470.l.165433.t.2,470.p.41825,Tyler Shough,QB,0.0
 13,470.l.165433.t.2,470.p.42693,Antonio Williams,WR,0.0
 13,470.l.165433.t.2,470.p.33403,Mac Jones,QB,0.0
 13,470.l.165433.t.2,470.p.42079,DJ Uiagalelei,QB,0.0
@@ -3264,12 +3264,12 @@ week,team_key,player_key,player_name,display_position,points
 13,470.l.165433.t.7,470.p.40159,Chad Ryland,K,0.0
 13,470.l.165433.t.7,470.p.100009,Packers,DEF,0.0
 13,470.l.165433.t.11,470.p.41930,Shedeur Sanders,QB,0.0
-13,470.l.165433.t.11,470.p.41922,Cam Skattebo,RB,0.0
 13,470.l.165433.t.11,470.p.41821,Quinshon Judkins,RB,0.0
+13,470.l.165433.t.11,470.p.40075,Zach Charbonnet,RB,0.0
 13,470.l.165433.t.11,470.p.33477,Nico Collins,WR,0.0
 13,470.l.165433.t.11,470.p.41824,Luther Burden III,WR,0.0
 13,470.l.165433.t.11,470.p.41799,Tyler Warren,TE,0.0
-13,470.l.165433.t.11,470.p.40075,Zach Charbonnet,RB,0.0
+13,470.l.165433.t.11,470.p.41922,Cam Skattebo,RB,0.0
 13,470.l.165433.t.11,470.p.42654,Jadarian Price,RB,0.0
 13,470.l.165433.t.11,470.p.40040,Anthony Richardson Sr.,QB,0.0
 13,470.l.165433.t.11,470.p.41904,Elic Ayomanor,WR,0.0
@@ -3280,31 +3280,31 @@ week,team_key,player_key,player_name,display_position,points
 13,470.l.165433.t.11,470.p.29792,Ka'imi Fairbairn,K,0.0
 13,470.l.165433.t.11,470.p.100026,Seahawks,DEF,0.0
 13,470.l.165433.t.13,470.p.29369,Dak Prescott,QB,0.0
-13,470.l.165433.t.13,470.p.41791,Ashton Jeanty,RB,0.0
 13,470.l.165433.t.13,470.p.30227,Samaje Perine,RB,0.0
+13,470.l.165433.t.13,470.p.42712,Kaelon Black,RB,0.0
 13,470.l.165433.t.13,470.p.33393,Ja'Marr Chase,WR,0.0
 13,470.l.165433.t.13,470.p.27535,Mike Evans,WR,0.0
 13,470.l.165433.t.13,470.p.31107,Dalton Schultz,TE,0.0
 13,470.l.165433.t.13,470.p.41097,Devaughn Vele,WR,0.0
-13,470.l.165433.t.13,470.p.42623,Fernando Mendoza,QB,0.0
-13,470.l.165433.t.13,470.p.42712,Kaelon Black,RB,0.0
 13,470.l.165433.t.13,470.p.41840,Tre' Harris,WR,0.0
+13,470.l.165433.t.13,470.p.42623,Fernando Mendoza,QB,0.0
+13,470.l.165433.t.13,470.p.41791,Ashton Jeanty,RB,0.0
 13,470.l.165433.t.13,470.p.40883,Brian Thomas Jr.,WR,0.0
 13,470.l.165433.t.13,470.p.40138,Aidan O'Connell,QB,0.0
 13,470.l.165433.t.13,470.p.41052,Kimani Vidal,RB,0.0
 13,470.l.165433.t.13,470.p.42698,Drew Allar,QB,0.0
 13,470.l.165433.t.13,470.p.40819,Brandon Aubrey,K,0.0
 13,470.l.165433.t.13,470.p.100014,Rams,DEF,0.0
-13,470.l.165433.t.4,470.p.8937,Josh Johnson,QB,0.0
+13,470.l.165433.t.4,470.p.42687,Carson Beck,QB,0.0
 13,470.l.165433.t.4,470.p.40196,Chase Brown,RB,0.0
 13,470.l.165433.t.4,470.p.33508,Rhamondre Stevenson,RB,0.0
 13,470.l.165433.t.4,470.p.40126,Josh Downs,WR,0.0
-13,470.l.165433.t.4,470.p.41087,Ryan Flournoy,WR,0.0
+13,470.l.165433.t.4,470.p.42661,Denzel Boston,WR,0.0
 13,470.l.165433.t.4,470.p.40048,Dalton Kincaid,TE,0.0
 13,470.l.165433.t.4,470.p.42813,Josh Cameron,WR,0.0
 13,470.l.165433.t.4,470.p.41043,Spencer Rattler,QB,0.0
-13,470.l.165433.t.4,470.p.42661,Denzel Boston,WR,0.0
-13,470.l.165433.t.4,470.p.42687,Carson Beck,QB,0.0
+13,470.l.165433.t.4,470.p.41087,Ryan Flournoy,WR,0.0
+13,470.l.165433.t.4,470.p.8937,Josh Johnson,QB,0.0
 13,470.l.165433.t.4,470.p.31883,A.J. Brown,WR,0.0
 13,470.l.165433.t.4,470.p.40881,Drake Maye,QB,0.0
 13,470.l.165433.t.4,470.p.31002,Lamar Jackson,QB,0.0

@@ -25442,11 +25442,11 @@
   {
     "week": 13,
     "team_key": "470.l.165433.t.2",
-    "player_key": "470.p.41825",
-    "player_name": "Tyler Shough",
+    "player_key": "470.p.32676",
+    "player_name": "Justin Herbert",
     "display_position": "QB",
     "points": 0.0,
-    "season_points": 192.12
+    "season_points": 130.34
   },
   {
     "week": 13,
@@ -25505,20 +25505,20 @@
   {
     "week": 13,
     "team_key": "470.l.165433.t.2",
-    "player_key": "470.p.32676",
-    "player_name": "Justin Herbert",
-    "display_position": "QB",
-    "points": 0.0,
-    "season_points": 130.34
-  },
-  {
-    "week": 13,
-    "team_key": "470.l.165433.t.2",
     "player_key": "470.p.41900",
     "player_name": "Bhayshul Tuten",
     "display_position": "RB",
     "points": 0.0,
     "season_points": 145.3
+  },
+  {
+    "week": 13,
+    "team_key": "470.l.165433.t.2",
+    "player_key": "470.p.41825",
+    "player_name": "Tyler Shough",
+    "display_position": "QB",
+    "points": 0.0,
+    "season_points": 192.12
   },
   {
     "week": 13,
@@ -26315,20 +26315,20 @@
   {
     "week": 13,
     "team_key": "470.l.165433.t.11",
-    "player_key": "470.p.41922",
-    "player_name": "Cam Skattebo",
-    "display_position": "RB",
-    "points": 0.0,
-    "season_points": 101.7
-  },
-  {
-    "week": 13,
-    "team_key": "470.l.165433.t.11",
     "player_key": "470.p.41821",
     "player_name": "Quinshon Judkins",
     "display_position": "RB",
     "points": 0.0,
     "season_points": 103.3
+  },
+  {
+    "week": 13,
+    "team_key": "470.l.165433.t.11",
+    "player_key": "470.p.40075",
+    "player_name": "Zach Charbonnet",
+    "display_position": "RB",
+    "points": 0.0,
+    "season_points": 31.4
   },
   {
     "week": 13,
@@ -26360,11 +26360,11 @@
   {
     "week": 13,
     "team_key": "470.l.165433.t.11",
-    "player_key": "470.p.40075",
-    "player_name": "Zach Charbonnet",
+    "player_key": "470.p.41922",
+    "player_name": "Cam Skattebo",
     "display_position": "RB",
     "points": 0.0,
-    "season_points": 31.4
+    "season_points": 101.7
   },
   {
     "week": 13,
@@ -26459,20 +26459,20 @@
   {
     "week": 13,
     "team_key": "470.l.165433.t.13",
-    "player_key": "470.p.41791",
-    "player_name": "Ashton Jeanty",
-    "display_position": "RB",
-    "points": 0.0,
-    "season_points": 164.4
-  },
-  {
-    "week": 13,
-    "team_key": "470.l.165433.t.13",
     "player_key": "470.p.30227",
     "player_name": "Samaje Perine",
     "display_position": "RB",
     "points": 0.0,
     "season_points": 70.9
+  },
+  {
+    "week": 13,
+    "team_key": "470.l.165433.t.13",
+    "player_key": "470.p.42712",
+    "player_name": "Kaelon Black",
+    "display_position": "RB",
+    "points": 0.0,
+    "season_points": 52.4
   },
   {
     "week": 13,
@@ -26513,6 +26513,15 @@
   {
     "week": 13,
     "team_key": "470.l.165433.t.13",
+    "player_key": "470.p.41840",
+    "player_name": "Tre' Harris",
+    "display_position": "WR",
+    "points": 0.0,
+    "season_points": 60.3
+  },
+  {
+    "week": 13,
+    "team_key": "470.l.165433.t.13",
     "player_key": "470.p.42623",
     "player_name": "Fernando Mendoza",
     "display_position": "QB",
@@ -26522,20 +26531,11 @@
   {
     "week": 13,
     "team_key": "470.l.165433.t.13",
-    "player_key": "470.p.42712",
-    "player_name": "Kaelon Black",
+    "player_key": "470.p.41791",
+    "player_name": "Ashton Jeanty",
     "display_position": "RB",
     "points": 0.0,
-    "season_points": 52.4
-  },
-  {
-    "week": 13,
-    "team_key": "470.l.165433.t.13",
-    "player_key": "470.p.41840",
-    "player_name": "Tre' Harris",
-    "display_position": "WR",
-    "points": 0.0,
-    "season_points": 60.3
+    "season_points": 164.4
   },
   {
     "week": 13,
@@ -26594,11 +26594,11 @@
   {
     "week": 13,
     "team_key": "470.l.165433.t.4",
-    "player_key": "470.p.8937",
-    "player_name": "Josh Johnson",
+    "player_key": "470.p.42687",
+    "player_name": "Carson Beck",
     "display_position": "QB",
     "points": 0.0,
-    "season_points": 12.54
+    "season_points": 2.42
   },
   {
     "week": 13,
@@ -26630,11 +26630,11 @@
   {
     "week": 13,
     "team_key": "470.l.165433.t.4",
-    "player_key": "470.p.41087",
-    "player_name": "Ryan Flournoy",
+    "player_key": "470.p.42661",
+    "player_name": "Denzel Boston",
     "display_position": "WR",
     "points": 0.0,
-    "season_points": 85.5
+    "season_points": 88.8
   },
   {
     "week": 13,
@@ -26666,20 +26666,20 @@
   {
     "week": 13,
     "team_key": "470.l.165433.t.4",
-    "player_key": "470.p.42661",
-    "player_name": "Denzel Boston",
+    "player_key": "470.p.41087",
+    "player_name": "Ryan Flournoy",
     "display_position": "WR",
     "points": 0.0,
-    "season_points": 88.8
+    "season_points": 85.5
   },
   {
     "week": 13,
     "team_key": "470.l.165433.t.4",
-    "player_key": "470.p.42687",
-    "player_name": "Carson Beck",
+    "player_key": "470.p.8937",
+    "player_name": "Josh Johnson",
     "display_position": "QB",
     "points": 0.0,
-    "season_points": 2.42
+    "season_points": 12.54
   },
   {
     "week": 13,
