@@ -7074,17 +7074,18 @@
    "t2": "Tuanigamanuolepola Donny",
    "p2": 117.54,
    "consolation": false
-  }
- ],
- "upcoming": [
+  },
   {
    "season": "2026",
    "week": 12,
    "playoff": false,
    "o1": "TJ",
    "t1": "Boone",
+   "p1": 127.02,
    "o2": "TK",
-   "t2": "Nick Wright Barely Legal"
+   "t2": "Nick Wright Barely Legal",
+   "p2": 96.56,
+   "consolation": false
   },
   {
    "season": "2026",
@@ -7092,8 +7093,11 @@
    "playoff": false,
    "o1": "Boyle",
    "t1": "Shough and F#ck",
+   "p1": 161.22,
    "o2": "Joey",
-   "t2": "Stewed C"
+   "t2": "Stewed C",
+   "p2": 118.28,
+   "consolation": false
   },
   {
    "season": "2026",
@@ -7101,8 +7105,11 @@
    "playoff": false,
    "o1": "Mitch",
    "t1": "Charles Dickens",
+   "p1": 74.74,
    "o2": "Chris",
-   "t2": "Ginny Sack"
+   "t2": "Ginny Sack",
+   "p2": 94.22,
+   "consolation": false
   },
   {
    "season": "2026",
@@ -7110,8 +7117,11 @@
    "playoff": false,
    "o1": "Gallo",
    "t1": "Free Paid",
+   "p1": 123.54,
    "o2": "Deez",
-   "t2": "Pigs on the 7th Rank"
+   "t2": "Pigs on the 7th Rank",
+   "p2": 96.68,
+   "consolation": false
   },
   {
    "season": "2026",
@@ -7119,8 +7129,11 @@
    "playoff": false,
    "o1": "Matt",
    "t1": "The Art of the Deal",
+   "p1": 82.18,
    "o2": "Justin",
-   "t2": "Phenom"
+   "t2": "Phenom",
+   "p2": 152.14,
+   "consolation": false
   },
   {
    "season": "2026",
@@ -7128,8 +7141,11 @@
    "playoff": false,
    "o1": "Mikey",
    "t1": "Pelosi's Powder",
+   "p1": 95.5,
    "o2": "Ger",
-   "t2": "Ger"
+   "t2": "Ger",
+   "p2": 105.32,
+   "consolation": false
   },
   {
    "season": "2026",
@@ -7137,8 +7153,11 @@
    "playoff": false,
    "o1": "Connor",
    "t1": "Healthy as a Fucking Rhino",
+   "p1": 148.24,
    "o2": "Kevin",
-   "t2": "Tuanigamanuolepola Donny"
+   "t2": "Tuanigamanuolepola Donny",
+   "p2": 156.1,
+   "consolation": false
   },
   {
    "season": "2026",
@@ -7146,9 +7165,14 @@
    "playoff": false,
    "o1": "Sweeney",
    "t1": "Work Ass",
+   "p1": 104.4,
    "o2": "Paul",
-   "t2": "Hello Darkness My Old Friend"
-  },
+   "t2": "Hello Darkness My Old Friend",
+   "p2": 124.32,
+   "consolation": false
+  }
+ ],
+ "upcoming": [
   {
    "season": "2026",
    "week": 13,
