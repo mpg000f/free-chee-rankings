@@ -9,7 +9,7 @@ const TEAM_STRENGTH_SD = 660;
 const MIN_LIVE_SD = 300;
 const SNAPSHOT_URL = 'https://raw.githubusercontent.com/mpg000f/free-chee-rankings/main/yahoo_data/playoff_snapshot.json';
 const CHAMPIONSHIP_SNAPSHOT_URL = new URL('championship_snapshot.json', SNAPSHOT_URL);
-const SNAPSHOT_MAX_AGE = 4 * 60 * 60 * 1000;
+const SNAPSHOT_MAX_AGE = 36 * 60 * 60 * 1000;
 const toCents = score => Math.round(Number(score) * 100);
 const record = ({ wins, losses, ties }) => ties ? `${wins}-${losses}-${ties}` : `${wins}-${losses}`;
 

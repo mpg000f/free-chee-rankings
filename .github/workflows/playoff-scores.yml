@@ -2,16 +2,13 @@ name: Refresh playoff scores
 
 on:
   schedule:
-    # Hourly, every day. Injury designations move all week, not just on game day,
-    # and a stale IR flag is worth ~20 points of projection on a thin roster.
-    # GitHub throttles dense schedules hard, so this asks for less and gets more:
-    # the previous twice-hourly entry was delivering roughly one run in fifteen.
-    - cron: "17 * * * *"
-    # A second pass each hour, only inside the windows where scores actually move.
-    - cron: "47 18-23 * * 0"
-    - cron: "47 0-4 * * 1"
-    - cron: "47 1-4 * * 2"
-    - cron: "47 1-4 * * 5"
+    # 8:17 AM EST / 9:17 AM EDT. Friday captures Thursday Night Football.
+    - cron: "17 13 * * *"
+    # Tuesday settlement passes: keep polling after Monday game windows close.
+    # 1:23, 4:23 and 7:23 AM EST (one hour later in EDT).
+    - cron: "23 6,9,12 * * 2"
+    # Half-hour slots around NFL kickoff hours. The updater checks actual game windows.
+    - cron: "7,37 0-6,13-23 * * *"
   push:
     branches: [main]
     paths:
@@ -57,6 +54,5 @@ jobs:
             git config user.name 'github-actions[bot]'
             git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
             git commit -m 'Refresh playoff scoreboard'
-            # Hourly runs can race a human push; rebase and retry once.
-            git push || { git pull --rebase --autostash && git push; }
+            git push
           fi
