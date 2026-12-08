@@ -27373,20 +27373,20 @@
   {
     "week": 14,
     "team_key": "470.l.165433.t.12",
-    "player_key": "470.p.32687",
-    "player_name": "CeeDee Lamb",
-    "display_position": "WR",
-    "points": 0.0,
-    "season_points": 243.5
-  },
-  {
-    "week": 14,
-    "team_key": "470.l.165433.t.12",
     "player_key": "470.p.42642",
     "player_name": "Makai Lemon",
     "display_position": "WR",
     "points": 0.0,
     "season_points": 73.2
+  },
+  {
+    "week": 14,
+    "team_key": "470.l.165433.t.12",
+    "player_key": "470.p.40114",
+    "player_name": "Tre Tucker",
+    "display_position": "WR",
+    "points": 0.0,
+    "season_points": 103.1
   },
   {
     "week": 14,
@@ -27418,20 +27418,20 @@
   {
     "week": 14,
     "team_key": "470.l.165433.t.12",
+    "player_key": "470.p.32687",
+    "player_name": "CeeDee Lamb",
+    "display_position": "WR",
+    "points": 0.0,
+    "season_points": 243.5
+  },
+  {
+    "week": 14,
+    "team_key": "470.l.165433.t.12",
     "player_key": "470.p.41882",
     "player_name": "Jalen Milroe",
     "display_position": "QB",
     "points": 0.0,
     "season_points": 0.0
-  },
-  {
-    "week": 14,
-    "team_key": "470.l.165433.t.12",
-    "player_key": "470.p.40114",
-    "player_name": "Tre Tucker",
-    "display_position": "WR",
-    "points": 0.0,
-    "season_points": 103.1
   },
   {
     "week": 14,
@@ -28408,11 +28408,11 @@
   {
     "week": 14,
     "team_key": "470.l.165433.t.11",
-    "player_key": "470.p.40222",
-    "player_name": "DeMario Douglas",
-    "display_position": "WR",
+    "player_key": "470.p.41922",
+    "player_name": "Cam Skattebo",
+    "display_position": "RB",
     "points": 0.0,
-    "season_points": 94.9
+    "season_points": 101.7
   },
   {
     "week": 14,
@@ -28422,6 +28422,15 @@
     "display_position": "QB",
     "points": 0.0,
     "season_points": 18.84
+  },
+  {
+    "week": 14,
+    "team_key": "470.l.165433.t.11",
+    "player_key": "470.p.40222",
+    "player_name": "DeMario Douglas",
+    "display_position": "WR",
+    "points": 0.0,
+    "season_points": 94.9
   },
   {
     "week": 14,
@@ -28440,15 +28449,6 @@
     "display_position": "TE",
     "points": 0.0,
     "season_points": 74.4
-  },
-  {
-    "week": 14,
-    "team_key": "470.l.165433.t.11",
-    "player_key": "470.p.41922",
-    "player_name": "Cam Skattebo",
-    "display_position": "RB",
-    "points": 0.0,
-    "season_points": 101.7
   },
   {
     "week": 14,
