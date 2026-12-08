@@ -7,12 +7,6 @@ on:
     # Backup slot: GitHub drops scheduled runs under load (it skipped 2026-09-22).
     # The job is idempotent -- a second run with nothing new commits nothing.
     - cron: "30 14 * * 2"
-    # One-off for Week 13: Monday night ran 2026-12-07, so grab the settled
-    # numbers overnight. 06:07 and 07:07 UTC = 1:07am and 2:07am ET. Two slots
-    # because GitHub drops scheduled runs under load; the job is idempotent.
-    # Safe to delete these two lines once Week 13 is in.
-    - cron: "7 6 8 12 *"
-    - cron: "7 7 8 12 *"
   workflow_dispatch:        # lets you run it by hand from the Actions tab
 
 permissions:

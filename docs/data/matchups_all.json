@@ -7170,17 +7170,18 @@
    "t2": "Hello Darkness My Old Friend",
    "p2": 124.32,
    "consolation": false
-  }
- ],
- "upcoming": [
+  },
   {
    "season": "2026",
    "week": 13,
    "playoff": false,
    "o1": "TJ",
    "t1": "Boone",
+   "p1": 101.96,
    "o2": "Mikey",
-   "t2": "Pelosi's Powder"
+   "t2": "Pelosi's Powder",
+   "p2": 47.62,
+   "consolation": false
   },
   {
    "season": "2026",
@@ -7188,8 +7189,11 @@
    "playoff": false,
    "o1": "Boyle",
    "t1": "Shough and F#ck",
+   "p1": 100.52,
    "o2": "Gallo",
-   "t2": "Free Paid"
+   "t2": "Free Paid",
+   "p2": 103.36,
+   "consolation": false
   },
   {
    "season": "2026",
@@ -7197,8 +7201,11 @@
    "playoff": false,
    "o1": "TK",
    "t1": "Nick Wright Barely Legal",
+   "p1": 162.7,
    "o2": "Matt",
-   "t2": "The Art of the Deal"
+   "t2": "The Art of the Deal",
+   "p2": 115.06,
+   "consolation": false
   },
   {
    "season": "2026",
@@ -7206,8 +7213,11 @@
    "playoff": false,
    "o1": "Mitch",
    "t1": "Charles Dickens",
+   "p1": 90.86,
    "o2": "Connor",
-   "t2": "Healthy as a Fucking Rhino"
+   "t2": "Healthy as a Fucking Rhino",
+   "p2": 107.02,
+   "consolation": false
   },
   {
    "season": "2026",
@@ -7215,8 +7225,11 @@
    "playoff": false,
    "o1": "Joey",
    "t1": "Stewed C",
+   "p1": 106.22,
    "o2": "Paul",
-   "t2": "Hello Darkness My Old Friend"
+   "t2": "Hello Darkness My Old Friend",
+   "p2": 96.48,
+   "consolation": false
   },
   {
    "season": "2026",
@@ -7224,8 +7237,11 @@
    "playoff": false,
    "o1": "Ger",
    "t1": "Ger",
+   "p1": 121.86,
    "o2": "Kevin",
-   "t2": "Tuanigamanuolepola Donny"
+   "t2": "Tuanigamanuolepola Donny",
+   "p2": 113.52,
+   "consolation": false
   },
   {
    "season": "2026",
@@ -7233,8 +7249,11 @@
    "playoff": false,
    "o1": "Chris",
    "t1": "Ginny Sack",
+   "p1": 109.06,
    "o2": "Sweeney",
-   "t2": "Work Ass"
+   "t2": "Work Ass",
+   "p2": 72.12,
+   "consolation": false
   },
   {
    "season": "2026",
@@ -7242,9 +7261,14 @@
    "playoff": false,
    "o1": "Justin",
    "t1": "Phenom",
+   "p1": 96.82,
    "o2": "Deez",
-   "t2": "Pigs on the 7th Rank"
-  },
+   "t2": "Pigs on the 7th Rank",
+   "p2": 102.86,
+   "consolation": false
+  }
+ ],
+ "upcoming": [
   {
    "season": "2026",
    "week": 14,

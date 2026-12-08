@@ -1158,10 +1158,10 @@
     "team_1_points": 101.96,
     "team_2": "Pelosis Powder",
     "team_2_key": "470.l.165433.t.8",
-    "team_2_points": 46.42,
+    "team_2_points": 47.62,
     "is_playoffs": 0,
     "is_consolation": 0,
-    "status": "midevent"
+    "status": "postevent"
   },
   {
     "week": 13,
@@ -1170,10 +1170,10 @@
     "team_1_points": 100.52,
     "team_2": "Free Paid",
     "team_2_key": "470.l.165433.t.5",
-    "team_2_points": 93.36,
+    "team_2_points": 103.36,
     "is_playoffs": 0,
     "is_consolation": 0,
-    "status": "midevent"
+    "status": "postevent"
   },
   {
     "week": 13,
@@ -1182,22 +1182,22 @@
     "team_1_points": 162.7,
     "team_2": "The Art of the Deal",
     "team_2_key": "470.l.165433.t.7",
-    "team_2_points": 111.26,
+    "team_2_points": 115.06,
     "is_playoffs": 0,
     "is_consolation": 0,
-    "status": "midevent"
+    "status": "postevent"
   },
   {
     "week": 13,
     "team_1": "Charles Dickens",
     "team_1_key": "470.l.165433.t.4",
-    "team_1_points": 85.56,
+    "team_1_points": 90.86,
     "team_2": "Healthy as a Fucking Rhino",
     "team_2_key": "470.l.165433.t.10",
     "team_2_points": 107.02,
     "is_playoffs": 0,
     "is_consolation": 0,
-    "status": "midevent"
+    "status": "postevent"
   },
   {
     "week": 13,
@@ -1209,7 +1209,7 @@
     "team_2_points": 96.48,
     "is_playoffs": 0,
     "is_consolation": 0,
-    "status": "midevent"
+    "status": "postevent"
   },
   {
     "week": 13,
@@ -1218,34 +1218,34 @@
     "team_1_points": 121.86,
     "team_2": "BEST Margarita Recipe",
     "team_2_key": "470.l.165433.t.16",
-    "team_2_points": 107.42,
+    "team_2_points": 113.52,
     "is_playoffs": 0,
     "is_consolation": 0,
-    "status": "midevent"
+    "status": "postevent"
   },
   {
     "week": 13,
     "team_1": "Ginny Sack",
     "team_1_key": "470.l.165433.t.11",
-    "team_1_points": 55.46,
+    "team_1_points": 109.06,
     "team_2": "Work Ass",
     "team_2_key": "470.l.165433.t.13",
-    "team_2_points": 58.3,
+    "team_2_points": 72.12,
     "is_playoffs": 0,
     "is_consolation": 0,
-    "status": "midevent"
+    "status": "postevent"
   },
   {
     "week": 13,
     "team_1": "Phenom",
     "team_1_key": "470.l.165433.t.12",
-    "team_1_points": 72.14,
+    "team_1_points": 96.82,
     "team_2": "Pigs on the 7th Rank",
     "team_2_key": "470.l.165433.t.14",
     "team_2_points": 102.86,
     "is_playoffs": 0,
     "is_consolation": 0,
-    "status": "midevent"
+    "status": "postevent"
   },
   {
     "week": 14,
@@ -1257,7 +1257,7 @@
     "team_2_points": 0.0,
     "is_playoffs": 0,
     "is_consolation": 0,
-    "status": "preevent"
+    "status": "midevent"
   },
   {
     "week": 14,
@@ -1269,7 +1269,7 @@
     "team_2_points": 0.0,
     "is_playoffs": 0,
     "is_consolation": 0,
-    "status": "preevent"
+    "status": "midevent"
   },
   {
     "week": 14,
@@ -1281,7 +1281,7 @@
     "team_2_points": 0.0,
     "is_playoffs": 0,
     "is_consolation": 0,
-    "status": "preevent"
+    "status": "midevent"
   },
   {
     "week": 14,
@@ -1293,7 +1293,7 @@
     "team_2_points": 0.0,
     "is_playoffs": 0,
     "is_consolation": 0,
-    "status": "preevent"
+    "status": "midevent"
   },
   {
     "week": 14,
@@ -1305,7 +1305,7 @@
     "team_2_points": 0.0,
     "is_playoffs": 0,
     "is_consolation": 0,
-    "status": "preevent"
+    "status": "midevent"
   },
   {
     "week": 14,
@@ -1317,7 +1317,7 @@
     "team_2_points": 0.0,
     "is_playoffs": 0,
     "is_consolation": 0,
-    "status": "preevent"
+    "status": "midevent"
   },
   {
     "week": 14,
@@ -1329,7 +1329,7 @@
     "team_2_points": 0.0,
     "is_playoffs": 0,
     "is_consolation": 0,
-    "status": "preevent"
+    "status": "midevent"
   },
   {
     "week": 14,
@@ -1341,6 +1341,6 @@
     "team_2_points": 0.0,
     "is_playoffs": 0,
     "is_consolation": 0,
-    "status": "preevent"
+    "status": "midevent"
   }
 ]
