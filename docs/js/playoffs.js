@@ -200,18 +200,25 @@ function championshipSimulator(teams, postseason, playoffProjections, scoreParam
   }
   function advance(round, a, b, trial, losers = false) {
     const { games, draws } = rounds[round];
-    // Callers supply the higher seed first, including after semifinal reseeding.
+    // Callers supply the higher seed first for the score-tie rule.
     const actual = games.get(matchupKey(a, b));
     const winner = actual ?? (actual === null || draws[a][trial] >= draws[b][trial] ? a : b);
     return losers ? (winner === a ? b : a) : winner;
   }
   return function champion(order, trial, losers = false) {
     const entrants = losers ? order.slice(PLAYOFF_TEAMS) : order.slice(0, PLAYOFF_TEAMS);
-    const survivors = QUARTERFINALS.map(([a, b]) => advance(0, entrants[a], entrants[b], trial, losers));
-    survivors.sort((a, b) => order.indexOf(a) - order.indexOf(b));
-    const finalists = [advance(1, survivors[0], survivors[3], trial, losers), advance(1, survivors[1], survivors[2], trial, losers)];
-    finalists.sort((a, b) => order.indexOf(a) - order.indexOf(b));
-    return advance(2, ...finalists, trial, losers);
+    const play = (round, a, b) => {
+      // Fixed relegation paths still award an exact tie to the higher seed.
+      if (order.indexOf(a) > order.indexOf(b)) [a, b] = [b, a];
+      return advance(round, a, b, trial, losers);
+    };
+    const survivors = QUARTERFINALS.map(([a, b]) => play(0, entrants[a], entrants[b]));
+    if (!losers) survivors.sort((a, b) => order.indexOf(a) - order.indexOf(b));
+    // QUARTERFINALS is ordered 1–8, 4–5, 2–7, 3–6. Relegation
+    // therefore keeps 9–16 / 12–13 and 10–15 / 11–14 together.
+    const semifinalPairs = losers ? [[0, 1], [2, 3]] : [[0, 3], [1, 2]];
+    const finalists = semifinalPairs.map(([a, b]) => play(1, survivors[a], survivors[b]));
+    return play(2, ...finalists);
   };
 }
 

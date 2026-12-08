@@ -30,3 +30,7 @@ const first=Array(schedule.games.length).fill('');first[focus.id]='first';
 const second=[...first];second[focus.id]='second';
 assert.notDeepEqual(createModel(schedule).run(first,{includeLeverage:false}).lastPlace,createModel(schedule).run(second,{includeLeverage:false}).lastPlace);
 console.log('Week 14 result changes last-place odds.');
+// Mixed first-round outcomes must retain paths, rather than reseeding losers.
+const fixedPath=[game(15,8,15,80,100),game(15,11,12,100,80),game(15,9,14,80,100),game(15,10,13,100,80),game(16,8,12,80,100),game(16,9,13,100,80),game(17,8,13,80,100)];
+assert.equal(createModel({teams,games:[],postseason:fixedPath}).run([], {includeLeverage:false}).lastPlace[8],10000);
+console.log('Fixed relegation paths verified for mixed first-round results.');
