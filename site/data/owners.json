@@ -9,8 +9,8 @@
       "2025",
       "2026"
     ],
-    "total_weeks": 38,
-    "avg_rank": 8.5,
+    "total_weeks": 39,
+    "avg_rank": 8.67,
     "best_rank": 1,
     "worst_rank": 16,
     "weeks_at_1": 4,
@@ -243,6 +243,12 @@
         "week": 13,
         "week_id": "2026-week-13",
         "rank": 15
+      },
+      {
+        "season": "2026",
+        "week": 14,
+        "week_id": "2026-week-14",
+        "rank": 15
       }
     ]
   },
@@ -258,11 +264,11 @@
       "2025",
       "2026"
     ],
-    "total_weeks": 38,
-    "avg_rank": 6.18,
+    "total_weeks": 39,
+    "avg_rank": 6.05,
     "best_rank": 1,
     "worst_rank": 16,
-    "weeks_at_1": 3,
+    "weeks_at_1": 4,
     "weeks_at_16": 1,
     "rankings": [
       {
@@ -492,6 +498,12 @@
         "week": 13,
         "week_id": "2026-week-13",
         "rank": 3
+      },
+      {
+        "season": "2026",
+        "week": 14,
+        "week_id": "2026-week-14",
+        "rank": 1
       }
     ]
   },
@@ -506,8 +518,8 @@
       "2025",
       "2026"
     ],
-    "total_weeks": 38,
-    "avg_rank": 7.61,
+    "total_weeks": 39,
+    "avg_rank": 7.74,
     "best_rank": 2,
     "worst_rank": 15,
     "weeks_at_1": 0,
@@ -740,6 +752,12 @@
         "week": 13,
         "week_id": "2026-week-13",
         "rank": 14
+      },
+      {
+        "season": "2026",
+        "week": 14,
+        "week_id": "2026-week-14",
+        "rank": 13
       }
     ]
   },
@@ -918,12 +936,12 @@
       "2025",
       "2026"
     ],
-    "total_weeks": 38,
-    "avg_rank": 9.29,
+    "total_weeks": 39,
+    "avg_rank": 9.46,
     "best_rank": 2,
     "worst_rank": 16,
     "weeks_at_1": 0,
-    "weeks_at_16": 5,
+    "weeks_at_16": 6,
     "rankings": [
       {
         "season": "2024",
@@ -1152,6 +1170,12 @@
         "week": 13,
         "week_id": "2026-week-13",
         "rank": 16
+      },
+      {
+        "season": "2026",
+        "week": 14,
+        "week_id": "2026-week-14",
+        "rank": 16
       }
     ]
   },
@@ -1166,8 +1190,8 @@
       "2025",
       "2026"
     ],
-    "total_weeks": 38,
-    "avg_rank": 7.32,
+    "total_weeks": 39,
+    "avg_rank": 7.23,
     "best_rank": 1,
     "worst_rank": 15,
     "weeks_at_1": 5,
@@ -1400,6 +1424,12 @@
         "week": 13,
         "week_id": "2026-week-13",
         "rank": 2
+      },
+      {
+        "season": "2026",
+        "week": 14,
+        "week_id": "2026-week-14",
+        "rank": 4
       }
     ]
   },
@@ -1415,8 +1445,8 @@
       "2025",
       "2026"
     ],
-    "total_weeks": 38,
-    "avg_rank": 7.63,
+    "total_weeks": 39,
+    "avg_rank": 7.62,
     "best_rank": 1,
     "worst_rank": 16,
     "weeks_at_1": 7,
@@ -1649,6 +1679,12 @@
         "week": 13,
         "week_id": "2026-week-13",
         "rank": 5
+      },
+      {
+        "season": "2026",
+        "week": 14,
+        "week_id": "2026-week-14",
+        "rank": 7
       }
     ]
   },
@@ -1664,8 +1700,8 @@
       "2025",
       "2026"
     ],
-    "total_weeks": 38,
-    "avg_rank": 5.16,
+    "total_weeks": 39,
+    "avg_rank": 5.1,
     "best_rank": 1,
     "worst_rank": 11,
     "weeks_at_1": 5,
@@ -1898,6 +1934,12 @@
         "week": 13,
         "week_id": "2026-week-13",
         "rank": 4
+      },
+      {
+        "season": "2026",
+        "week": 14,
+        "week_id": "2026-week-14",
+        "rank": 3
       }
     ]
   },
@@ -1912,8 +1954,8 @@
       "2025",
       "2026"
     ],
-    "total_weeks": 38,
-    "avg_rank": 9.05,
+    "total_weeks": 39,
+    "avg_rank": 8.97,
     "best_rank": 3,
     "worst_rank": 14,
     "weeks_at_1": 0,
@@ -2146,6 +2188,12 @@
         "week": 13,
         "week_id": "2026-week-13",
         "rank": 7
+      },
+      {
+        "season": "2026",
+        "week": 14,
+        "week_id": "2026-week-14",
+        "rank": 6
       }
     ]
   },
@@ -2159,8 +2207,8 @@
       "2025",
       "2026"
     ],
-    "total_weeks": 38,
-    "avg_rank": 10.05,
+    "total_weeks": 39,
+    "avg_rank": 10.15,
     "best_rank": 1,
     "worst_rank": 16,
     "weeks_at_1": 1,
@@ -2393,6 +2441,12 @@
         "week": 13,
         "week_id": "2026-week-13",
         "rank": 12
+      },
+      {
+        "season": "2026",
+        "week": 14,
+        "week_id": "2026-week-14",
+        "rank": 14
       }
     ]
   },
@@ -2406,8 +2460,8 @@
       "2025",
       "2026"
     ],
-    "total_weeks": 38,
-    "avg_rank": 5.76,
+    "total_weeks": 39,
+    "avg_rank": 5.87,
     "best_rank": 1,
     "worst_rank": 11,
     "weeks_at_1": 1,
@@ -2640,6 +2694,12 @@
         "week": 13,
         "week_id": "2026-week-13",
         "rank": 9
+      },
+      {
+        "season": "2026",
+        "week": 14,
+        "week_id": "2026-week-14",
+        "rank": 10
       }
     ]
   },
@@ -2655,8 +2715,8 @@
       "2025",
       "2026"
     ],
-    "total_weeks": 38,
-    "avg_rank": 8.89,
+    "total_weeks": 39,
+    "avg_rank": 8.97,
     "best_rank": 1,
     "worst_rank": 15,
     "weeks_at_1": 2,
@@ -2889,6 +2949,12 @@
         "week": 13,
         "week_id": "2026-week-13",
         "rank": 13
+      },
+      {
+        "season": "2026",
+        "week": 14,
+        "week_id": "2026-week-14",
+        "rank": 12
       }
     ]
   },
@@ -2904,8 +2970,8 @@
       "2025",
       "2026"
     ],
-    "total_weeks": 38,
-    "avg_rank": 8.76,
+    "total_weeks": 39,
+    "avg_rank": 8.82,
     "best_rank": 1,
     "worst_rank": 16,
     "weeks_at_1": 3,
@@ -3138,6 +3204,12 @@
         "week": 13,
         "week_id": "2026-week-13",
         "rank": 10
+      },
+      {
+        "season": "2026",
+        "week": 14,
+        "week_id": "2026-week-14",
+        "rank": 11
       }
     ]
   },
@@ -3152,8 +3224,8 @@
       "2025",
       "2026"
     ],
-    "total_weeks": 38,
-    "avg_rank": 10.95,
+    "total_weeks": 39,
+    "avg_rank": 10.79,
     "best_rank": 3,
     "worst_rank": 16,
     "weeks_at_1": 0,
@@ -3386,6 +3458,12 @@
         "week": 13,
         "week_id": "2026-week-13",
         "rank": 6
+      },
+      {
+        "season": "2026",
+        "week": 14,
+        "week_id": "2026-week-14",
+        "rank": 5
       }
     ]
   },
@@ -3401,8 +3479,8 @@
       "2025",
       "2026"
     ],
-    "total_weeks": 38,
-    "avg_rank": 9.47,
+    "total_weeks": 39,
+    "avg_rank": 9.46,
     "best_rank": 1,
     "worst_rank": 16,
     "weeks_at_1": 6,
@@ -3635,6 +3713,12 @@
         "week": 13,
         "week_id": "2026-week-13",
         "rank": 11
+      },
+      {
+        "season": "2026",
+        "week": 14,
+        "week_id": "2026-week-14",
+        "rank": 9
       }
     ]
   },
@@ -3650,8 +3734,8 @@
       "2025",
       "2026"
     ],
-    "total_weeks": 38,
-    "avg_rank": 12.18,
+    "total_weeks": 39,
+    "avg_rank": 12.08,
     "best_rank": 4,
     "worst_rank": 16,
     "weeks_at_1": 0,
@@ -3884,6 +3968,12 @@
         "week": 13,
         "week_id": "2026-week-13",
         "rank": 8
+      },
+      {
+        "season": "2026",
+        "week": 14,
+        "week_id": "2026-week-14",
+        "rank": 8
       }
     ]
   },
@@ -3897,8 +3987,8 @@
     "seasons": [
       "2026"
     ],
-    "total_weeks": 14,
-    "avg_rank": 8.86,
+    "total_weeks": 15,
+    "avg_rank": 8.4,
     "best_rank": 1,
     "worst_rank": 16,
     "weeks_at_1": 1,
@@ -3987,6 +4077,12 @@
         "week": 13,
         "week_id": "2026-week-13",
         "rank": 1
+      },
+      {
+        "season": "2026",
+        "week": 14,
+        "week_id": "2026-week-14",
+        "rank": 2
       }
     ]
   }
