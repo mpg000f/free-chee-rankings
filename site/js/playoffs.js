@@ -198,18 +198,20 @@ function championshipSimulator(teams, postseason, playoffProjections, scoreParam
     });
     rounds.push({ games, draws });
   }
-  function advance(round, a, b, trial) {
+  function advance(round, a, b, trial, losers = false) {
     const { games, draws } = rounds[round];
     // Callers supply the higher seed first, including after semifinal reseeding.
     const actual = games.get(matchupKey(a, b));
-    return actual ?? (actual === null || draws[a][trial] >= draws[b][trial] ? a : b);
+    const winner = actual ?? (actual === null || draws[a][trial] >= draws[b][trial] ? a : b);
+    return losers ? (winner === a ? b : a) : winner;
   }
-  return function champion(order, trial) {
-    const survivors = QUARTERFINALS.map(([a, b]) => advance(0, order[a], order[b], trial));
+  return function champion(order, trial, losers = false) {
+    const entrants = losers ? order.slice(PLAYOFF_TEAMS) : order.slice(0, PLAYOFF_TEAMS);
+    const survivors = QUARTERFINALS.map(([a, b]) => advance(0, entrants[a], entrants[b], trial, losers));
     survivors.sort((a, b) => order.indexOf(a) - order.indexOf(b));
-    const finalists = [advance(1, survivors[0], survivors[3], trial), advance(1, survivors[1], survivors[2], trial)];
+    const finalists = [advance(1, survivors[0], survivors[3], trial, losers), advance(1, survivors[1], survivors[2], trial, losers)];
     finalists.sort((a, b) => order.indexOf(a) - order.indexOf(b));
-    return advance(2, ...finalists, trial);
+    return advance(2, ...finalists, trial, losers);
   };
 }
 
@@ -226,9 +228,10 @@ export function createModel({ teams, games, postseason = [], playoffProjections 
   const random = randomSource(114);
   const tiePriorities = Array.from({ length: TRIALS }, () => teams.map(random));
 
-  function run(picks, { includeLeverage = true, includeTitles = true } = {}) {
-    if (includeTitles) champion ??= championshipSimulator(teams, postseason, playoffProjections, scoreParameters);
+  function run(picks, { includeLeverage = true, includeTitles = true, includeRelegation = true } = {}) {
+    if (includeTitles || includeRelegation) champion ??= championshipSimulator(teams, postseason, playoffProjections, scoreParameters);
     const titles = teams.map(() => 0);
+    const lastPlace = teams.map(() => 0);
     const finishes = teams.map(() => Array(teams.length).fill(0));
     const scenarioWins = [...initialWins];
     const scenarioPoints = [...initialPoints];
@@ -268,6 +271,7 @@ export function createModel({ teams, games, postseason = [], playoffProjections 
       for (let place = 0; place < order.length; place++) finishes[order[place]][place]++;
 
       if (includeTitles) titles[champion(order, trial)]++;
+      if (includeRelegation) lastPlace[champion(order, trial, true)]++;
       if (!includeLeverage) continue;
 
       for (const game of games) {
@@ -316,7 +320,7 @@ export function createModel({ teams, games, postseason = [], playoffProjections 
     const guaranteed = teamIds.map(id =>
       teamIds.filter(other => other !== id && maxWins[other] >= minWins[id]).length < PLAYOFF_TEAMS ||
       teamIds.filter(other => minWins[other] > maxWins[id]).length >= PLAYOFF_TEAMS);
-    return { standings, qualifying, leverage, finishes, titles, guaranteed };
+    return { standings, qualifying, leverage, finishes, titles, lastPlace, guaranteed };
   }
   return { run };
 }
@@ -532,7 +536,7 @@ async function init() {
           }
         }
       }
-      const { standings, qualifying, leverage, finishes, guaranteed } = result;
+      const { standings, qualifying, leverage, finishes, guaranteed, lastPlace } = result;
       if (team >= 0) {
         for (const select of personalGames.querySelectorAll('select')) {
           const pick = picks[Number(select.dataset.personalGame)];
@@ -544,6 +548,8 @@ async function init() {
         const places = finishes[team].flatMap((count, index) => count === mostLikely ? [`#${index + 1}`] : []);
         get('personal-playoff-odds').textContent = playoffPercent(qualifying[team], guaranteed[team]);
         get('personal-title-odds').textContent = titleLines.get(teams[team].owner) ?? '—';
+        get('personal-last-place-odds').textContent = percent(lastPlace[team]);
+        get('personal-last-place-line').textContent = americanOdds(lastPlace[team]);
         get('personal-finish').textContent = places.join(' or ');
         get('personal-finish-odds').textContent = `${percent(mostLikely)} of simulations${places.length > 1 ? ' each' : ''}`;
       }
@@ -561,7 +567,7 @@ async function init() {
         const { owner, name } = teams[id];
         return `<tr class="${classes}"><td>${index + 1}</td><th scope="row">${escapeHtml(owner)}<small>${escapeHtml(name)}</small></th>
           <td>${record(teams[id])}</td><td>${projected}</td><td>${pf.toFixed(2)}</td>
-          <td>${escapeHtml(playoffPercent(qualifying[id], guaranteed[id]))}</td><td>${titleLines.get(owner) ?? '—'}</td></tr>`;
+          <td>${escapeHtml(playoffPercent(qualifying[id], guaranteed[id]))}</td><td>${titleLines.get(owner) ?? '—'}</td><td>${escapeHtml(percent(lastPlace[id]))}<small>${americanOdds(lastPlace[id])}</small></td></tr>`;
       }).join('');
       get('playoff-bracket').innerHTML = [0, 3, 1, 2].map(seed => {
         const opponent = PLAYOFF_TEAMS - 1 - seed;

@@ -143,7 +143,7 @@ def main():
             active_week = min((game["week"] for game in schedule["upcoming"]), default=17)
         for week in range(REG_SEASON_LAST_WEEK + 1, min(active_week if refresh_titles else 14, 17) + 1):
             for row in pull_week_scores(oauth, league, week, include_projections=True):
-                if not row["is_playoffs"]:
+                if not (row["is_playoffs"] or row.get("is_consolation")):
                     continue
                 game = {"season": season, "week": week, "playoff": True,
                         "o1": team_keys[row["team_1_key"]], "o2": team_keys[row["team_2_key"]]}
