@@ -548,8 +548,7 @@ async function init() {
         const places = finishes[team].flatMap((count, index) => count === mostLikely ? [`#${index + 1}`] : []);
         get('personal-playoff-odds').textContent = playoffPercent(qualifying[team], guaranteed[team]);
         get('personal-title-odds').textContent = titleLines.get(teams[team].owner) ?? '—';
-        get('personal-last-place-odds').textContent = percent(lastPlace[team]);
-        get('personal-last-place-line').textContent = americanOdds(lastPlace[team]);
+        get('personal-last-place-odds').textContent = americanOdds(lastPlace[team]);
         get('personal-finish').textContent = places.join(' or ');
         get('personal-finish-odds').textContent = `${percent(mostLikely)} of simulations${places.length > 1 ? ' each' : ''}`;
       }
@@ -567,7 +566,12 @@ async function init() {
         const { owner, name } = teams[id];
         return `<tr class="${classes}"><td>${index + 1}</td><th scope="row">${escapeHtml(owner)}<small>${escapeHtml(name)}</small></th>
           <td>${record(teams[id])}</td><td>${projected}</td><td>${pf.toFixed(2)}</td>
-          <td>${escapeHtml(playoffPercent(qualifying[id], guaranteed[id]))}</td><td>${titleLines.get(owner) ?? '—'}</td><td>${escapeHtml(percent(lastPlace[id]))}<small>${americanOdds(lastPlace[id])}</small></td></tr>`;
+          <td>${escapeHtml(playoffPercent(qualifying[id], guaranteed[id]))}</td><td>${titleLines.get(owner) ?? '—'}</td><td>${americanOdds(lastPlace[id])}</td></tr>`;
+      }).join('');
+      get('relegation-bracket').innerHTML = [8, 9, 10, 11].map(seed => {
+        const opponent = LEAGUE_TEAMS + PLAYOFF_TEAMS - 1 - seed;
+        return `<li><strong>${seed + 1}</strong> ${escapeHtml(teams[standings[seed].id].owner)} vs.
+          <strong>${opponent + 1}</strong> ${escapeHtml(teams[standings[opponent].id].owner)}</li>`;
       }).join('');
       get('playoff-bracket').innerHTML = [0, 3, 1, 2].map(seed => {
         const opponent = PLAYOFF_TEAMS - 1 - seed;
