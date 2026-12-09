@@ -286,7 +286,10 @@ def build():
                     finals += 1
                 elif fin == "Semifinal Loss":
                     semis += 1
-                if st and st < best_standing:
+                # a season still being played is not a finish: before this guard
+                # Paul's card read "Best #1" off a 2026 he had not finished, while
+                # his best completed season was 10th.
+                if st and fin != "In Progress" and st < best_standing:
                     best_standing = st
 
         # biggest rival = most-played opponent
