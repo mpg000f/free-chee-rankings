@@ -26932,11 +26932,11 @@
   {
     "week": 14,
     "team_key": "470.l.165433.t.16",
-    "player_key": "470.p.33423",
-    "player_name": "Javonte Williams",
+    "player_key": "470.p.40962",
+    "player_name": "Blake Corum",
     "display_position": "RB",
     "points": 0.0,
-    "season_points": 215.3
+    "season_points": 148.5
   },
   {
     "week": 14,
@@ -26959,38 +26959,20 @@
   {
     "week": 14,
     "team_key": "470.l.165433.t.16",
-    "player_key": "470.p.42691",
-    "player_name": "Sam Roush",
-    "display_position": "TE",
-    "points": 0.0,
-    "season_points": 16.1
-  },
-  {
-    "week": 14,
-    "team_key": "470.l.165433.t.16",
-    "player_key": "470.p.40962",
-    "player_name": "Blake Corum",
-    "display_position": "RB",
-    "points": 0.0,
-    "season_points": 148.5
-  },
-  {
-    "week": 14,
-    "team_key": "470.l.165433.t.16",
-    "player_key": "470.p.34320",
-    "player_name": "Jordan Mason",
-    "display_position": "RB",
-    "points": 0.0,
-    "season_points": 60.5
-  },
-  {
-    "week": 14,
-    "team_key": "470.l.165433.t.16",
     "player_key": "470.p.31056",
     "player_name": "Mark Andrews",
     "display_position": "TE",
     "points": 0.0,
     "season_points": 60.8
+  },
+  {
+    "week": 14,
+    "team_key": "470.l.165433.t.16",
+    "player_key": "470.p.40908",
+    "player_name": "Ladd McConkey",
+    "display_position": "WR",
+    "points": 0.0,
+    "season_points": 80.3
   },
   {
     "week": 14,
@@ -27004,20 +26986,38 @@
   {
     "week": 14,
     "team_key": "470.l.165433.t.16",
+    "player_key": "470.p.33423",
+    "player_name": "Javonte Williams",
+    "display_position": "RB",
+    "points": 0.0,
+    "season_points": 215.3
+  },
+  {
+    "week": 14,
+    "team_key": "470.l.165433.t.16",
+    "player_key": "470.p.42691",
+    "player_name": "Sam Roush",
+    "display_position": "TE",
+    "points": 0.0,
+    "season_points": 16.1
+  },
+  {
+    "week": 14,
+    "team_key": "470.l.165433.t.16",
+    "player_key": "470.p.34320",
+    "player_name": "Jordan Mason",
+    "display_position": "RB",
+    "points": 0.0,
+    "season_points": 60.5
+  },
+  {
+    "week": 14,
+    "team_key": "470.l.165433.t.16",
     "player_key": "470.p.40084",
     "player_name": "Rashee Rice",
     "display_position": "WR",
     "points": 0.0,
     "season_points": 82.8
-  },
-  {
-    "week": 14,
-    "team_key": "470.l.165433.t.16",
-    "player_key": "470.p.40908",
-    "player_name": "Ladd McConkey",
-    "display_position": "WR",
-    "points": 0.0,
-    "season_points": 80.3
   },
   {
     "week": 14,
