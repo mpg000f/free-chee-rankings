@@ -381,10 +381,12 @@ export function roundAmericanLine(line) {
 export async function loadWeeklyTitleOdds() {
   const response = await fetch(CHAMPIONSHIP_SNAPSHOT_URL, { cache: 'no-store', signal: AbortSignal.timeout(6000) });
   if (!response.ok) throw new Error('Weekly championship snapshot unavailable');
-  const schedule = seasonFromSchedule(await response.json());
+  const snapshot = await response.json();
+  const schedule = seasonFromSchedule(snapshot);
   const { titles } = createModel(schedule, { weeklyBoard: true }).run([], { includeLeverage: false });
   return {
     season: schedule.season,
+    asOf: snapshot.asOf,
     lines: new Map(schedule.teams.map(({ owner }, id) => [owner, americanOdds(titles[id])])),
   };
 }
@@ -439,7 +441,14 @@ async function init() {
     const model = createModel(schedule);
     const matchups = get('playoff-matchups');
     const titleLines = weeklyBoard?.season === season ? weeklyBoard.lines : new Map();
-    if (!titleLines.size) get('playoff-title-note').textContent = 'Weekly title lines are temporarily unavailable.';
+    if (!titleLines.size) get('playoff-title-note').textContent = 'Published title lines are temporarily unavailable.';
+    else {
+      const timestamp = new Date(weeklyBoard.asOf);
+      const label = Number.isFinite(timestamp.getTime()) ? new Intl.DateTimeFormat('en-US', {
+        timeZone: 'America/New_York', month: 'short', day: 'numeric', hour: 'numeric', minute: '2-digit', timeZoneName: 'short',
+      }).format(timestamp) : 'timestamp unavailable';
+      get('playoff-title-note').textContent = `Championship board saved ${label}. Title lines use this separate snapshot and do not change with your scenario picks.`;
+    }
     const teamSelect = get('playoff-team');
     const gameSelect = get('playoff-game');
     const personalGames = get('playoff-personal-games');
