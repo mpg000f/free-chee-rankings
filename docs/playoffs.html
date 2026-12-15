@@ -144,7 +144,7 @@
           <p class="playoff-note">Winners advance. The semifinals reseed: the highest remaining seed plays the lowest.</p>
           <div id="playoff-bracket"></div>
           <h3 id="relegation-heading" class="playoff-bracket-title">Relegation matchup odds</h3>
-          <p class="playoff-note">These are odds to win the matchup and escape relegation. Losers continue. No reseeding: the 9–16 loser faces the 12–13 loser; the 10–15 loser faces the 11–14 loser.</p>
+          <p class="playoff-note">These are odds to win the matchup and escape relegation. Losers continue. The semifinals reseed: the highest remaining seed faces the lowest remaining seed.</p>
           <div id="relegation-bracket" aria-labelledby="relegation-heading"></div>
           <p class="playoff-note">Win odds are conditional on the two teams meeting; chance of meeting shows how often that pairing occurs in the simulations. Future rounds show possible pairings. Lines have no vig and are rounded to the nearest 10. Before the regular season ends, seeds follow your projected standings.</p>
         </section>
@@ -156,7 +156,7 @@
           <p><strong>We assume everyone sets their best lineup.</strong> The model takes the latest Yahoo rosters and uses weekly RotoWire projections to fill every legal starting slot, including flex and superflex. Once a player kicks off, their starter or bench spot is locked and any points already scored carry forward. If we can’t build an optimized projection, we use Yahoo’s set-lineup projection or the team’s season scoring average, nudged toward the league average. The more points already on the board, the less room there is for the score to move. As long as someone can still score, the game stays live in the model.</p>
           <p>Both sides of each matchup use the same projection source. We screen for current-week inactives and doubtful players, and can use a projected Yahoo free agent if there’s no healthy kicker or defense available on the roster. Each simulation gives a team a small strength adjustment that carries across its remaining games. Playoff odds above 99.9% or below 0.1% can mean the outcome never went the other way in our simulations.</p>
           <p><strong>Title odds play out the whole bracket.</strong> The top eight go into the Week 15 quarterfinals. The highest remaining seed gets the lowest in Week 16, and the winners play for the title in Week 17. We use each week’s optimized projections. The higher seed advances on an exact score tie in the simulation.</p>
-          <p><strong>Last place follows the losing bracket.</strong> Seeds 9–16 start Week 15 paired 9 vs. 16, 10 vs. 15, 11 vs. 14, and 12 vs. 13. Winners are safe; losers continue. The bracket does not reseed: in Week 16, the loser of 9–16 plays the loser of 12–13, and the loser of 10–15 plays the loser of 11–14. The final two play in Week 17. The loser of all three games finishes last. The higher seed wins an exact score tie. We use the same weekly projections and scoring variation as the title bracket; remaining regular-season picks determine who enters and their seeds.</p>
+          <p><strong>Last place follows the losing bracket.</strong> Seeds 9–16 start Week 15 paired 9 vs. 16, 10 vs. 15, 11 vs. 14, and 12 vs. 13. Winners are safe; losers continue. The bracket reseeds in Week 16: the highest remaining seed plays the lowest, and the other two losers meet. The final two play in Week 17. The loser of all three games finishes last. The higher seed wins an exact score tie. We use the same weekly projections and scoring variation as the title bracket; remaining regular-season picks determine who enters and their seeds.</p>
         </details>
       </div>
     </div>
@@ -167,7 +167,7 @@
   </footer>
 
   <script src="js/data-loader.js?v=333bc8ffdf"></script>
-  <script src="js/playoffs.js?v=3c51beb267" type="module"></script>
+  <script src="js/playoffs.js?v=541d580176" type="module"></script>
   <script src="js/nav-menu.js?v=1c4ce25fc9"></script>
 </body>
 </html>
