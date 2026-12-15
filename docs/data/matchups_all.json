@@ -7266,17 +7266,18 @@
    "t2": "Pigs on the 7th Rank",
    "p2": 102.86,
    "consolation": false
-  }
- ],
- "upcoming": [
+  },
   {
    "season": "2026",
    "week": 14,
    "playoff": false,
    "o1": "TJ",
    "t1": "Boone",
+   "p1": 145.9,
    "o2": "Kevin",
-   "t2": "Tuanigamanuolepola Donny"
+   "t2": "Tuanigamanuolepola Donny",
+   "p2": 138.68,
+   "consolation": false
   },
   {
    "season": "2026",
@@ -7284,8 +7285,11 @@
    "playoff": false,
    "o1": "Boyle",
    "t1": "Shough and F#ck",
+   "p1": 159.58,
    "o2": "Justin",
-   "t2": "Phenom"
+   "t2": "Phenom",
+   "p2": 138.0,
+   "consolation": false
   },
   {
    "season": "2026",
@@ -7293,8 +7297,11 @@
    "playoff": false,
    "o1": "TK",
    "t1": "Nick Wright Barely Legal",
+   "p1": 62.7,
    "o2": "Mikey",
-   "t2": "Pelosi's Powder"
+   "t2": "Pelosi's Powder",
+   "p2": 90.68,
+   "consolation": false
   },
   {
    "season": "2026",
@@ -7302,8 +7309,11 @@
    "playoff": false,
    "o1": "Mitch",
    "t1": "Charles Dickens",
+   "p1": 101.88,
    "o2": "Ger",
-   "t2": "Ger"
+   "t2": "Ger",
+   "p2": 124.72,
+   "consolation": false
   },
   {
    "season": "2026",
@@ -7311,8 +7321,11 @@
    "playoff": false,
    "o1": "Gallo",
    "t1": "Free Paid",
+   "p1": 100.64,
    "o2": "Paul",
-   "t2": "Hello Darkness My Old Friend"
+   "t2": "Hello Darkness My Old Friend",
+   "p2": 89.92,
+   "consolation": false
   },
   {
    "season": "2026",
@@ -7320,8 +7333,11 @@
    "playoff": false,
    "o1": "Joey",
    "t1": "Stewed C",
+   "p1": 77.82,
    "o2": "Chris",
-   "t2": "Ginny Sack"
+   "t2": "Ginny Sack",
+   "p2": 138.8,
+   "consolation": false
   },
   {
    "season": "2026",
@@ -7329,8 +7345,11 @@
    "playoff": false,
    "o1": "Matt",
    "t1": "The Art of the Deal",
+   "p1": 131.36,
    "o2": "Deez",
-   "t2": "Pigs on the 7th Rank"
+   "t2": "Pigs on the 7th Rank",
+   "p2": 105.62,
+   "consolation": false
   },
   {
    "season": "2026",
@@ -7338,8 +7357,49 @@
    "playoff": false,
    "o1": "Connor",
    "t1": "Healthy as a Fucking Rhino",
+   "p1": 133.18,
    "o2": "Sweeney",
-   "t2": "Work Ass"
+   "t2": "Work Ass",
+   "p2": 56.44,
+   "consolation": false
+  }
+ ],
+ "upcoming": [
+  {
+   "season": "2026",
+   "week": 15,
+   "playoff": true,
+   "o1": "TJ",
+   "t1": "Boone",
+   "o2": "Ger",
+   "t2": "Ger"
+  },
+  {
+   "season": "2026",
+   "week": 15,
+   "playoff": true,
+   "o1": "TK",
+   "t1": "Nick Wright Barely Legal",
+   "o2": "Mikey",
+   "t2": "Pelosi's Powder"
+  },
+  {
+   "season": "2026",
+   "week": 15,
+   "playoff": true,
+   "o1": "Gallo",
+   "t1": "Free Paid",
+   "o2": "Paul",
+   "t2": "Hello Darkness My Old Friend"
+  },
+  {
+   "season": "2026",
+   "week": 15,
+   "playoff": true,
+   "o1": "Connor",
+   "t1": "Healthy as a Fucking Rhino",
+   "o2": "Kevin",
+   "t2": "Tuanigamanuolepola Donny"
   }
  ]
 }
