@@ -29,7 +29,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Oswald:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/style.css?v=5bce7805e6">
-  <link rel="stylesheet" href="css/playoffs.css?v=74c875211e">
+  <link rel="stylesheet" href="css/playoffs.css?v=a1aa5d8c76">
 </head>
 <body>
   <nav class="navbar">
@@ -79,7 +79,7 @@
     <main class="page-container playoff-page">
     <header class="playoff-header">
       <h1>Playoff Model</h1>
-      <p>Pick the remaining games and see who gets in—and who risks last place.</p>
+      <p>See matchup win odds, the championship path and the relegation bracket.</p>
       <p id="playoff-season" class="playoff-note" role="status">Loading league results…</p>
       <p id="playoff-feed" class="playoff-note"></p>
       <p id="playoff-lineups" class="playoff-note"></p>
@@ -140,18 +140,13 @@
           <p class="playoff-note">Weekly title lines match the Committee Sportsbook. American odds are rounded to the nearest 10, with no vig. A dash means no line is available.</p>
           <p class="playoff-note">Last place means losing three straight in the Week 15–17 relegation bracket, not finishing 16th in the regular season. Seeds 9–16 enter; winners escape. These odds update with your picks. A dash means no sportsbook line is available; it does not necessarily mean mathematical safety.</p>
           <p id="playoff-title-note" class="playoff-note"></p>
-          <h3 class="playoff-bracket-title">Projected quarterfinals</h3>
-          <ul id="playoff-bracket" class="playoff-bracket"></ul>
-          <h3 id="relegation-heading" class="playoff-bracket-title">Projected relegation / consolation bracket</h3>
-          <p class="playoff-note">Week 15 · Seeds reflect the projected standings above and update with your picks. Winners escape; losers continue toward last place.</p>
-          <ul id="relegation-bracket" class="playoff-bracket" aria-labelledby="relegation-heading"></ul>
-          <h4 class="playoff-bracket-title">Week 16 · Relegation semifinals</h4>
-          <ul class="playoff-bracket">
-            <li>Loser of 9 vs. 16 faces loser of 12 vs. 13</li>
-            <li>Loser of 10 vs. 15 faces loser of 11 vs. 14</li>
-          </ul>
-          <h4 class="playoff-bracket-title">Week 17 · Last-place game</h4>
-          <ul class="playoff-bracket"><li>The two Week 16 losers meet. The loser finishes last.</li></ul>
+          <h3 class="playoff-bracket-title">Championship matchup odds</h3>
+          <p class="playoff-note">Winners advance. The semifinals reseed: the highest remaining seed plays the lowest.</p>
+          <div id="playoff-bracket"></div>
+          <h3 id="relegation-heading" class="playoff-bracket-title">Relegation matchup odds</h3>
+          <p class="playoff-note">These are odds to win the matchup and escape relegation. Losers continue. No reseeding: the 9–16 loser faces the 12–13 loser; the 10–15 loser faces the 11–14 loser.</p>
+          <div id="relegation-bracket" aria-labelledby="relegation-heading"></div>
+          <p class="playoff-note">Win odds are conditional on the two teams meeting; chance of meeting shows how often that pairing occurs in the simulations. Future rounds show possible pairings. Lines have no vig and are rounded to the nearest 10. Before the regular season ends, seeds follow your projected standings.</p>
         </section>
 
         <details class="playoff-panel playoff-method">
@@ -172,7 +167,7 @@
   </footer>
 
   <script src="js/data-loader.js?v=333bc8ffdf"></script>
-  <script src="js/playoffs.js?v=b79eaf1d9f" type="module"></script>
+  <script src="js/playoffs.js?v=3c51beb267" type="module"></script>
   <script src="js/nav-menu.js?v=1c4ce25fc9"></script>
 </body>
 </html>

@@ -73,3 +73,10 @@
 @media (max-width: 780px) {
   .playoff-personal-body { grid-template-columns: minmax(0, 1fr); }
 }
+
+.playoff-matchup-odds caption { text-align: left; font-weight: 700; padding: .6rem 0; color: var(--text); }
+.playoff-matchup-odds td:first-child, .playoff-matchup-odds th:first-child { text-align: left; }
+.playoff-matchup-odds td:nth-child(2), .playoff-matchup-odds th:nth-child(2) { text-align: right; }
+.playoff-matchup-odds td:nth-child(2) span { display: block; padding: .3rem 0; white-space: nowrap; }
+.playoff-matchup-odds .playoff-versus { display: block; font-size: .72rem; color: var(--text-dim); margin: .15rem 0; }
+.playoff-matchup-odds td { vertical-align: middle; }

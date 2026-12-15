@@ -205,12 +205,26 @@ function championshipSimulator(teams, postseason, playoffProjections, scoreParam
     const winner = actual ?? (actual === null || draws[a][trial] >= draws[b][trial] ? a : b);
     return losers ? (winner === a ? b : a) : winner;
   }
-  return function champion(order, trial, losers = false) {
+  return function champion(order, trial, losers = false, matchups) {
     const entrants = losers ? order.slice(PLAYOFF_TEAMS) : order.slice(0, PLAYOFF_TEAMS);
     const play = (round, a, b) => {
       // Fixed relegation paths still award an exact tie to the higher seed.
       if (order.indexOf(a) > order.indexOf(b)) [a, b] = [b, a];
-      return advance(round, a, b, trial, losers);
+      const advanced = advance(round, a, b, trial, losers);
+      if (matchups) {
+        const key = `${losers ? 'relegation' : 'championship'}:${round}:${a}:${b}`;
+        let row = matchups.get(key);
+        if (!row) {
+          row = { bracket: losers ? 'relegation' : 'championship', week: 15 + round,
+            a, b, meetings: 0, winsA: 0, winsB: 0 };
+          matchups.set(key, row);
+        }
+        const winner = losers ? (advanced === a ? b : a) : advanced;
+        row.meetings++;
+        row.winsA += Number(winner === a);
+        row.winsB += Number(winner === b);
+      }
+      return advanced;
     };
     const survivors = QUARTERFINALS.map(([a, b]) => play(0, entrants[a], entrants[b]));
     if (!losers) survivors.sort((a, b) => order.indexOf(a) - order.indexOf(b));
@@ -235,8 +249,9 @@ export function createModel({ teams, games, postseason = [], playoffProjections 
   const random = randomSource(114);
   const tiePriorities = Array.from({ length: TRIALS }, () => teams.map(random));
 
-  function run(picks, { includeLeverage = true, includeTitles = true, includeRelegation = true } = {}) {
-    if (includeTitles || includeRelegation) champion ??= championshipSimulator(teams, postseason, playoffProjections, scoreParameters);
+  function run(picks, { includeLeverage = true, includeTitles = true, includeRelegation = true, includeMatchups = true } = {}) {
+    if (includeTitles || includeRelegation || includeMatchups) champion ??= championshipSimulator(teams, postseason, playoffProjections, scoreParameters);
+    const matchups = new Map();
     const titles = teams.map(() => 0);
     const lastPlace = teams.map(() => 0);
     const finishes = teams.map(() => Array(teams.length).fill(0));
@@ -277,8 +292,14 @@ export function createModel({ teams, games, postseason = [], playoffProjections 
       const order = [...teamIds].sort(compare);
       for (let place = 0; place < order.length; place++) finishes[order[place]][place]++;
 
-      if (includeTitles) titles[champion(order, trial)]++;
-      if (includeRelegation) lastPlace[champion(order, trial, true)]++;
+      if (includeTitles || includeMatchups) {
+        const winner = champion(order, trial, false, includeMatchups ? matchups : null);
+        if (includeTitles) titles[winner]++;
+      }
+      if (includeRelegation || includeMatchups) {
+        const loser = champion(order, trial, true, includeMatchups ? matchups : null);
+        if (includeRelegation) lastPlace[loser]++;
+      }
       if (!includeLeverage) continue;
 
       for (const game of games) {
@@ -327,7 +348,7 @@ export function createModel({ teams, games, postseason = [], playoffProjections 
     const guaranteed = teamIds.map(id =>
       teamIds.filter(other => other !== id && maxWins[other] >= minWins[id]).length < PLAYOFF_TEAMS ||
       teamIds.filter(other => minWins[other] > maxWins[id]).length >= PLAYOFF_TEAMS);
-    return { standings, qualifying, leverage, finishes, titles, lastPlace, guaranteed };
+    return { standings, qualifying, leverage, finishes, titles, lastPlace, guaranteed, matchups: [...matchups.values()] };
   }
   return { run };
 }
@@ -575,16 +596,38 @@ async function init() {
           <td>${record(teams[id])}</td><td>${projected}</td><td>${pf.toFixed(2)}</td>
           <td>${escapeHtml(playoffPercent(qualifying[id], guaranteed[id]))}</td><td>${titleLines.get(owner) ?? '—'}</td><td>${americanOdds(lastPlace[id])}</td></tr>`;
       }).join('');
-      get('relegation-bracket').innerHTML = [8, 9, 10, 11].map(seed => {
-        const opponent = LEAGUE_TEAMS + PLAYOFF_TEAMS - 1 - seed;
-        return `<li><strong>${seed + 1}</strong> ${escapeHtml(teams[standings[seed].id].owner)} vs.
-          <strong>${opponent + 1}</strong> ${escapeHtml(teams[standings[opponent].id].owner)}</li>`;
-      }).join('');
-      get('playoff-bracket').innerHTML = [0, 3, 1, 2].map(seed => {
-        const opponent = PLAYOFF_TEAMS - 1 - seed;
-        return `<li><strong>${seed + 1}</strong> ${escapeHtml(teams[standings[seed].id].owner)} vs.
-          <strong>${opponent + 1}</strong> ${escapeHtml(teams[standings[opponent].id].owner)}</li>`;
-      }).join('');
+      const seedOf = id => standings.findIndex(team => team.id === id) + 1;
+      const teamLabel = id => `<strong>#${seedOf(id)} ${escapeHtml(teams[id].owner)}</strong><small>${escapeHtml(teams[id].name)}</small>`;
+      function renderMatchups(bracket) {
+        const rows = result.matchups.filter(row => row.bracket === bracket);
+        return [15, 16, 17].map(week => {
+          const slate = rows.filter(row => row.week === week).sort((a, b) =>
+            b.meetings - a.meetings || seedOf(a.a) - seedOf(b.a) || seedOf(a.b) - seedOf(b.b));
+          const label = week === 15 ? (bracket === 'championship' ? 'Quarterfinals' : 'First round') :
+            week === 16 ? 'Semifinals' : (bracket === 'championship' ? 'Championship' : 'Last-place game');
+          const table = `<div class="playoff-table-wrap"><table class="playoff-table playoff-matchup-odds">
+            <caption>Week ${week} · ${label}</caption>
+            <thead><tr><th scope="col">Matchup</th><th scope="col">Win probability / line</th><th scope="col">Chance of meeting</th></tr></thead>
+            <tbody>${slate.map(row => {
+              const probability = row.winsA / row.meetings;
+              const line = count => americanOdds(Math.round(TRIALS * count / row.meetings));
+              const estimate = week === 15 ? [row.a, row.b].map(id => {
+                const owner = teams[id].owner;
+                if (Number.isFinite(schedule.playoffProjections[week]?.[owner])) return 'weekly projection';
+                const game = schedule.postseason.find(g => g.week === week && [g.o1, g.o2].includes(owner));
+                return game?.live || game?.optimized ? 'current matchup projection' : 'historical scoring';
+              }) : [];
+              return `<tr><td>${teamLabel(row.a)}<span class="playoff-versus">vs.</span>${teamLabel(row.b)}
+                ${estimate.length ? `<small>Model: ${escapeHtml([...new Set(estimate)].join(' / '))}</small>` : ''}</td>
+                <td><span>${(100 * probability).toFixed(1)}% / ${line(row.winsA)}</span>
+                <span>${(100 * (1 - probability)).toFixed(1)}% / ${line(row.winsB)}</span></td>
+                <td>${percent(row.meetings)}</td></tr>`;
+            }).join('')}</tbody></table></div>`;
+          return week === 15 ? table : `<details class="playoff-week"><summary>Week ${week} · ${label} · possible matchups</summary>${table}</details>`;
+        }).join('');
+      }
+      get('playoff-bracket').innerHTML = renderMatchups('championship');
+      get('relegation-bracket').innerHTML = renderMatchups('relegation');
     }
 
     function updatePick(target) {

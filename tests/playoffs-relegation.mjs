@@ -24,13 +24,40 @@ for (const n of result.lastPlace) {
 }
 console.log('Relegation bracket checks passed. Current odds:');
 console.log(JSON.stringify(schedule.teams.map((t,i)=>({owner:t.owner,risk:result.lastPlace[i]/100,line:americanOdds(result.lastPlace[i])})).sort((a,b)=>b.risk-a.risk),null,2));
-const focus=schedule.games.find(g=>schedule.teams[g.a].owner==='Boyle'||schedule.teams[g.b].owner==='Boyle');
+// Keep a real Week 14 fixture even after the live snapshot settles.
+const pendingSnapshot = structuredClone(snapshot);
+const week14 = pendingSnapshot.games.filter(g => g.week === 14);
+pendingSnapshot.games = pendingSnapshot.games.filter(g => g.week !== 14);
+pendingSnapshot.upcoming = week14.map(({p1, p2, ...g}) => g);
+const pending = seasonFromSchedule(pendingSnapshot);
+const focus=pending.games.find(g=>pending.teams[g.a].owner==='Boyle'||pending.teams[g.b].owner==='Boyle');
 assert.ok(focus);
-const first=Array(schedule.games.length).fill('');first[focus.id]='first';
+const first=Array(pending.games.length).fill('');first[focus.id]='first';
 const second=[...first];second[focus.id]='second';
-assert.notDeepEqual(createModel(schedule).run(first,{includeLeverage:false}).lastPlace,createModel(schedule).run(second,{includeLeverage:false}).lastPlace);
+assert.notDeepEqual(createModel(pending).run(first,{includeLeverage:false}).lastPlace,createModel(pending).run(second,{includeLeverage:false}).lastPlace);
 console.log('Week 14 result changes last-place odds.');
 // Mixed first-round outcomes must retain paths, rather than reseeding losers.
 const fixedPath=[game(15,8,15,80,100),game(15,11,12,100,80),game(15,9,14,80,100),game(15,10,13,100,80),game(16,8,12,80,100),game(16,9,13,100,80),game(17,8,13,80,100)];
 assert.equal(createModel({teams,games:[],postseason:fixedPath}).run([], {includeLeverage:false}).lastPlace[8],10000);
 console.log('Fixed relegation paths verified for mixed first-round results.');
+
+// Matchup win counts partition every meeting; each round has 4, 2, 1 games.
+for (const bracket of ['championship', 'relegation']) {
+  for (const [round, count] of [4, 2, 1].entries()) {
+    const rows=result.matchups.filter(m=>m.bracket===bracket && m.week===15+round);
+    assert.equal(rows.reduce((sum,m)=>sum+m.meetings,0), count*10000);
+    for (const m of rows) assert.equal(m.winsA+m.winsB,m.meetings);
+  }
+}
+const baseline=createModel(schedule).run([], {includeLeverage:false,includeMatchups:false});
+assert.deepEqual(result.titles,baseline.titles);
+assert.deepEqual(result.lastPlace,baseline.lastPlace);
+// Lower-seed upsets: championship must reseed, relegation must keep paths.
+const opening=[game(15,0,7,80,100),game(15,3,4,100,80),game(15,1,6,100,80),game(15,2,5,100,80)];
+const reseeded=createModel({teams,games:[],postseason:opening}).run([], {includeLeverage:false});
+const semis=reseeded.matchups.filter(m=>m.bracket==='championship'&&m.week===16);
+assert.deepEqual(semis.map(m=>[m.a,m.b]).sort(),[[1,7],[2,3]]);
+const fixed=createModel({teams,games:[],postseason:fixedPath}).run([], {includeLeverage:false});
+assert.deepEqual(fixed.matchups.filter(m=>m.bracket==='relegation'&&m.week===16).map(m=>[m.a,m.b]).sort(),[[8,12],[9,13]]);
+assert.equal(fixed.matchups.find(m=>m.bracket==='relegation'&&m.week===17).winsB,10000);
+console.log('Matchup odds, championship reseeding and fixed relegation paths verified.');
