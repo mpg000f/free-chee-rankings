@@ -75,7 +75,7 @@
         },
         {
           "rank": 7,
-          "team_name": "Marvin’s Receiver Room",
+          "team_name": "Marvin\u2019s Receiver Room",
           "owner": "Paul",
           "movement": null,
           "tier": "WDTDI",
@@ -260,7 +260,7 @@
         },
         {
           "rank": 8,
-          "team_name": "Marvin’s Receiver Room",
+          "team_name": "Marvin\u2019s Receiver Room",
           "owner": "Paul",
           "movement": -1,
           "tier": null,
@@ -411,7 +411,7 @@
         },
         {
           "rank": 6,
-          "team_name": "Marvin’s Receiver Room",
+          "team_name": "Marvin\u2019s Receiver Room",
           "owner": "Paul",
           "movement": 2,
           "tier": null,
@@ -584,7 +584,7 @@
         },
         {
           "rank": 6,
-          "team_name": "Marvin’s Receiver Room",
+          "team_name": "Marvin\u2019s Receiver Room",
           "owner": "Paul",
           "movement": 0,
           "tier": null,
@@ -743,7 +743,7 @@
         },
         {
           "rank": 5,
-          "team_name": "Marvin’s Receiver Room",
+          "team_name": "Marvin\u2019s Receiver Room",
           "owner": "Paul",
           "movement": 1,
           "tier": "Contenders",
@@ -978,7 +978,7 @@
         },
         {
           "rank": 10,
-          "team_name": "Marvin’s Receiver Room",
+          "team_name": "Marvin\u2019s Receiver Room",
           "owner": "Paul",
           "movement": -5,
           "tier": "Probably Dogwater",
@@ -1144,7 +1144,7 @@
         },
         {
           "rank": 10,
-          "team_name": "Marvin’s Receiver Room",
+          "team_name": "Marvin\u2019s Receiver Room",
           "owner": "Paul",
           "movement": 0,
           "tier": "Playoff Longshots",
@@ -1327,7 +1327,7 @@
         },
         {
           "rank": 12,
-          "team_name": "Marvin’s Receiver Room",
+          "team_name": "Marvin\u2019s Receiver Room",
           "owner": "Paul",
           "movement": -2,
           "tier": null,
@@ -1510,7 +1510,7 @@
         },
         {
           "rank": 16,
-          "team_name": "Marvin’s Receiver Room",
+          "team_name": "Marvin\u2019s Receiver Room",
           "owner": "Paul",
           "movement": -4,
           "tier": "The Pig Farm",
@@ -1656,7 +1656,7 @@
         },
         {
           "rank": 16,
-          "team_name": "Marvin’s Receiver Room",
+          "team_name": "Marvin\u2019s Receiver Room",
           "owner": "Paul",
           "movement": 0,
           "tier": "The Pig Farm",
@@ -1794,7 +1794,7 @@
         },
         {
           "rank": 15,
-          "team_name": "Marvin’s Receiver Room",
+          "team_name": "Marvin\u2019s Receiver Room",
           "owner": "Paul",
           "movement": 1,
           "tier": "Pig Farm",
@@ -5577,7 +5577,7 @@
         },
         {
           "rank": 9,
-          "team_name": "🍾💼🥰",
+          "team_name": "\ud83c\udf7e\ud83d\udcbc\ud83e\udd70",
           "owner": "Ger",
           "movement": -1,
           "tier": "The Committee Is Taking Calls",
@@ -5731,7 +5731,7 @@
         },
         {
           "rank": 9,
-          "team_name": "🍾💼🥰",
+          "team_name": "\ud83c\udf7e\ud83d\udcbc\ud83e\udd70",
           "owner": "Ger",
           "movement": 0,
           "tier": null,
@@ -6109,7 +6109,7 @@
       "season": "2026",
       "week": 12,
       "type": "regular",
-      "title": "Free Chee Power Rankings — 2026 Week 12",
+      "title": "Free Chee Power Rankings \u2014 2026 Week 12",
       "label": "Week 12",
       "teams": [
         {
@@ -6247,7 +6247,7 @@
       "season": "2026",
       "week": 13,
       "type": "regular",
-      "title": "Free Chee Power Rankings — 2026 Week 13",
+      "title": "Free Chee Power Rankings \u2014 2026 Week 13",
       "label": "Week 13",
       "teams": [
         {
@@ -6295,7 +6295,7 @@
           "team_name": "Ger",
           "owner": "Ger",
           "movement": 3,
-          "tier": "Tier Three: Committee’s Playoff Picks",
+          "tier": "Tier Three: Committee\u2019s Playoff Picks",
           "subsections": []
         },
         {
@@ -6303,7 +6303,7 @@
           "team_name": "Healthy as a Fucking Rhino",
           "owner": "Connor",
           "movement": 3,
-          "tier": "Tier Three: Committee’s Playoff Picks",
+          "tier": "Tier Three: Committee\u2019s Playoff Picks",
           "subsections": []
         },
         {
@@ -6311,7 +6311,7 @@
           "team_name": "Pelosis Powder",
           "owner": "Mikey",
           "movement": -2,
-          "tier": "Tier Three: Committee’s Playoff Picks",
+          "tier": "Tier Three: Committee\u2019s Playoff Picks",
           "subsections": []
         },
         {
@@ -6385,7 +6385,7 @@
       "season": "2026",
       "week": 14,
       "type": "regular",
-      "title": "Free Chee Power Rankings — 2026 Week 14",
+      "title": "Free Chee Power Rankings \u2014 2026 Week 14",
       "label": "Week 14",
       "teams": [
         {
@@ -6523,7 +6523,7 @@
       "season": "2026",
       "week": 15,
       "type": "regular",
-      "title": "Free Chee Power Rankings — 2026 Week 15",
+      "title": "Free Chee Power Rankings \u2014 2026 Week 15",
       "label": "Week 15",
       "teams": [
         {
@@ -6553,7 +6553,7 @@
         {
           "rank": 4,
           "owner": "Ger",
-          "team_name": "🍾💼🥰",
+          "team_name": "\ud83c\udf7e\ud83d\udcbc\ud83e\udd70",
           "movement": 1,
           "tier": "Tier One: Patriots",
           "subsections": []
@@ -6662,7 +6662,7 @@
         "Tier Four: Prepared not Nervous",
         "Tier Five: Dueling Retards"
       ],
-      "image_count": 2
+      "image_count": 0
     }
   ]
 }
