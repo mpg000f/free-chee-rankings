@@ -31739,20 +31739,20 @@
   {
     "week": 16,
     "team_key": "470.l.165433.t.5",
-    "player_key": "470.p.30972",
-    "player_name": "Saquon Barkley",
-    "display_position": "RB",
-    "points": 0.0,
-    "season_points": 104.9
-  },
-  {
-    "week": 16,
-    "team_key": "470.l.165433.t.5",
     "player_key": "470.p.41845",
     "player_name": "RJ Harvey",
     "display_position": "RB",
     "points": 0.0,
     "season_points": 90.3
+  },
+  {
+    "week": 16,
+    "team_key": "470.l.165433.t.5",
+    "player_key": "470.p.33100",
+    "player_name": "Rico Dowdle",
+    "display_position": "RB",
+    "points": 0.0,
+    "season_points": 61.9
   },
   {
     "week": 16,
@@ -31802,6 +31802,15 @@
   {
     "week": 16,
     "team_key": "470.l.165433.t.5",
+    "player_key": "470.p.30972",
+    "player_name": "Saquon Barkley",
+    "display_position": "RB",
+    "points": 0.0,
+    "season_points": 104.9
+  },
+  {
+    "week": 16,
+    "team_key": "470.l.165433.t.5",
     "player_key": "470.p.40097",
     "player_name": "Tank Dell",
     "display_position": "WR",
@@ -31816,15 +31825,6 @@
     "display_position": "QB",
     "points": 0.0,
     "season_points": 57.44
-  },
-  {
-    "week": 16,
-    "team_key": "470.l.165433.t.5",
-    "player_key": "470.p.33100",
-    "player_name": "Rico Dowdle",
-    "display_position": "RB",
-    "points": 0.0,
-    "season_points": 61.9
   },
   {
     "week": 16,
