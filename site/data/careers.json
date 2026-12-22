@@ -22,13 +22,13 @@
   "Boyle": {
    "owner": "Boyle",
    "seasons_played": 5,
-   "wins": 31,
+   "wins": 32,
    "losses": 41,
    "ties": 1,
-   "win_pct": 0.425,
-   "pf": 8011.6,
-   "pa": 8028.4,
-   "ppg": 109.7,
+   "win_pct": 0.432,
+   "pf": 8138.1,
+   "pa": 8083.2,
+   "ppg": 110.0,
    "championships": 0,
    "finals": 0,
    "semis": 1,
@@ -37,9 +37,9 @@
    "avg_power_rank": 8.85,
    "best_rank": 1,
    "rival": {
-    "owner": "Chris",
-    "wins": 4,
-    "losses": 2
+    "owner": "Mitch",
+    "wins": 3,
+    "losses": 3
    },
    "h2h": [
     {
@@ -79,6 +79,12 @@
      "t": 0
     },
     {
+     "opp": "Mitch",
+     "w": 3,
+     "l": 3,
+     "t": 0
+    },
+    {
      "opp": "Deez",
      "w": 2,
      "l": 2,
@@ -92,12 +98,6 @@
     },
     {
      "opp": "Connor",
-     "w": 2,
-     "l": 3,
-     "t": 0
-    },
-    {
-     "opp": "Mitch",
      "w": 2,
      "l": 3,
      "t": 0
@@ -140,16 +140,16 @@
     }
    ],
    "best_pick": {
-    "player": "Bijan Robinson",
-    "cost": 50,
-    "pts": 325.5,
-    "value": 98.0
+    "player": "Jahmyr Gibbs",
+    "cost": 54,
+    "pts": 354.1,
+    "value": 118.0
    },
    "worst_pick": {
     "player": "J.K. Dobbins",
     "cost": 17,
     "pts": 10.7,
-    "value": -163.8
+    "value": -165.9
    },
    "power_score": 0.198,
    "comparison": "Herbert Hoover. The numbers are just ugly. Hoover’s presidency was marred\nby disastrous economic performance with brutal headlines (unemployment, bank failures,\nGDP collapse) which all happened on his watch. Similarly, Boyle’s headlines are scrambled\nass. He has a bad record, bad points scored, bad point differential and one playoff\nappearance. We can try to talk nuance for Hoover and Boyle but the numbers are just\nrough."
@@ -158,11 +158,11 @@
    "owner": "Chris",
    "seasons_played": 5,
    "wins": 36,
-   "losses": 40,
+   "losses": 41,
    "ties": 0,
-   "win_pct": 0.474,
-   "pf": 8425.4,
-   "pa": 8453.8,
+   "win_pct": 0.468,
+   "pf": 8540.0,
+   "pa": 8603.0,
    "ppg": 110.9,
    "championships": 0,
    "finals": 0,
@@ -196,12 +196,6 @@
      "t": 0
     },
     {
-     "opp": "Matt",
-     "w": 3,
-     "l": 2,
-     "t": 0
-    },
-    {
      "opp": "Mikey",
      "w": 3,
      "l": 2,
@@ -211,6 +205,12 @@
      "opp": "Papi",
      "w": 2,
      "l": 1,
+     "t": 0
+    },
+    {
+     "opp": "Matt",
+     "w": 3,
+     "l": 3,
      "t": 0
     },
     {
@@ -278,13 +278,13 @@
     "player": "Christian McCaffrey",
     "cost": 44,
     "pts": 356.9,
-    "value": 138.0
+    "value": 135.1
    },
    "worst_pick": {
     "player": "Daniel Jones",
     "cost": 47,
     "pts": 62.96,
-    "value": -185.3
+    "value": -188.0
    },
    "power_score": 0.509,
    "comparison": "James Madison. Madison was smart, capable and the architect of some\nmajor US systems. Even people who don’t rank him among the best presidents must\nacknowledge he was solidly above average. That’s Chris to a tee. Solid metrics, competitive\nall the time, and a consummate professional."
@@ -293,17 +293,17 @@
    "owner": "Connor",
    "seasons_played": 5,
    "wins": 30,
-   "losses": 40,
+   "losses": 41,
    "ties": 0,
-   "win_pct": 0.429,
-   "pf": 7494.4,
-   "pa": 7625.9,
-   "ppg": 107.1,
+   "win_pct": 0.423,
+   "pf": 7587.0,
+   "pa": 7744.8,
+   "ppg": 106.9,
    "championships": 0,
    "finals": 0,
    "semis": 0,
    "last_places": 0,
-   "best_finish": 10,
+   "best_finish": 6,
    "avg_power_rank": 8.88,
    "best_rank": 3,
    "rival": {
@@ -379,15 +379,15 @@
      "t": 0
     },
     {
-     "opp": "Kevin",
-     "w": 0,
-     "l": 1,
-     "t": 0
-    },
-    {
      "opp": "TK",
      "w": 1,
      "l": 3,
+     "t": 0
+    },
+    {
+     "opp": "Kevin",
+     "w": 0,
+     "l": 2,
      "t": 0
     },
     {
@@ -419,7 +419,7 @@
     "player": "Sam Darnold",
     "cost": 6,
     "pts": 6.92,
-    "value": -166.7
+    "value": -168.1
    },
    "power_score": 0.179,
    "comparison": "Millard Fillmore. Like Fillmore, Connor isn’t the absolute worst. His teams\nare just deeply forgettable. Fillmore never humiliated himself, but he also never had any\nsignature moments we can point to. That’s sort of like Connor’s resume. He’s not\nhistorically awful, but he’s never made the playoffs and has no real highlights to\ncounterbalance the resume. The one major difference is that historians mostly consider\nFillmore’s sleep habits to be highly regular, while Connor is known to get 11-12 hours of\nsleep a day."
@@ -427,13 +427,13 @@
   "Deez": {
    "owner": "Deez",
    "seasons_played": 5,
-   "wins": 46,
+   "wins": 47,
    "losses": 33,
    "ties": 0,
-   "win_pct": 0.582,
-   "pf": 8854.7,
-   "pa": 8630.2,
-   "ppg": 112.1,
+   "win_pct": 0.588,
+   "pf": 8941.7,
+   "pa": 8714.4,
+   "ppg": 111.8,
    "championships": 1,
    "finals": 1,
    "semis": 1,
@@ -514,15 +514,15 @@
      "t": 0
     },
     {
-     "opp": "Boyle",
-     "w": 2,
-     "l": 2,
+     "opp": "Joey",
+     "w": 3,
+     "l": 3,
      "t": 0
     },
     {
-     "opp": "Joey",
+     "opp": "Boyle",
      "w": 2,
-     "l": 3,
+     "l": 2,
      "t": 0
     },
     {
@@ -548,13 +548,13 @@
     "player": "Daniel Jones",
     "cost": 6,
     "pts": 294.0,
-    "value": 120.4
+    "value": 119.0
    },
    "worst_pick": {
     "player": "Elijah Mitchell",
     "cost": 21,
     "pts": 24.6,
-    "value": -157.4
+    "value": -159.6
    },
    "power_score": 0.817,
    "comparison": "Dwight “Deez” Eisenhower. Eisenhower and Deez both displayed calm,\nsustained dominance without chaos. Eisenhower presided over a clean stretch of\neconomic growth in the 1950s which maps favorably onto Deez’s strong regular season\nperformance year over year. Neither’s resume is built on flashy moments, just doing the\nsmall things day in and day out."
@@ -562,13 +562,13 @@
   "Gallo": {
    "owner": "Gallo",
    "seasons_played": 5,
-   "wins": 44,
+   "wins": 45,
    "losses": 32,
    "ties": 0,
-   "win_pct": 0.579,
-   "pf": 8288.8,
-   "pa": 8050.0,
-   "ppg": 109.1,
+   "win_pct": 0.584,
+   "pf": 8429.2,
+   "pa": 8159.6,
+   "ppg": 109.5,
    "championships": 0,
    "finals": 0,
    "semis": 1,
@@ -582,6 +582,12 @@
     "losses": 2
    },
    "h2h": [
+    {
+     "opp": "Paul",
+     "w": 5,
+     "l": 1,
+     "t": 0
+    },
     {
      "opp": "Boyle",
      "w": 4,
@@ -602,12 +608,6 @@
     },
     {
      "opp": "Mitch",
-     "w": 4,
-     "l": 1,
-     "t": 0
-    },
-    {
-     "opp": "Paul",
      "w": 4,
      "l": 1,
      "t": 0
@@ -683,13 +683,13 @@
     "player": "Jalen Hurts",
     "cost": 36,
     "pts": 374.58,
-    "value": 143.0
+    "value": 140.6
    },
    "worst_pick": {
     "player": "Anthony Richardson Sr.",
     "cost": 13,
     "pts": 1.66,
-    "value": -188.6
+    "value": -190.3
    },
    "power_score": 0.0452,
    "comparison": "William Henry Harrison. Harrison’s profile is technically successful. He has a\nsolid resume and he won the presidency in a clean election, but he died a month into\noffice. Think of that death as equivalent to Gallo’s last place finish. If either Harrison or\nGallo didn’t have that one black mark against them, they might be considered among the\ngreats."
@@ -698,12 +698,12 @@
    "owner": "Ger",
    "seasons_played": 5,
    "wins": 41,
-   "losses": 38,
+   "losses": 39,
    "ties": 0,
-   "win_pct": 0.519,
-   "pf": 8460.6,
-   "pa": 8532.5,
-   "ppg": 107.1,
+   "win_pct": 0.512,
+   "pf": 8573.6,
+   "pa": 8650.6,
+   "ppg": 107.2,
    "championships": 0,
    "finals": 0,
    "semis": 0,
@@ -714,7 +714,7 @@
    "rival": {
     "owner": "TJ",
     "wins": 3,
-    "losses": 3
+    "losses": 4
    },
    "h2h": [
     {
@@ -766,15 +766,15 @@
      "t": 0
     },
     {
-     "opp": "TJ",
-     "w": 3,
-     "l": 3,
-     "t": 0
-    },
-    {
      "opp": "Sweeney",
      "w": 2,
      "l": 2,
+     "t": 0
+    },
+    {
+     "opp": "TJ",
+     "w": 3,
+     "l": 4,
      "t": 0
     },
     {
@@ -824,7 +824,7 @@
     "player": "Malik Nabers",
     "cost": 45,
     "pts": 48.1,
-    "value": -156.2
+    "value": -158.4
    },
    "power_score": 0.417,
    "comparison": "Lyndon Baines Johnson. LBJ was hyperactive, very deal driven and often\npulling strings behind the scenes. Similarly, Ger is extremely active on the wire with the 2nd\nmost moves in the league. His desire to constantly churn the roster and keep his team in\nflux is akin to LBJ’s style of governance."
@@ -833,12 +833,12 @@
    "owner": "Joey",
    "seasons_played": 5,
    "wins": 34,
-   "losses": 42,
+   "losses": 43,
    "ties": 0,
-   "win_pct": 0.447,
-   "pf": 8675.1,
-   "pa": 8640.0,
-   "ppg": 114.1,
+   "win_pct": 0.442,
+   "pf": 8759.3,
+   "pa": 8726.9,
+   "ppg": 113.8,
    "championships": 0,
    "finals": 0,
    "semis": 1,
@@ -871,15 +871,15 @@
      "t": 0
     },
     {
-     "opp": "Deez",
+     "opp": "Ger",
      "w": 3,
      "l": 2,
      "t": 0
     },
     {
-     "opp": "Ger",
+     "opp": "Deez",
      "w": 3,
-     "l": 2,
+     "l": 3,
      "t": 0
     },
     {
@@ -953,13 +953,13 @@
     "player": "Justin Fields",
     "cost": 9,
     "pts": 306.98,
-    "value": 125.7
+    "value": 124.2
    },
    "worst_pick": {
     "player": "Jeremiyah Love",
     "cost": 42,
     "pts": 47.9,
-    "value": -168.1
+    "value": -170.9
    },
    "power_score": 0.58,
    "comparison": "Woodrow Wilson. Wilson talked big and swung for the fences on big projects\nlike the League of Nations, but the results didn’t fully pan out. Similarly, Joey’s rosters and\nambitions have often warranted some big talk but the final results haven’t necessarily lived\nup to their initial billing."
@@ -968,12 +968,12 @@
    "owner": "Justin",
    "seasons_played": 5,
    "wins": 33,
-   "losses": 40,
+   "losses": 41,
    "ties": 0,
-   "win_pct": 0.452,
-   "pf": 7970.8,
-   "pa": 8155.7,
-   "ppg": 109.2,
+   "win_pct": 0.446,
+   "pf": 8088.0,
+   "pa": 8280.6,
+   "ppg": 109.3,
    "championships": 0,
    "finals": 0,
    "semis": 0,
@@ -1006,13 +1006,13 @@
      "t": 0
     },
     {
-     "opp": "Sweeney",
+     "opp": "Joey",
      "w": 3,
-     "l": 2,
+     "l": 3,
      "t": 0
     },
     {
-     "opp": "Joey",
+     "opp": "Sweeney",
      "w": 3,
      "l": 3,
      "t": 0
@@ -1088,13 +1088,13 @@
     "player": "Bo Nix",
     "cost": 8,
     "pts": 295.16,
-    "value": 116.4
+    "value": 114.9
    },
    "worst_pick": {
     "player": "Aaron Rodgers",
     "cost": 46,
     "pts": 0.0,
-    "value": -246.8
+    "value": -249.4
    },
    "power_score": 0.283,
    "comparison": "James Garfield. Garfield didn’t have a long presidency but while active he\nwas generally agreed to be legitimately competent. Justin hasn’t stacked up victories year\nafter year but he has shown one stretch of extremely strong play in 2024. Garfield and\nJustin’s resumes aren’t empty, they just fall short of the elite tier."
@@ -1102,26 +1102,32 @@
   "Kevin": {
    "owner": "Kevin",
    "seasons_played": 1,
-   "wins": 9,
+   "wins": 10,
    "losses": 5,
    "ties": 0,
-   "win_pct": 0.643,
-   "pf": 1600.2,
-   "pa": 1527.1,
-   "ppg": 114.3,
+   "win_pct": 0.667,
+   "pf": 1719.1,
+   "pa": 1619.6,
+   "ppg": 114.6,
    "championships": 0,
    "finals": 0,
    "semis": 0,
    "last_places": 0,
-   "best_finish": null,
+   "best_finish": 3,
    "avg_power_rank": 8.06,
    "best_rank": 1,
    "rival": {
-    "owner": "Mikey",
-    "wins": 0,
-    "losses": 1
+    "owner": "Connor",
+    "wins": 2,
+    "losses": 0
    },
    "h2h": [
+    {
+     "opp": "Connor",
+     "w": 2,
+     "l": 0,
+     "t": 0
+    },
     {
      "opp": "Boyle",
      "w": 1,
@@ -1130,12 +1136,6 @@
     },
     {
      "opp": "Chris",
-     "w": 1,
-     "l": 0,
-     "t": 0
-    },
-    {
-     "opp": "Connor",
      "w": 1,
      "l": 0,
      "t": 0
@@ -1211,13 +1211,13 @@
     "player": "Bucky Irving",
     "cost": 15,
     "pts": 221.4,
-    "value": 50.8
+    "value": 48.8
    },
    "worst_pick": {
     "player": "Carson Beck",
     "cost": 8,
-    "pts": 2.42,
-    "value": -176.4
+    "pts": 15.96,
+    "value": -164.3
    },
    "power_score": null,
    "comparison": ""
@@ -1225,13 +1225,13 @@
   "Matt": {
    "owner": "Matt",
    "seasons_played": 5,
-   "wins": 46,
+   "wins": 47,
    "losses": 36,
    "ties": 0,
-   "win_pct": 0.561,
-   "pf": 9177.8,
-   "pa": 9102.0,
-   "ppg": 111.9,
+   "win_pct": 0.566,
+   "pf": 9327.0,
+   "pa": 9216.6,
+   "ppg": 112.4,
    "championships": 0,
    "finals": 3,
    "semis": 0,
@@ -1313,7 +1313,7 @@
     },
     {
      "opp": "Chris",
-     "w": 2,
+     "w": 3,
      "l": 3,
      "t": 0
     },
@@ -1346,13 +1346,13 @@
     "player": "Joe Burrow",
     "cost": 27,
     "pts": 351.1,
-    "value": 134.3
+    "value": 132.2
    },
    "worst_pick": {
     "player": "De'Von Achane",
     "cost": 40,
     "pts": 21.1,
-    "value": -191.9
+    "value": -194.7
    },
    "power_score": 0.803,
    "comparison": "Gerald Ford. Ford and Ron both have kept things stable but didn’t quite get\nthe crowning validation of a title. Ford ascended to the Presidency but was never elected\nhimself while Ron has reached the championship three times without claiming the crown.\nRon mimics Gerald’s steady, competent leadership."
@@ -1361,12 +1361,12 @@
    "owner": "Mikey",
    "seasons_played": 5,
    "wins": 29,
-   "losses": 44,
+   "losses": 45,
    "ties": 0,
-   "win_pct": 0.397,
-   "pf": 7615.1,
-   "pa": 8127.7,
-   "ppg": 104.3,
+   "win_pct": 0.392,
+   "pf": 7734.8,
+   "pa": 8296.0,
+   "ppg": 104.5,
    "championships": 0,
    "finals": 0,
    "semis": 1,
@@ -1375,9 +1375,9 @@
    "avg_power_rank": 11.97,
    "best_rank": 4,
    "rival": {
-    "owner": "Sweeney",
-    "wins": 2,
-    "losses": 3
+    "owner": "TK",
+    "wins": 1,
+    "losses": 5
    },
    "h2h": [
     {
@@ -1461,7 +1461,7 @@
     {
      "opp": "TK",
      "w": 1,
-     "l": 4,
+     "l": 5,
      "t": 0
     },
     {
@@ -1487,7 +1487,7 @@
     "player": "Jaxson Dart",
     "cost": 50,
     "pts": 27.4,
-    "value": -225.2
+    "value": -227.9
    },
    "power_score": 0.127,
    "comparison": "James Buchanan. Buchanan is consistently ranked among the worst\npresidents. Similar to Mikey’s apathy in setting his lineup, Buchanan’s inability to take\nmeaningful action to stop the Civil War is the biggest criticism against him. So the parallel\nis that both Buchanan and Mikey lost and did so while seeming sort of checked out. At least\nin Mikey’s case he was able to salvage his season and avoid relegation while Buchanan’s\nterm did not end on such a positive note."
@@ -1496,12 +1496,12 @@
    "owner": "Mitch",
    "seasons_played": 5,
    "wins": 42,
-   "losses": 37,
+   "losses": 38,
    "ties": 0,
-   "win_pct": 0.532,
-   "pf": 8781.3,
-   "pa": 8616.2,
-   "ppg": 111.2,
+   "win_pct": 0.525,
+   "pf": 8836.2,
+   "pa": 8742.8,
+   "ppg": 110.5,
    "championships": 1,
    "finals": 1,
    "semis": 0,
@@ -1510,9 +1510,9 @@
    "avg_power_rank": 9.62,
    "best_rank": 2,
    "rival": {
-    "owner": "Deez",
-    "wins": 5,
-    "losses": 1
+    "owner": "Boyle",
+    "wins": 3,
+    "losses": 3
    },
    "h2h": [
     {
@@ -1534,12 +1534,6 @@
      "t": 0
     },
     {
-     "opp": "Boyle",
-     "w": 3,
-     "l": 2,
-     "t": 0
-    },
-    {
      "opp": "Chris",
      "w": 3,
      "l": 2,
@@ -1555,6 +1549,12 @@
      "opp": "Mikey",
      "w": 3,
      "l": 2,
+     "t": 0
+    },
+    {
+     "opp": "Boyle",
+     "w": 3,
+     "l": 3,
      "t": 0
     },
     {
@@ -1622,7 +1622,7 @@
     "player": "Lamar Jackson",
     "cost": 60,
     "pts": 80.08,
-    "value": -186.4
+    "value": -189.4
    },
    "power_score": 0.724,
    "comparison": "George H. W. Bush. Mitch’s legacy is built around one big defining win similar\nto Bush. Bush’s legacy hinges on the undeniable success of Operation Desert Storm. He\ndidn’t dominate in all aspects but this one accomplishment is something history can’t take\naway and that’s how many view Mitch’s championship in 2024. Hasn’t always been\ndominant but he’s overall pretty solid with one crowning achievement."
@@ -1745,13 +1745,13 @@
     "player": "CeeDee Lamb",
     "cost": 31,
     "pts": 306.7,
-    "value": 117.8
+    "value": 115.7
    },
    "worst_pick": {
     "player": "Jonathan Taylor",
     "cost": 70,
     "pts": 132.4,
-    "value": -121.6
+    "value": -125.1
    },
    "power_score": 0.213,
    "comparison": "Andrew Johnson. The record on paper isn’t awful but the legacy is defined by\nthe lows. Andrew Johnson technically didn’t do nothing. He had some competent\nstretches, but he’ll always be defined by his mismanagement of Reconstruction and his\nimpeachment. Those massive negatives are Papi’s two last place finishes. Despite mostly\nadequate management, those last place finishes are like an anchor on Papi’s legacy to this\npoint."
@@ -1760,23 +1760,23 @@
    "owner": "Paul",
    "seasons_played": 5,
    "wins": 28,
-   "losses": 41,
+   "losses": 42,
    "ties": 1,
-   "win_pct": 0.4,
-   "pf": 7472.1,
-   "pa": 7860.6,
-   "ppg": 106.7,
+   "win_pct": 0.394,
+   "pf": 7581.7,
+   "pa": 8001.1,
+   "ppg": 106.8,
    "championships": 0,
    "finals": 0,
    "semis": 0,
    "last_places": 1,
-   "best_finish": 10,
+   "best_finish": 1,
    "avg_power_rank": 7.58,
    "best_rank": 1,
    "rival": {
-    "owner": "Chris",
-    "wins": 3,
-    "losses": 2
+    "owner": "Gallo",
+    "wins": 1,
+    "losses": 5
    },
    "h2h": [
     {
@@ -1860,7 +1860,7 @@
     {
      "opp": "Gallo",
      "w": 1,
-     "l": 4,
+     "l": 5,
      "t": 0
     },
     {
@@ -1880,13 +1880,13 @@
     "player": "Lamar Jackson",
     "cost": 61,
     "pts": 411.4,
-    "value": 143.6
+    "value": 140.5
    },
    "worst_pick": {
     "player": "Nick Chubb",
     "cost": 40,
     "pts": 21.1,
-    "value": -191.9
+    "value": -194.7
    },
    "power_score": 0.017,
    "comparison": "Franklin Pierce. Pierce is consistently ranked among the worst US Presidents\ndue to poor outcomes. Zauaks, like Connor, has never made the playoffs so there’s no real\nwins to point to. We’d like to compare his consistently poor record (18-37) to Franklin\nPierce’s disastrous decision to sign the Kansas-Nebraska Act. This act repealed the\nMissouri Compromise and allowed new territories to adopt slavery. This weak leadership\n\ncost him support in the North. Sadly, many of Zaukas’ fans are abandoning ship after this\nyear’s showing. Preliminary data shows some are adopting new allegiances."
@@ -1894,13 +1894,13 @@
   "Sweeney": {
    "owner": "Sweeney",
    "seasons_played": 5,
-   "wins": 42,
+   "wins": 43,
    "losses": 37,
    "ties": 0,
-   "win_pct": 0.532,
-   "pf": 8924.5,
-   "pa": 8814.9,
-   "ppg": 113.0,
+   "win_pct": 0.537,
+   "pf": 9049.4,
+   "pa": 8932.1,
+   "ppg": 113.1,
    "championships": 2,
    "finals": 3,
    "semis": 0,
@@ -1969,6 +1969,12 @@
      "t": 0
     },
     {
+     "opp": "Justin",
+     "w": 3,
+     "l": 3,
+     "t": 0
+    },
+    {
      "opp": "Ger",
      "w": 2,
      "l": 2,
@@ -1982,12 +1988,6 @@
     },
     {
      "opp": "Gallo",
-     "w": 2,
-     "l": 3,
-     "t": 0
-    },
-    {
-     "opp": "Justin",
      "w": 2,
      "l": 3,
      "t": 0
@@ -2015,13 +2015,13 @@
     "player": "Patrick Mahomes",
     "cost": 43,
     "pts": 413.92,
-    "value": 171.6
+    "value": 169.0
    },
    "worst_pick": {
     "player": "Tank Bigsby",
     "cost": 5,
     "pts": 2.7,
-    "value": -144.8
+    "value": -146.4
    },
    "power_score": 0.847,
    "comparison": "FDR. Like Franklin Delano, Sweeney has been clutch when it matters most.\nWhile FDR weathered the Depression and World War Two, Sweeney has delivered clutch\nvictories when facing elimination like his 5 straight wins to end the season this year. Neither\nof them compiled stats in peacetime, they both dominated in high stakes situations."
@@ -2029,23 +2029,23 @@
   "TJ": {
    "owner": "TJ",
    "seasons_played": 5,
-   "wins": 44,
+   "wins": 45,
    "losses": 35,
    "ties": 0,
-   "win_pct": 0.557,
-   "pf": 8993.7,
-   "pa": 8427.3,
-   "ppg": 113.8,
+   "win_pct": 0.562,
+   "pf": 9111.7,
+   "pa": 8540.3,
+   "ppg": 113.9,
    "championships": 0,
    "finals": 0,
    "semis": 1,
    "last_places": 0,
-   "best_finish": 4,
+   "best_finish": 2,
    "avg_power_rank": 5.03,
    "best_rank": 1,
    "rival": {
     "owner": "Ger",
-    "wins": 3,
+    "wins": 4,
     "losses": 3
    },
    "h2h": [
@@ -2071,6 +2071,12 @@
      "opp": "Deez",
      "w": 4,
      "l": 2,
+     "t": 0
+    },
+    {
+     "opp": "Ger",
+     "w": 4,
+     "l": 3,
      "t": 0
     },
     {
@@ -2101,12 +2107,6 @@
      "opp": "Kevin",
      "w": 1,
      "l": 0,
-     "t": 0
-    },
-    {
-     "opp": "Ger",
-     "w": 3,
-     "l": 3,
      "t": 0
     },
     {
@@ -2150,13 +2150,13 @@
     "player": "Baker Mayfield",
     "cost": 30,
     "pts": 359.16,
-    "value": 137.3
+    "value": 135.1
    },
    "worst_pick": {
     "player": "Trey Lance",
     "cost": 26,
     "pts": 13.46,
-    "value": -201.6
+    "value": -203.7
    },
    "power_score": 0.614,
    "comparison": "James K. Polk. Polk profiles as a president who was very productive but\nsomehow still feels a little underappreciated. Polk dramatically expanded US territory with\nthe resounding victory in the Mexican-American War. He also negotiated with Britain\nresulting in the Oregon Treaty of 1846. This maps well to TJ’s dominance in points for (2nd\nmost in the league) and his top-5 win percentage with three playoff appearances. Neither is\namong the most celebrated of their cohort, as each are less decorated than their stats\nwould suggest."
@@ -2164,18 +2164,18 @@
   "TK": {
    "owner": "TK",
    "seasons_played": 5,
-   "wins": 40,
+   "wins": 41,
    "losses": 36,
    "ties": 0,
-   "win_pct": 0.526,
-   "pf": 8149.9,
-   "pa": 8406.4,
-   "ppg": 107.2,
+   "win_pct": 0.532,
+   "pf": 8318.3,
+   "pa": 8526.1,
+   "ppg": 108.0,
    "championships": 0,
    "finals": 0,
    "semis": 0,
    "last_places": 0,
-   "best_finish": 6,
+   "best_finish": 5,
    "avg_power_rank": 5.92,
    "best_rank": 1,
    "rival": {
@@ -2191,13 +2191,13 @@
      "t": 0
     },
     {
-     "opp": "Boyle",
-     "w": 4,
+     "opp": "Mikey",
+     "w": 5,
      "l": 1,
      "t": 0
     },
     {
-     "opp": "Mikey",
+     "opp": "Boyle",
      "w": 4,
      "l": 1,
      "t": 0
@@ -2278,14 +2278,14 @@
    "best_pick": {
     "player": "Chuba Hubbard",
     "cost": 3,
-    "pts": 283.0,
-    "value": 203.0
+    "pts": 307.5,
+    "value": 227.5
    },
    "worst_pick": {
     "player": "Tua Tagovailoa",
     "cost": 20,
     "pts": 0.36,
-    "value": -203.9
+    "value": -205.8
    },
    "power_score": 0.371,
    "comparison": "Rutherford B. Hayes. Hayes lost the popular vote and became president in a\nrazor thin result which is why he’s famous for winning small. Hayes’ presidency was\nessentially decided by recounts and disputed electors while most of TK’s wins end up\nhappening in a similar vein. He eeks out 85-82 victories in the spirit of Rutherford B. but\nwhen he loses he ends up getting clobbered. Additionally, they’re both remembered for one\nbig event. For Hayes, it’s the Compromise of 1877 which ended Reconstruction in the\nSouth in return for the Democrats accepting him as president. For TK, it’s his fleecing of\nBoyle in one of the great trades in league history."

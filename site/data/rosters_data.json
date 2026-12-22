@@ -13790,211 +13790,211 @@
           {
             "name": "Joe Burrow",
             "pos": "QB",
-            "pts": 302.26,
+            "pts": 319.44,
             "pos_rank": "QB2"
           },
           {
             "name": "Kenneth Walker III",
             "pos": "RB",
-            "pts": 209.9,
-            "pos_rank": "RB5"
+            "pts": 234.2,
+            "pos_rank": "RB4"
           },
           {
             "name": "Jonathan Taylor",
             "pos": "RB",
-            "pts": 209.5,
+            "pts": 216.6,
             "pos_rank": "RB6"
           },
           {
             "name": "Trey McBride",
             "pos": "TE",
-            "pts": 170.4,
+            "pts": 180.5,
             "pos_rank": "TE1"
           },
           {
             "name": "Aaron Rodgers",
             "pos": "QB",
             "pts": 154.74,
-            "pos_rank": "QB21"
+            "pos_rank": "QB22"
           },
           {
             "name": "Deebo Samuel Sr.",
             "pos": "WR",
-            "pts": 108.1,
-            "pos_rank": "WR31"
+            "pts": 115.6,
+            "pos_rank": "WR30"
           },
           {
             "name": "Rachaad White",
             "pos": "RB",
             "pts": 66.4,
-            "pos_rank": "RB42"
+            "pos_rank": "RB44"
           },
           {
             "name": "Evan McPherson",
             "pos": "K",
             "pts": 54.0,
-            "pos_rank": "K14"
+            "pos_rank": "K16"
+          },
+          {
+            "name": "Jordyn Tyson",
+            "pos": "WR",
+            "pts": 44.0,
+            "pos_rank": "WR62"
           },
           {
             "name": "Chris Godwin Jr.",
             "pos": "WR",
             "pts": 39.6,
-            "pos_rank": "WR65"
-          },
-          {
-            "name": "Jordyn Tyson",
-            "pos": "WR",
-            "pts": 38.2,
-            "pos_rank": "WR68"
+            "pos_rank": "WR67"
           },
           {
             "name": "Kayshon Boutte",
             "pos": "WR",
             "pts": 16.0,
-            "pos_rank": "WR94"
+            "pos_rank": "WR100"
           },
           {
             "name": "Lions",
             "pos": "DEF",
             "pts": 11.0,
-            "pos_rank": "DEF42"
+            "pos_rank": "DEF44"
           },
           {
             "name": "Chris Brooks",
             "pos": "RB",
             "pts": 10.9,
-            "pos_rank": "RB88"
+            "pos_rank": "RB91"
           },
           {
             "name": "Jalen Nailor",
             "pos": "WR",
             "pts": 7.7,
-            "pos_rank": "WR119"
+            "pos_rank": "WR122"
           },
           {
             "name": "Jauan Jennings",
             "pos": "WR",
             "pts": 0.0,
-            "pos_rank": "WR153"
+            "pos_rank": "WR156"
           },
           {
             "name": "Brashard Smith",
             "pos": "RB",
             "pts": 0.0,
-            "pos_rank": "RB125"
+            "pos_rank": "RB131"
           }
         ],
         "final": [
           {
             "name": "Joe Burrow",
             "pos": "QB",
-            "pts": 302.26,
+            "pts": 319.44,
             "pos_rank": "QB2"
           },
           {
             "name": "Kenneth Walker III",
             "pos": "RB",
-            "pts": 209.9,
-            "pos_rank": "RB8"
+            "pts": 234.2,
+            "pos_rank": "RB6"
           },
           {
             "name": "Jonathan Taylor",
             "pos": "RB",
-            "pts": 209.5,
+            "pts": 216.6,
             "pos_rank": "RB9"
           },
           {
             "name": "Trey McBride",
             "pos": "TE",
-            "pts": 170.4,
+            "pts": 180.5,
             "pos_rank": "TE1"
           },
           {
             "name": "Tyler Bass",
             "pos": "K",
-            "pts": 126.0,
-            "pos_rank": "K6"
+            "pts": 132.0,
+            "pos_rank": "K7"
           },
           {
             "name": "Deebo Samuel Sr.",
             "pos": "WR",
-            "pts": 108.1,
+            "pts": 115.6,
             "pos_rank": "WR32"
           },
           {
             "name": "Pat Freiermuth",
             "pos": "TE",
-            "pts": 102.1,
+            "pts": 109.0,
             "pos_rank": "TE9"
           },
           {
             "name": "Keenan Allen",
             "pos": "WR",
-            "pts": 101.1,
-            "pos_rank": "WR35"
+            "pts": 103.4,
+            "pos_rank": "WR37"
           },
           {
-            "name": "Texans",
+            "name": "Jets",
             "pos": "DEF",
-            "pts": 96.0,
-            "pos_rank": "DEF11"
+            "pts": 94.0,
+            "pos_rank": "DEF17"
           },
           {
             "name": "Adonai Mitchell",
             "pos": "WR",
-            "pts": 72.5,
-            "pos_rank": "WR51"
+            "pts": 78.4,
+            "pos_rank": "WR53"
           },
           {
             "name": "Germie Bernard",
             "pos": "WR",
-            "pts": 70.0,
-            "pos_rank": "WR53"
-          },
-          {
-            "name": "Ty Johnson",
-            "pos": "RB",
-            "pts": 45.7,
-            "pos_rank": "RB51"
+            "pts": 77.6,
+            "pos_rank": "WR54"
           },
           {
             "name": "Seth McGowan",
             "pos": "RB",
-            "pts": 45.2,
-            "pos_rank": "RB52"
-          },
-          {
-            "name": "Jordyn Tyson",
-            "pos": "WR",
-            "pts": 38.2,
-            "pos_rank": "WR66"
+            "pts": 56.7,
+            "pos_rank": "RB50"
           },
           {
             "name": "Mason Rudolph",
             "pos": "QB",
-            "pts": 34.24,
-            "pos_rank": "QB40"
+            "pts": 50.5,
+            "pos_rank": "QB39"
+          },
+          {
+            "name": "Jordyn Tyson",
+            "pos": "WR",
+            "pts": 44.0,
+            "pos_rank": "WR66"
+          },
+          {
+            "name": "Josh Williams",
+            "pos": "RB",
+            "pts": 12.4,
+            "pos_rank": "RB65"
           },
           {
             "name": "Will Howard",
             "pos": "QB",
             "pts": 0.0,
-            "pos_rank": "QB52"
+            "pos_rank": "QB53"
           }
         ],
-        "final_week": 15,
+        "final_week": 16,
         "summary": {
           "wins": 10,
           "losses": 4,
           "ties": 0,
-          "pf": 1719.36,
-          "pa": 1524.44,
+          "pf": 1829.0,
+          "pa": 1664.88,
           "pf_rank": 2,
-          "pa_rank": 10,
+          "pa_rank": 4,
           "standing": 1,
-          "playoff_finish": "In Progress",
-          "last_game_pts": 89.92,
-          "last_game_opp_pts": 100.64,
+          "playoff_finish": "Quarterfinal Loss",
+          "last_game_pts": 109.64,
+          "last_game_opp_pts": 140.44,
           "last_game_opp": "Gallo"
         }
       },
@@ -14005,212 +14005,212 @@
           {
             "name": "Christian Watson",
             "pos": "WR",
-            "pts": 204.2,
-            "pos_rank": "WR4"
-          },
-          {
-            "name": "Derrick Henry",
-            "pos": "RB",
-            "pts": 187.58,
-            "pos_rank": "RB9"
+            "pts": 218.8,
+            "pos_rank": "WR3"
           },
           {
             "name": "Tony Pollard",
             "pos": "RB",
-            "pts": 185.6,
-            "pos_rank": "RB10"
+            "pts": 202.4,
+            "pos_rank": "RB7"
+          },
+          {
+            "name": "Derrick Henry",
+            "pos": "RB",
+            "pts": 199.48,
+            "pos_rank": "RB8"
           },
           {
             "name": "D'Andre Swift",
             "pos": "RB",
-            "pts": 181.9,
-            "pos_rank": "RB11"
-          },
-          {
-            "name": "Carnell Tate",
-            "pos": "WR",
-            "pts": 139.1,
-            "pos_rank": "WR16"
+            "pts": 196.4,
+            "pos_rank": "RB9"
           },
           {
             "name": "Baker Mayfield",
             "pos": "QB",
-            "pts": 138.48,
+            "pts": 144.36,
             "pos_rank": "QB23"
+          },
+          {
+            "name": "Carnell Tate",
+            "pos": "WR",
+            "pts": 142.7,
+            "pos_rank": "WR18"
           },
           {
             "name": "Parker Washington",
             "pos": "WR",
-            "pts": 134.1,
-            "pos_rank": "WR19"
+            "pts": 139.9,
+            "pos_rank": "WR21"
           },
           {
             "name": "Tucker Kraft",
             "pos": "TE",
             "pts": 86.1,
-            "pos_rank": "TE11"
+            "pos_rank": "TE13"
           },
           {
             "name": "Jalen Hurts",
             "pos": "QB",
             "pts": 83.02,
-            "pos_rank": "QB29"
+            "pos_rank": "QB33"
           },
           {
             "name": "Ka'imi Fairbairn",
             "pos": "K",
             "pts": 76.0,
-            "pos_rank": "K6"
+            "pos_rank": "K7"
           },
           {
             "name": "Tyler Allgeier",
             "pos": "RB",
             "pts": 73.6,
-            "pos_rank": "RB35"
+            "pos_rank": "RB41"
           },
           {
             "name": "Jaylen Waddle",
             "pos": "WR",
             "pts": 64.3,
-            "pos_rank": "WR45"
+            "pos_rank": "WR47"
           },
           {
             "name": "Jalon Daniels",
             "pos": "QB",
             "pts": 39.54,
-            "pos_rank": "QB47"
+            "pos_rank": "QB49"
           },
           {
             "name": "Bears",
             "pos": "DEF",
             "pts": 37.0,
-            "pos_rank": "DEF19"
+            "pos_rank": "DEF20"
           },
           {
             "name": "Marvin Harrison Jr.",
             "pos": "WR",
             "pts": 32.0,
-            "pos_rank": "WR73"
+            "pos_rank": "WR76"
           },
           {
             "name": "Andy Dalton",
             "pos": "QB",
             "pts": -1.0,
-            "pos_rank": "QB96"
+            "pos_rank": "QB97"
           }
         ],
         "final": [
           {
             "name": "Christian Watson",
             "pos": "WR",
-            "pts": 204.2,
+            "pts": 218.8,
             "pos_rank": "WR4"
-          },
-          {
-            "name": "Derrick Henry",
-            "pos": "RB",
-            "pts": 187.58,
-            "pos_rank": "RB10"
           },
           {
             "name": "Tony Pollard",
             "pos": "RB",
-            "pts": 185.6,
+            "pts": 202.4,
+            "pos_rank": "RB10"
+          },
+          {
+            "name": "Derrick Henry",
+            "pos": "RB",
+            "pts": 199.48,
             "pos_rank": "RB11"
           },
           {
             "name": "D'Andre Swift",
             "pos": "RB",
-            "pts": 181.9,
+            "pts": 196.4,
             "pos_rank": "RB12"
           },
           {
             "name": "Jayden Daniels",
             "pos": "QB",
-            "pts": 178.18,
-            "pos_rank": "QB20"
-          },
-          {
-            "name": "Carnell Tate",
-            "pos": "WR",
-            "pts": 139.1,
-            "pos_rank": "WR17"
+            "pts": 193.96,
+            "pos_rank": "QB17"
           },
           {
             "name": "Baker Mayfield",
             "pos": "QB",
-            "pts": 138.48,
+            "pts": 144.36,
             "pos_rank": "QB23"
+          },
+          {
+            "name": "Carnell Tate",
+            "pos": "WR",
+            "pts": 142.7,
+            "pos_rank": "WR19"
           },
           {
             "name": "Parker Washington",
             "pos": "WR",
-            "pts": 134.1,
-            "pos_rank": "WR20"
+            "pts": 139.9,
+            "pos_rank": "WR22"
           },
           {
             "name": "49ers",
             "pos": "DEF",
-            "pts": 121.0,
+            "pts": 131.0,
             "pos_rank": "DEF3"
           },
           {
             "name": "Evan McPherson",
             "pos": "K",
-            "pts": 120.0,
+            "pts": 130.0,
             "pos_rank": "K8"
           },
           {
-            "name": "Jameis Winston",
-            "pos": "QB",
-            "pts": 96.42,
-            "pos_rank": "QB28"
+            "name": "Tommy Tremble",
+            "pos": "TE",
+            "pts": 99.7,
+            "pos_rank": "TE11"
           },
           {
-            "name": "Tucker Kraft",
+            "name": "Cade Otton",
             "pos": "TE",
-            "pts": 86.1,
-            "pos_rank": "TE14"
+            "pts": 71.4,
+            "pos_rank": "TE22"
           },
           {
             "name": "Omar Cooper Jr.",
             "pos": "WR",
-            "pts": 56.0,
-            "pos_rank": "WR62"
+            "pts": 57.9,
+            "pos_rank": "WR63"
           },
           {
             "name": "Marcus Mariota",
             "pos": "QB",
-            "pts": 53.7,
-            "pos_rank": "QB35"
+            "pts": 54.62,
+            "pos_rank": "QB38"
+          },
+          {
+            "name": "Devin Singletary",
+            "pos": "RB",
+            "pts": 50.6,
+            "pos_rank": "RB53"
           },
           {
             "name": "Jalon Daniels",
             "pos": "QB",
             "pts": 39.54,
-            "pos_rank": "QB39"
-          },
-          {
-            "name": "Joe Mixon",
-            "pos": "RB",
-            "pts": 0.0,
-            "pos_rank": "RB65"
+            "pos_rank": "QB40"
           }
         ],
-        "final_week": 15,
+        "final_week": 16,
         "summary": {
           "wins": 10,
           "losses": 4,
           "ties": 0,
-          "pf": 1681.88,
-          "pa": 1381.18,
-          "pf_rank": 5,
+          "pf": 1799.94,
+          "pa": 1494.16,
+          "pf_rank": 3,
           "pa_rank": 16,
           "standing": 2,
-          "playoff_finish": "In Progress",
-          "last_game_pts": 145.9,
-          "last_game_opp_pts": 138.68,
-          "last_game_opp": "Kevin"
+          "playoff_finish": "Quarterfinal Loss",
+          "last_game_pts": 118.06,
+          "last_game_opp_pts": 112.98,
+          "last_game_opp": "Ger"
         }
       },
       "470.l.165433.t.16": {
@@ -14221,61 +14221,61 @@
             "name": "Bucky Irving",
             "pos": "RB",
             "pts": 221.4,
-            "pos_rank": "RB4"
-          },
-          {
-            "name": "Jacoby Brissett",
-            "pos": "QB",
-            "pts": 181.16,
-            "pos_rank": "QB18"
+            "pos_rank": "RB5"
           },
           {
             "name": "Chris Olave",
             "pos": "WR",
-            "pts": 174.5,
+            "pts": 192.4,
             "pos_rank": "WR6"
+          },
+          {
+            "name": "Jacoby Brissett",
+            "pos": "QB",
+            "pts": 187.5,
+            "pos_rank": "QB19"
+          },
+          {
+            "name": "Blake Corum",
+            "pos": "RB",
+            "pts": 182.5,
+            "pos_rank": "RB12"
           },
           {
             "name": "Drake London",
             "pos": "WR",
             "pts": 168.7,
-            "pos_rank": "WR7"
+            "pos_rank": "WR11"
           },
           {
-            "name": "Blake Corum",
-            "pos": "RB",
-            "pts": 160.1,
-            "pos_rank": "RB16"
+            "name": "Ladd McConkey",
+            "pos": "WR",
+            "pts": 98.1,
+            "pos_rank": "WR35"
           },
           {
             "name": "Quinshon Judkins",
             "pos": "RB",
             "pts": 95.7,
-            "pos_rank": "RB28"
+            "pos_rank": "RB29"
           },
           {
-            "name": "Ladd McConkey",
+            "name": "Rashee Rice",
             "pos": "WR",
-            "pts": 95.3,
-            "pos_rank": "WR34"
+            "pts": 88.5,
+            "pos_rank": "WR39"
           },
           {
             "name": "Tetairoa McMillan",
             "pos": "WR",
             "pts": 87.9,
-            "pos_rank": "WR38"
-          },
-          {
-            "name": "Rashee Rice",
-            "pos": "WR",
-            "pts": 86.8,
             "pos_rank": "WR40"
           },
           {
             "name": "Jameis Winston",
             "pos": "QB",
             "pts": 70.28,
-            "pos_rank": "QB35"
+            "pos_rank": "QB37"
           },
           {
             "name": "Colston Loveland",
@@ -14287,13 +14287,13 @@
             "name": "Tyler Huntley",
             "pos": "QB",
             "pts": 55.68,
-            "pos_rank": "QB41"
+            "pos_rank": "QB44"
           },
           {
             "name": "Texans",
             "pos": "DEF",
             "pts": 45.0,
-            "pos_rank": "DEF13"
+            "pos_rank": "DEF14"
           },
           {
             "name": "Cameron Dicker",
@@ -14305,127 +14305,127 @@
             "name": "Cooper Rush",
             "pos": "QB",
             "pts": 8.16,
-            "pos_rank": "QB60"
+            "pos_rank": "QB61"
           },
           {
             "name": "Carson Beck",
             "pos": "QB",
             "pts": 0.0,
-            "pos_rank": "QB74"
+            "pos_rank": "QB78"
           }
         ],
         "final": [
           {
+            "name": "Javonte Williams",
+            "pos": "RB",
+            "pts": 224.1,
+            "pos_rank": "RB7"
+          },
+          {
             "name": "Bucky Irving",
             "pos": "RB",
             "pts": 221.4,
-            "pos_rank": "RB6"
-          },
-          {
-            "name": "Javonte Williams",
-            "pos": "RB",
-            "pts": 215.3,
-            "pos_rank": "RB7"
+            "pos_rank": "RB8"
           },
           {
             "name": "Bo Nix",
             "pos": "QB",
-            "pts": 190.34,
-            "pos_rank": "QB17"
-          },
-          {
-            "name": "Jacoby Brissett",
-            "pos": "QB",
-            "pts": 181.16,
-            "pos_rank": "QB19"
+            "pts": 213.38,
+            "pos_rank": "QB14"
           },
           {
             "name": "Chris Olave",
             "pos": "WR",
-            "pts": 174.5,
-            "pos_rank": "WR7"
+            "pts": 192.4,
+            "pos_rank": "WR8"
+          },
+          {
+            "name": "Jacoby Brissett",
+            "pos": "QB",
+            "pts": 187.5,
+            "pos_rank": "QB21"
+          },
+          {
+            "name": "Blake Corum",
+            "pos": "RB",
+            "pts": 182.5,
+            "pos_rank": "RB14"
           },
           {
             "name": "Drake London",
             "pos": "WR",
             "pts": 168.7,
-            "pos_rank": "WR9"
+            "pos_rank": "WR13"
           },
           {
-            "name": "Blake Corum",
-            "pos": "RB",
-            "pts": 160.1,
-            "pos_rank": "RB17"
+            "name": "Jason Sanders",
+            "pos": "K",
+            "pts": 149.0,
+            "pos_rank": "K1"
           },
           {
             "name": "Bears",
             "pos": "DEF",
-            "pts": 117.0,
-            "pos_rank": "DEF5"
+            "pts": 122.0,
+            "pos_rank": "DEF7"
           },
           {
             "name": "Ladd McConkey",
             "pos": "WR",
-            "pts": 95.3,
+            "pts": 98.1,
             "pos_rank": "WR40"
           },
           {
             "name": "Rashee Rice",
             "pos": "WR",
-            "pts": 86.8,
-            "pos_rank": "WR46"
-          },
-          {
-            "name": "Eddy Pineiro",
-            "pos": "K",
-            "pts": 78.0,
-            "pos_rank": "K16"
-          },
-          {
-            "name": "Jordan Mason",
-            "pos": "RB",
-            "pts": 71.0,
-            "pos_rank": "RB42"
+            "pts": 88.5,
+            "pos_rank": "WR47"
           },
           {
             "name": "Saints",
             "pos": "DEF",
-            "pts": 66.0,
-            "pos_rank": "DEF19"
+            "pts": 81.0,
+            "pos_rank": "DEF18"
           },
           {
-            "name": "Mark Andrews",
-            "pos": "TE",
-            "pts": 61.7,
-            "pos_rank": "TE24"
+            "name": "Jordan Mason",
+            "pos": "RB",
+            "pts": 74.3,
+            "pos_rank": "RB45"
           },
           {
-            "name": "Sam Roush",
+            "name": "Gunnar Helm",
             "pos": "TE",
-            "pts": 19.4,
-            "pos_rank": "TE27"
+            "pts": 63.1,
+            "pos_rank": "TE25"
+          },
+          {
+            "name": "Jake Ferguson",
+            "pos": "TE",
+            "pts": 45.1,
+            "pos_rank": "TE28"
           },
           {
             "name": "Jarrett Stidham",
             "pos": "QB",
             "pts": 0.36,
-            "pos_rank": "QB50"
+            "pos_rank": "QB51"
           }
         ],
-        "final_week": 15,
+        "final_week": 16,
         "summary": {
           "wins": 9,
           "losses": 5,
           "ties": 0,
-          "pf": 1600.2,
-          "pa": 1527.06,
-          "pf_rank": 6,
-          "pa_rank": 9,
+          "pf": 1719.08,
+          "pa": 1619.6,
+          "pf_rank": 5,
+          "pa_rank": 7,
           "standing": 3,
-          "playoff_finish": "In Progress",
-          "last_game_pts": 138.68,
-          "last_game_opp_pts": 145.9,
-          "last_game_opp": "TJ"
+          "playoff_finish": "Quarterfinal Loss",
+          "last_game_pts": 118.88,
+          "last_game_opp_pts": 92.54,
+          "last_game_opp": "Connor"
         }
       },
       "470.l.165433.t.8": {
@@ -14435,38 +14435,38 @@
           {
             "name": "Jaxon Smith-Njigba",
             "pos": "WR",
-            "pts": 289.76,
+            "pts": 304.76,
             "pos_rank": "WR1"
           },
           {
             "name": "Brock Purdy",
             "pos": "QB",
-            "pts": 278.96,
+            "pts": 302.54,
             "pos_rank": "QB4"
           },
           {
             "name": "Kyren Williams",
             "pos": "RB",
-            "pts": 165.3,
+            "pts": 177.7,
             "pos_rank": "RB13"
           },
           {
             "name": "Malik Nabers",
             "pos": "WR",
-            "pts": 146.7,
-            "pos_rank": "WR14"
+            "pts": 165.1,
+            "pos_rank": "WR13"
           },
           {
             "name": "Emmett Johnson",
             "pos": "RB",
-            "pts": 130.7,
-            "pos_rank": "RB21"
+            "pts": 132.6,
+            "pos_rank": "RB22"
           },
           {
             "name": "Malik Washington",
             "pos": "WR",
             "pts": 79.06,
-            "pos_rank": "WR43"
+            "pos_rank": "WR44"
           },
           {
             "name": "AJ Barner",
@@ -14484,13 +14484,13 @@
             "name": "Woody Marks",
             "pos": "RB",
             "pts": 37.8,
-            "pos_rank": "RB63"
+            "pos_rank": "RB64"
           },
           {
             "name": "Harrison Mevis",
             "pos": "K",
             "pts": 29.0,
-            "pos_rank": "K27"
+            "pos_rank": "K31"
           },
           {
             "name": "Jaxson Dart",
@@ -14502,63 +14502,63 @@
             "name": "Chris Bell",
             "pos": "WR",
             "pts": 18.3,
-            "pos_rank": "WR87"
+            "pos_rank": "WR92"
           },
           {
             "name": "Terrance Ferguson",
             "pos": "TE",
             "pts": 15.8,
-            "pos_rank": "TE34"
+            "pos_rank": "TE36"
           },
           {
             "name": "Travis Hunter",
             "pos": "WR",
             "pts": 15.8,
-            "pos_rank": "WR95"
+            "pos_rank": "WR101"
           },
           {
             "name": "Kaytron Allen",
             "pos": "RB",
             "pts": 4.0,
-            "pos_rank": "RB105"
+            "pos_rank": "RB110"
           },
           {
             "name": "Zachariah Branch",
             "pos": "WR",
             "pts": 2.4,
-            "pos_rank": "WR141"
+            "pos_rank": "WR143"
           }
         ],
         "final": [
           {
             "name": "Jaxon Smith-Njigba",
             "pos": "WR",
-            "pts": 289.76,
+            "pts": 304.76,
             "pos_rank": "WR1"
           },
           {
             "name": "Brock Purdy",
             "pos": "QB",
-            "pts": 278.96,
+            "pts": 302.54,
             "pos_rank": "QB4"
           },
           {
             "name": "Kyren Williams",
             "pos": "RB",
-            "pts": 165.3,
-            "pos_rank": "RB14"
+            "pts": 177.7,
+            "pos_rank": "RB15"
           },
           {
             "name": "Malik Nabers",
             "pos": "WR",
-            "pts": 146.7,
+            "pts": 165.1,
             "pos_rank": "WR15"
           },
           {
             "name": "Emmett Johnson",
             "pos": "RB",
-            "pts": 130.7,
-            "pos_rank": "RB21"
+            "pts": 132.6,
+            "pos_rank": "RB23"
           },
           {
             "name": "Michael Penix Jr.",
@@ -14569,56 +14569,56 @@
           {
             "name": "Ryan Fitzgerald",
             "pos": "K",
-            "pts": 91.0,
-            "pos_rank": "K15"
+            "pts": 101.0,
+            "pos_rank": "K16"
+          },
+          {
+            "name": "Antonio Williams",
+            "pos": "WR",
+            "pts": 93.1,
+            "pos_rank": "WR44"
           },
           {
             "name": "Mike Gesicki",
             "pos": "TE",
             "pts": 90.5,
-            "pos_rank": "TE11"
+            "pos_rank": "TE15"
+          },
+          {
+            "name": "Raiders",
+            "pos": "DEF",
+            "pts": 80.0,
+            "pos_rank": "DEF20"
           },
           {
             "name": "Malik Washington",
             "pos": "WR",
             "pts": 79.06,
-            "pos_rank": "WR49"
-          },
-          {
-            "name": "Raiders",
-            "pos": "DEF",
-            "pts": 75.0,
-            "pos_rank": "DEF17"
+            "pos_rank": "WR51"
           },
           {
             "name": "Chig Okonkwo",
             "pos": "TE",
-            "pts": 56.1,
-            "pos_rank": "TE25"
+            "pts": 57.5,
+            "pos_rank": "TE26"
           },
           {
             "name": "Keaton Mitchell",
             "pos": "RB",
-            "pts": 43.9,
-            "pos_rank": "RB53"
+            "pts": 45.3,
+            "pos_rank": "RB55"
           },
           {
-            "name": "Chimere Dike",
-            "pos": "WR",
-            "pts": 39.2,
-            "pos_rank": "WR65"
+            "name": "Sean Tucker",
+            "pos": "RB",
+            "pts": 45.1,
+            "pos_rank": "RB56"
           },
           {
             "name": "Xavier Restrepo",
             "pos": "WR",
-            "pts": 19.1,
+            "pts": 29.7,
             "pos_rank": "WR67"
-          },
-          {
-            "name": "Terrance Ferguson",
-            "pos": "TE",
-            "pts": 15.8,
-            "pos_rank": "TE28"
           },
           {
             "name": "Brandon Aiyuk",
@@ -14627,19 +14627,19 @@
             "pos_rank": "WR69"
           }
         ],
-        "final_week": 15,
+        "final_week": 16,
         "summary": {
           "wins": 9,
           "losses": 5,
           "ties": 0,
-          "pf": 1461.72,
-          "pa": 1488.0,
+          "pf": 1581.4,
+          "pa": 1656.36,
           "pf_rank": 10,
-          "pa_rank": 13,
+          "pa_rank": 5,
           "standing": 4,
-          "playoff_finish": "In Progress",
-          "last_game_pts": 90.68,
-          "last_game_opp_pts": 62.7,
+          "playoff_finish": "Quarterfinal Loss",
+          "last_game_pts": 119.68,
+          "last_game_opp_pts": 168.36,
           "last_game_opp": "TK"
         }
       },
@@ -14650,172 +14650,178 @@
           {
             "name": "Josh Allen",
             "pos": "QB",
-            "pts": 308.04,
+            "pts": 341.58,
             "pos_rank": "QB1"
           },
           {
             "name": "CeeDee Lamb",
             "pos": "WR",
             "pts": 208.2,
-            "pos_rank": "WR3"
+            "pos_rank": "WR5"
           },
           {
             "name": "Chuba Hubbard",
             "pos": "RB",
             "pts": 191.3,
-            "pos_rank": "RB8"
+            "pos_rank": "RB11"
           },
           {
             "name": "Justin Jefferson",
             "pos": "WR",
-            "pts": 159.4,
-            "pos_rank": "WR10"
+            "pts": 174.8,
+            "pos_rank": "WR8"
           },
           {
             "name": "Aaron Jones Sr.",
             "pos": "RB",
-            "pts": 134.2,
-            "pos_rank": "RB20"
+            "pts": 141.5,
+            "pos_rank": "RB21"
           },
           {
             "name": "Jakobi Meyers",
             "pos": "WR",
             "pts": 119.1,
-            "pos_rank": "WR23"
+            "pos_rank": "WR28"
           },
           {
             "name": "Kyle Monangai",
             "pos": "RB",
-            "pts": 97.0,
+            "pts": 109.4,
             "pos_rank": "RB27"
           },
           {
             "name": "Davante Adams",
             "pos": "WR",
             "pts": 87.0,
-            "pos_rank": "WR39"
+            "pos_rank": "WR42"
           },
           {
             "name": "RJ Harvey",
             "pos": "RB",
             "pts": 54.9,
-            "pos_rank": "RB48"
+            "pos_rank": "RB53"
           },
           {
             "name": "Eddy Pineiro",
             "pos": "K",
             "pts": 33.0,
-            "pos_rank": "K26"
+            "pos_rank": "K27"
           },
           {
             "name": "Alec Pierce",
             "pos": "WR",
             "pts": 9.7,
-            "pos_rank": "WR111"
+            "pos_rank": "WR115"
           },
           {
             "name": "Chig Okonkwo",
             "pos": "TE",
             "pts": 4.8,
-            "pos_rank": "TE47"
+            "pos_rank": "TE49"
           },
           {
             "name": "Tua Tagovailoa",
             "pos": "QB",
             "pts": 0.36,
-            "pos_rank": "QB71"
+            "pos_rank": "QB75"
           },
           {
             "name": "Justin Fields",
             "pos": "QB",
             "pts": 0.0,
-            "pos_rank": "QB80"
+            "pos_rank": "QB84"
           },
           {
             "name": "Anthony Richardson Sr.",
             "pos": "QB",
             "pts": 0.0,
-            "pos_rank": "QB81"
+            "pos_rank": "QB85"
           },
           {
             "name": "Titans",
             "pos": "DEF",
             "pts": 0.0,
-            "pos_rank": "DEF73"
+            "pos_rank": "DEF77"
           }
         ],
         "final": [
           {
             "name": "Josh Allen",
             "pos": "QB",
-            "pts": 308.04,
+            "pts": 341.58,
             "pos_rank": "QB1"
           },
           {
             "name": "Christian McCaffrey",
             "pos": "RB",
-            "pts": 257.2,
+            "pts": 281.9,
             "pos_rank": "RB3"
           },
           {
             "name": "Tetairoa McMillan",
             "pos": "WR",
-            "pts": 168.8,
-            "pos_rank": "WR8"
+            "pts": 200.4,
+            "pos_rank": "WR7"
           },
           {
             "name": "Justin Jefferson",
             "pos": "WR",
-            "pts": 159.4,
-            "pos_rank": "WR12"
-          },
-          {
-            "name": "Aaron Jones Sr.",
-            "pos": "RB",
-            "pts": 134.2,
-            "pos_rank": "RB20"
+            "pts": 174.8,
+            "pos_rank": "WR10"
           },
           {
             "name": "Jonah Coleman",
             "pos": "RB",
-            "pts": 126.7,
+            "pts": 142.9,
+            "pos_rank": "RB21"
+          },
+          {
+            "name": "Aaron Jones Sr.",
+            "pos": "RB",
+            "pts": 141.5,
             "pos_rank": "RB22"
           },
           {
             "name": "Steelers",
             "pos": "DEF",
-            "pts": 125.0,
+            "pts": 134.0,
             "pos_rank": "DEF2"
+          },
+          {
+            "name": "Jake Bates",
+            "pos": "K",
+            "pts": 128.0,
+            "pos_rank": "K9"
           },
           {
             "name": "Jakobi Meyers",
             "pos": "WR",
             "pts": 119.1,
-            "pos_rank": "WR24"
-          },
-          {
-            "name": "Jake Bates",
-            "pos": "K",
-            "pts": 117.0,
-            "pos_rank": "K9"
+            "pos_rank": "WR30"
           },
           {
             "name": "J.J. McCarthy",
             "pos": "QB",
-            "pts": 110.1,
+            "pts": 118.62,
             "pos_rank": "QB26"
           },
           {
             "name": "Kyle Monangai",
             "pos": "RB",
-            "pts": 97.0,
-            "pos_rank": "RB32"
+            "pts": 109.4,
+            "pos_rank": "RB29"
           },
           {
             "name": "Emeka Egbuka",
             "pos": "WR",
-            "pts": 96.8,
-            "pos_rank": "WR38"
+            "pts": 99.9,
+            "pos_rank": "WR39"
+          },
+          {
+            "name": "Ravens",
+            "pos": "DEF",
+            "pts": 81.0,
+            "pos_rank": "DEF19"
           },
           {
             "name": "Colston Loveland",
@@ -14824,37 +14830,31 @@
             "pos_rank": "TE21"
           },
           {
+            "name": "Colby Parkinson",
+            "pos": "TE",
+            "pts": 51.9,
+            "pos_rank": "TE27"
+          },
+          {
             "name": "Sione Vaki",
             "pos": "RB",
             "pts": 43.3,
-            "pos_rank": "RB54"
-          },
-          {
-            "name": "Colby Parkinson",
-            "pos": "TE",
-            "pts": 40.8,
-            "pos_rank": "TE26"
-          },
-          {
-            "name": "De'Zhaun Stribling",
-            "pos": "WR",
-            "pts": 0.0,
-            "pos_rank": "WR70"
+            "pos_rank": "RB58"
           }
         ],
-        "final_week": 15,
+        "final_week": 16,
         "summary": {
           "wins": 8,
           "losses": 6,
           "ties": 0,
-          "pf": 1715.7,
-          "pa": 1634.06,
-          "pf_rank": 4,
-          "pa_rank": 3,
+          "pf": 1884.06,
+          "pa": 1753.74,
+          "pf_rank": 1,
+          "pa_rank": 1,
           "standing": 5,
-          "playoff_finish": "In Progress",
-          "last_game_pts": 62.7,
-          "last_game_opp_pts": 90.68,
+          "playoff_finish": "Quarterfinal Loss",
+          "last_game_pts": 168.36,
+          "last_game_opp_pts": 119.68,
           "last_game_opp": "Mikey"
         }
       },
@@ -14865,212 +14865,212 @@
           {
             "name": "Jared Goff",
             "pos": "QB",
-            "pts": 250.12,
-            "pos_rank": "QB7"
+            "pts": 256.7,
+            "pos_rank": "QB9"
           },
           {
             "name": "Cam Ward",
             "pos": "QB",
-            "pts": 219.94,
-            "pos_rank": "QB12"
+            "pts": 238.7,
+            "pos_rank": "QB11"
           },
           {
             "name": "Amon-Ra St. Brown",
             "pos": "WR",
-            "pts": 210.5,
-            "pos_rank": "WR2"
+            "pts": 215.4,
+            "pos_rank": "WR4"
           },
           {
             "name": "Zay Flowers",
             "pos": "WR",
-            "pts": 163.1,
-            "pos_rank": "WR8"
-          },
-          {
-            "name": "Omarion Hampton",
-            "pos": "RB",
-            "pts": 125.7,
-            "pos_rank": "RB22"
+            "pts": 170.5,
+            "pos_rank": "WR9"
           },
           {
             "name": "Braelon Allen",
             "pos": "RB",
-            "pts": 125.2,
+            "pts": 144.3,
+            "pos_rank": "RB20"
+          },
+          {
+            "name": "Omarion Hampton",
+            "pos": "RB",
+            "pts": 132.3,
             "pos_rank": "RB23"
           },
           {
             "name": "Ollie Gordon II",
             "pos": "RB",
             "pts": 116.7,
-            "pos_rank": "RB24"
+            "pos_rank": "RB25"
           },
           {
             "name": "Hunter Henry",
             "pos": "TE",
-            "pts": 89.7,
-            "pos_rank": "TE10"
+            "pts": 102.2,
+            "pos_rank": "TE9"
           },
           {
             "name": "Travis Etienne Jr.",
             "pos": "RB",
-            "pts": 73.6,
-            "pos_rank": "RB36"
+            "pts": 86.5,
+            "pos_rank": "RB33"
           },
           {
             "name": "Mike Washington Jr.",
             "pos": "RB",
-            "pts": 51.2,
-            "pos_rank": "RB51"
+            "pts": 57.6,
+            "pos_rank": "RB49"
           },
           {
             "name": "Kimani Vidal",
             "pos": "RB",
             "pts": 38.8,
-            "pos_rank": "RB61"
+            "pos_rank": "RB63"
           },
           {
             "name": "Dalton Schultz",
             "pos": "TE",
             "pts": 31.9,
-            "pos_rank": "TE22"
+            "pos_rank": "TE23"
           },
           {
             "name": "Rams",
             "pos": "DEF",
             "pts": 30.0,
-            "pos_rank": "DEF22"
+            "pos_rank": "DEF25"
           },
           {
             "name": "Wil Lutz",
             "pos": "K",
             "pts": 23.0,
-            "pos_rank": "K30"
+            "pos_rank": "K32"
           },
           {
             "name": "Jaylin Noel",
             "pos": "WR",
             "pts": 14.7,
-            "pos_rank": "WR98"
+            "pos_rank": "WR102"
           },
           {
             "name": "Troy Franklin",
             "pos": "WR",
             "pts": 0.5,
-            "pos_rank": "WR152"
+            "pos_rank": "WR155"
           }
         ],
         "final": [
           {
             "name": "Jared Goff",
             "pos": "QB",
-            "pts": 250.12,
-            "pos_rank": "QB7"
+            "pts": 256.7,
+            "pos_rank": "QB9"
           },
           {
             "name": "Cam Ward",
             "pos": "QB",
-            "pts": 219.94,
-            "pos_rank": "QB12"
+            "pts": 238.7,
+            "pos_rank": "QB11"
           },
           {
             "name": "Amon-Ra St. Brown",
             "pos": "WR",
-            "pts": 210.5,
-            "pos_rank": "WR3"
+            "pts": 215.4,
+            "pos_rank": "WR5"
           },
           {
             "name": "Zay Flowers",
             "pos": "WR",
-            "pts": 163.1,
-            "pos_rank": "WR10"
-          },
-          {
-            "name": "Spencer Shrader",
-            "pos": "K",
-            "pts": 136.0,
-            "pos_rank": "K2"
-          },
-          {
-            "name": "Omarion Hampton",
-            "pos": "RB",
-            "pts": 125.7,
-            "pos_rank": "RB23"
+            "pts": 170.5,
+            "pos_rank": "WR11"
           },
           {
             "name": "Braelon Allen",
             "pos": "RB",
-            "pts": 125.2,
+            "pts": 144.3,
+            "pos_rank": "RB20"
+          },
+          {
+            "name": "Spencer Shrader",
+            "pos": "K",
+            "pts": 138.0,
+            "pos_rank": "K5"
+          },
+          {
+            "name": "Omarion Hampton",
+            "pos": "RB",
+            "pts": 132.3,
             "pos_rank": "RB24"
           },
           {
             "name": "Ollie Gordon II",
             "pos": "RB",
             "pts": 116.7,
-            "pos_rank": "RB26"
+            "pos_rank": "RB27"
           },
           {
             "name": "Broncos",
             "pos": "DEF",
-            "pts": 103.0,
+            "pts": 110.0,
             "pos_rank": "DEF9"
-          },
-          {
-            "name": "Bills",
-            "pos": "DEF",
-            "pts": 90.0,
-            "pos_rank": "DEF14"
           },
           {
             "name": "Hunter Henry",
             "pos": "TE",
-            "pts": 89.7,
-            "pos_rank": "TE12"
+            "pts": 102.2,
+            "pos_rank": "TE10"
+          },
+          {
+            "name": "Bills",
+            "pos": "DEF",
+            "pts": 96.0,
+            "pos_rank": "DEF15"
           },
           {
             "name": "Travis Etienne Jr.",
             "pos": "RB",
-            "pts": 73.6,
-            "pos_rank": "RB40"
+            "pts": 86.5,
+            "pos_rank": "RB37"
           },
           {
             "name": "Konata Mumpfield",
             "pos": "WR",
-            "pts": 58.2,
-            "pos_rank": "WR60"
+            "pts": 72.1,
+            "pos_rank": "WR57"
           },
           {
             "name": "Mike Washington Jr.",
             "pos": "RB",
-            "pts": 51.2,
+            "pts": 57.6,
             "pos_rank": "RB48"
           },
           {
             "name": "Audric Estime",
             "pos": "RB",
-            "pts": 37.2,
-            "pos_rank": "RB57"
+            "pts": 57.5,
+            "pos_rank": "RB49"
           },
           {
             "name": "Cole Payton",
             "pos": "QB",
             "pts": 0.0,
-            "pos_rank": "QB53"
+            "pos_rank": "QB54"
           }
         ],
-        "final_week": 15,
+        "final_week": 16,
         "summary": {
           "wins": 8,
           "losses": 6,
           "ties": 0,
-          "pf": 1583.16,
-          "pa": 1484.78,
+          "pf": 1675.7,
+          "pa": 1603.66,
           "pf_rank": 7,
-          "pa_rank": 14,
+          "pa_rank": 9,
           "standing": 6,
-          "playoff_finish": "In Progress",
-          "last_game_pts": 133.18,
-          "last_game_opp_pts": 56.44,
-          "last_game_opp": "Sweeney"
+          "playoff_finish": "Quarterfinal Loss",
+          "last_game_pts": 92.54,
+          "last_game_opp_pts": 118.88,
+          "last_game_opp": "Kevin"
         }
       },
       "470.l.165433.t.9": {
@@ -15080,212 +15080,212 @@
           {
             "name": "James Cook III",
             "pos": "RB",
-            "pts": 237.8,
+            "pts": 249.3,
             "pos_rank": "RB2"
           },
           {
             "name": "Caleb Williams",
             "pos": "QB",
-            "pts": 195.02,
+            "pts": 227.06,
             "pos_rank": "QB13"
           },
           {
             "name": "Geno Smith",
             "pos": "QB",
-            "pts": 185.84,
-            "pos_rank": "QB17"
+            "pts": 199.18,
+            "pos_rank": "QB15"
           },
           {
             "name": "Isaiah Likely",
             "pos": "TE",
-            "pts": 167.8,
+            "pts": 170.8,
             "pos_rank": "TE2"
-          },
-          {
-            "name": "Travis Kelce",
-            "pos": "TE",
-            "pts": 142.7,
-            "pos_rank": "TE4"
           },
           {
             "name": "Rome Odunze",
             "pos": "WR",
-            "pts": 138.7,
-            "pos_rank": "WR18"
+            "pts": 151.4,
+            "pos_rank": "WR15"
           },
           {
-            "name": "Stefon Diggs",
-            "pos": "WR",
-            "pts": 120.5,
-            "pos_rank": "WR21"
+            "name": "Travis Kelce",
+            "pos": "TE",
+            "pts": 151.4,
+            "pos_rank": "TE4"
           },
           {
             "name": "DJ Moore",
             "pos": "WR",
-            "pts": 111.0,
-            "pos_rank": "WR28"
+            "pts": 137.3,
+            "pos_rank": "WR22"
+          },
+          {
+            "name": "Stefon Diggs",
+            "pos": "WR",
+            "pts": 130.4,
+            "pos_rank": "WR24"
           },
           {
             "name": "Breece Hall",
             "pos": "RB",
-            "pts": 87.4,
-            "pos_rank": "RB31"
+            "pts": 92.8,
+            "pos_rank": "RB30"
+          },
+          {
+            "name": "J.K. Dobbins",
+            "pos": "RB",
+            "pts": 74.8,
+            "pos_rank": "RB40"
           },
           {
             "name": "Jason Myers",
             "pos": "K",
             "pts": 71.0,
-            "pos_rank": "K7"
-          },
-          {
-            "name": "J.K. Dobbins",
-            "pos": "RB",
-            "pts": 68.7,
-            "pos_rank": "RB38"
+            "pos_rank": "K10"
           },
           {
             "name": "Xavier Worthy",
             "pos": "WR",
             "pts": 50.3,
-            "pos_rank": "WR56"
+            "pos_rank": "WR58"
           },
           {
             "name": "Josh Downs",
             "pos": "WR",
             "pts": 41.6,
-            "pos_rank": "WR62"
+            "pos_rank": "WR65"
           },
           {
             "name": "Broncos",
             "pos": "DEF",
             "pts": 13.0,
-            "pos_rank": "DEF40"
+            "pos_rank": "DEF42"
           },
           {
             "name": "Jordan Mason",
             "pos": "RB",
             "pts": 11.9,
-            "pos_rank": "RB85"
+            "pos_rank": "RB88"
           },
           {
             "name": "Mac Jones",
             "pos": "QB",
             "pts": 0.0,
-            "pos_rank": "QB83"
+            "pos_rank": "QB87"
           }
         ],
         "final": [
           {
             "name": "James Cook III",
             "pos": "RB",
-            "pts": 237.8,
+            "pts": 249.3,
             "pos_rank": "RB4"
           },
           {
             "name": "Caleb Williams",
             "pos": "QB",
-            "pts": 195.02,
+            "pts": 227.06,
             "pos_rank": "QB13"
           },
           {
             "name": "Geno Smith",
             "pos": "QB",
-            "pts": 185.84,
-            "pos_rank": "QB18"
+            "pts": 199.18,
+            "pos_rank": "QB16"
           },
           {
             "name": "Isaiah Likely",
             "pos": "TE",
-            "pts": 167.8,
+            "pts": 170.8,
             "pos_rank": "TE2"
-          },
-          {
-            "name": "Travis Kelce",
-            "pos": "TE",
-            "pts": 142.7,
-            "pos_rank": "TE4"
           },
           {
             "name": "Rome Odunze",
             "pos": "WR",
-            "pts": 138.7,
-            "pos_rank": "WR19"
+            "pts": 151.4,
+            "pos_rank": "WR17"
           },
           {
-            "name": "Stefon Diggs",
-            "pos": "WR",
-            "pts": 120.5,
-            "pos_rank": "WR22"
+            "name": "Travis Kelce",
+            "pos": "TE",
+            "pts": 151.4,
+            "pos_rank": "TE4"
           },
           {
             "name": "DJ Moore",
             "pos": "WR",
-            "pts": 111.0,
-            "pos_rank": "WR29"
+            "pts": 137.3,
+            "pos_rank": "WR23"
           },
           {
-            "name": "Bengals",
-            "pos": "DEF",
-            "pts": 109.0,
-            "pos_rank": "DEF8"
+            "name": "Stefon Diggs",
+            "pos": "WR",
+            "pts": 130.4,
+            "pos_rank": "WR25"
           },
           {
             "name": "Joey Slye",
             "pos": "K",
-            "pts": 107.0,
-            "pos_rank": "K13"
+            "pts": 115.0,
+            "pos_rank": "K14"
+          },
+          {
+            "name": "Bengals",
+            "pos": "DEF",
+            "pts": 101.0,
+            "pos_rank": "DEF11"
           },
           {
             "name": "Breece Hall",
             "pos": "RB",
-            "pts": 87.4,
+            "pts": 92.8,
             "pos_rank": "RB35"
-          },
-          {
-            "name": "Panthers",
-            "pos": "DEF",
-            "pts": 81.0,
-            "pos_rank": "DEF16"
           },
           {
             "name": "Elic Ayomanor",
             "pos": "WR",
-            "pts": 73.3,
-            "pos_rank": "WR50"
+            "pts": 89.3,
+            "pos_rank": "WR46"
           },
           {
             "name": "J.K. Dobbins",
             "pos": "RB",
-            "pts": 68.7,
-            "pos_rank": "RB43"
+            "pts": 74.8,
+            "pos_rank": "RB44"
+          },
+          {
+            "name": "TreVeyon Henderson",
+            "pos": "RB",
+            "pts": 31.3,
+            "pos_rank": "RB60"
           },
           {
             "name": "Ameer Abdullah",
             "pos": "RB",
             "pts": 25.4,
-            "pos_rank": "RB59"
+            "pos_rank": "RB62"
           },
           {
-            "name": "Sean Tucker",
+            "name": "Kaytron Allen",
             "pos": "RB",
-            "pts": 23.8,
-            "pos_rank": "RB60"
+            "pts": 19.5,
+            "pos_rank": "RB63"
           }
         ],
-        "final_week": 15,
+        "final_week": 16,
         "summary": {
           "wins": 8,
           "losses": 6,
           "ties": 0,
-          "pf": 1557.76,
-          "pa": 1614.88,
-          "pf_rank": 9,
-          "pa_rank": 4,
+          "pf": 1670.74,
+          "pa": 1732.94,
+          "pf_rank": 8,
+          "pa_rank": 2,
           "standing": 7,
-          "playoff_finish": "In Progress",
-          "last_game_pts": 124.72,
-          "last_game_opp_pts": 101.88,
-          "last_game_opp": "Mitch"
+          "playoff_finish": "Quarterfinal Loss",
+          "last_game_pts": 112.98,
+          "last_game_opp_pts": 118.06,
+          "last_game_opp": "TJ"
         }
       },
       "470.l.165433.t.5": {
@@ -15295,211 +15295,211 @@
           {
             "name": "Kirk Cousins",
             "pos": "QB",
-            "pts": 242.54,
-            "pos_rank": "QB10"
+            "pts": 262.32,
+            "pos_rank": "QB8"
           },
           {
             "name": "Tee Higgins",
             "pos": "WR",
-            "pts": 162.3,
-            "pos_rank": "WR9"
+            "pts": 180.9,
+            "pos_rank": "WR7"
+          },
+          {
+            "name": "Jameson Williams",
+            "pos": "WR",
+            "pts": 169.2,
+            "pos_rank": "WR10"
           },
           {
             "name": "Deshaun Watson",
             "pos": "QB",
             "pts": 160.72,
-            "pos_rank": "QB20"
-          },
-          {
-            "name": "Jameson Williams",
-            "pos": "WR",
-            "pts": 158.4,
-            "pos_rank": "WR11"
+            "pos_rank": "QB21"
           },
           {
             "name": "DeVonta Smith",
             "pos": "WR",
-            "pts": 114.1,
-            "pos_rank": "WR27"
+            "pts": 132.0,
+            "pos_rank": "WR23"
           },
           {
             "name": "Sam LaPorta",
             "pos": "TE",
-            "pts": 105.9,
+            "pts": 109.7,
             "pos_rank": "TE8"
           },
           {
             "name": "Saquon Barkley",
             "pos": "RB",
-            "pts": 98.3,
-            "pos_rank": "RB26"
+            "pts": 104.9,
+            "pos_rank": "RB28"
           },
           {
             "name": "Bo Nix",
             "pos": "QB",
             "pts": 72.66,
-            "pos_rank": "QB33"
+            "pos_rank": "QB36"
           },
           {
             "name": "Kenny Gainwell",
             "pos": "RB",
             "pts": 68.3,
-            "pos_rank": "RB40"
+            "pos_rank": "RB42"
           },
           {
             "name": "Tyler Loop",
             "pos": "K",
             "pts": 65.0,
-            "pos_rank": "K11"
+            "pos_rank": "K12"
           },
           {
             "name": "Rico Dowdle",
             "pos": "RB",
-            "pts": 56.6,
-            "pos_rank": "RB47"
+            "pts": 61.9,
+            "pos_rank": "RB48"
           },
           {
             "name": "TreVeyon Henderson",
             "pos": "RB",
             "pts": 31.3,
-            "pos_rank": "RB66"
+            "pos_rank": "RB69"
           },
           {
             "name": "Eagles",
             "pos": "DEF",
             "pts": 22.0,
-            "pos_rank": "DEF25"
+            "pos_rank": "DEF27"
           },
           {
             "name": "Malachi Fields",
             "pos": "WR",
             "pts": 10.4,
-            "pos_rank": "WR108"
+            "pos_rank": "WR112"
           },
           {
             "name": "Rashid Shaheed",
             "pos": "WR",
             "pts": 8.7,
-            "pos_rank": "WR117"
+            "pos_rank": "WR120"
           },
           {
             "name": "Ray Davis",
             "pos": "RB",
             "pts": 0.3,
-            "pos_rank": "RB122"
+            "pos_rank": "RB128"
           }
         ],
         "final": [
           {
             "name": "Kirk Cousins",
             "pos": "QB",
-            "pts": 242.54,
-            "pos_rank": "QB10"
+            "pts": 262.32,
+            "pos_rank": "QB8"
           },
           {
             "name": "Tee Higgins",
             "pos": "WR",
-            "pts": 162.3,
-            "pos_rank": "WR11"
+            "pts": 180.9,
+            "pos_rank": "WR9"
           },
           {
             "name": "Jameson Williams",
             "pos": "WR",
-            "pts": 158.4,
-            "pos_rank": "WR13"
+            "pts": 169.2,
+            "pos_rank": "WR12"
           },
           {
             "name": "DeVonta Smith",
             "pos": "WR",
-            "pts": 114.1,
-            "pos_rank": "WR28"
+            "pts": 132.0,
+            "pos_rank": "WR24"
           },
           {
             "name": "Jaguars",
             "pos": "DEF",
-            "pts": 111.0,
-            "pos_rank": "DEF7"
+            "pts": 125.0,
+            "pos_rank": "DEF6"
+          },
+          {
+            "name": "Jason Myers",
+            "pos": "K",
+            "pts": 110.0,
+            "pos_rank": "K15"
           },
           {
             "name": "Sam LaPorta",
             "pos": "TE",
-            "pts": 105.9,
+            "pts": 109.7,
             "pos_rank": "TE8"
           },
           {
             "name": "Saquon Barkley",
             "pos": "RB",
-            "pts": 98.3,
-            "pos_rank": "RB29"
+            "pts": 104.9,
+            "pos_rank": "RB31"
           },
           {
-            "name": "Jason Myers",
-            "pos": "K",
-            "pts": 95.0,
-            "pos_rank": "K14"
+            "name": "RJ Harvey",
+            "pos": "RB",
+            "pts": 90.3,
+            "pos_rank": "RB36"
           },
           {
             "name": "Davante Adams",
             "pos": "WR",
             "pts": 87.0,
-            "pos_rank": "WR45"
-          },
-          {
-            "name": "RJ Harvey",
-            "pos": "RB",
-            "pts": 81.6,
-            "pos_rank": "RB38"
-          },
-          {
-            "name": "Kyle McCord",
-            "pos": "QB",
-            "pts": 57.44,
-            "pos_rank": "QB34"
+            "pos_rank": "WR49"
           },
           {
             "name": "Rico Dowdle",
             "pos": "RB",
-            "pts": 56.6,
+            "pts": 61.9,
             "pos_rank": "RB47"
           },
           {
             "name": "Tank Dell",
             "pos": "WR",
-            "pts": 48.7,
-            "pos_rank": "WR64"
+            "pts": 58.0,
+            "pos_rank": "WR62"
           },
           {
-            "name": "Corey Kiner",
-            "pos": "RB",
-            "pts": 39.0,
-            "pos_rank": "RB56"
+            "name": "Kyle McCord",
+            "pos": "QB",
+            "pts": 57.44,
+            "pos_rank": "QB36"
           },
           {
             "name": "Andy Dalton",
             "pos": "QB",
-            "pts": 29.42,
-            "pos_rank": "QB42"
+            "pts": 54.68,
+            "pos_rank": "QB37"
+          },
+          {
+            "name": "Corey Kiner",
+            "pos": "RB",
+            "pts": 41.2,
+            "pos_rank": "RB59"
           },
           {
             "name": "Isiah Pacheco",
             "pos": "RB",
             "pts": 8.2,
-            "pos_rank": "RB64"
+            "pos_rank": "RB67"
           }
         ],
-        "final_week": 15,
+        "final_week": 16,
         "summary": {
           "wins": 8,
           "losses": 6,
           "ties": 0,
-          "pf": 1444.52,
-          "pa": 1456.38,
-          "pf_rank": 12,
-          "pa_rank": 15,
+          "pf": 1584.96,
+          "pa": 1566.02,
+          "pf_rank": 9,
+          "pa_rank": 11,
           "standing": 8,
-          "playoff_finish": "In Progress",
-          "last_game_pts": 100.64,
-          "last_game_opp_pts": 89.92,
+          "playoff_finish": "Quarterfinal Loss",
+          "last_game_pts": 140.44,
+          "last_game_opp_pts": 109.64,
           "last_game_opp": "Paul"
         }
       },
@@ -15510,190 +15510,190 @@
           {
             "name": "Jahmyr Gibbs",
             "pos": "RB",
-            "pts": 325.4,
+            "pts": 354.1,
             "pos_rank": "RB1"
+          },
+          {
+            "name": "Justin Herbert",
+            "pos": "QB",
+            "pts": 193.32,
+            "pos_rank": "QB16"
           },
           {
             "name": "Tyler Shough",
             "pos": "QB",
             "pts": 192.12,
-            "pos_rank": "QB16"
-          },
-          {
-            "name": "Justin Herbert",
-            "pos": "QB",
-            "pts": 170.88,
-            "pos_rank": "QB19"
+            "pos_rank": "QB18"
           },
           {
             "name": "Bhayshul Tuten",
             "pos": "RB",
-            "pts": 159.2,
-            "pos_rank": "RB17"
+            "pts": 172.6,
+            "pos_rank": "RB16"
           },
           {
             "name": "Vikings",
             "pos": "DEF",
-            "pts": 148.0,
+            "pts": 149.0,
             "pos_rank": "DEF1"
           },
           {
             "name": "Cam Little",
             "pos": "K",
-            "pts": 133.0,
+            "pts": 145.0,
             "pos_rank": "K1"
-          },
-          {
-            "name": "Harold Fannin Jr.",
-            "pos": "TE",
-            "pts": 126.4,
-            "pos_rank": "TE6"
           },
           {
             "name": "Khalil Shakir",
             "pos": "WR",
-            "pts": 119.1,
-            "pos_rank": "WR24"
+            "pts": 141.6,
+            "pos_rank": "WR20"
           },
           {
-            "name": "Jalen Coker",
-            "pos": "WR",
-            "pts": 117.2,
-            "pos_rank": "WR25"
+            "name": "Harold Fannin Jr.",
+            "pos": "TE",
+            "pts": 141.3,
+            "pos_rank": "TE6"
           },
           {
             "name": "KC Concepcion Jr.",
             "pos": "WR",
-            "pts": 117.2,
+            "pts": 121.8,
             "pos_rank": "WR26"
+          },
+          {
+            "name": "Jalen Coker",
+            "pos": "WR",
+            "pts": 120.5,
+            "pos_rank": "WR27"
           },
           {
             "name": "Michael Wilson",
             "pos": "WR",
             "pts": 95.18,
-            "pos_rank": "WR35"
+            "pos_rank": "WR36"
           },
           {
             "name": "Chris Rodriguez Jr.",
             "pos": "RB",
-            "pts": 82.0,
-            "pos_rank": "RB33"
+            "pts": 83.5,
+            "pos_rank": "RB34"
           },
           {
             "name": "Jacory Croskey-Merritt",
             "pos": "RB",
             "pts": 42.4,
-            "pos_rank": "RB58"
+            "pos_rank": "RB61"
           },
           {
             "name": "Jayden Reed",
             "pos": "WR",
             "pts": 4.4,
-            "pos_rank": "WR132"
+            "pos_rank": "WR136"
           },
           {
             "name": "De'Zhaun Stribling",
             "pos": "WR",
             "pts": 0.0,
-            "pos_rank": "WR161"
+            "pos_rank": "WR164"
           },
           {
             "name": "Jalen McMillan",
             "pos": "WR",
             "pts": 0.0,
-            "pos_rank": "WR162"
+            "pos_rank": "WR165"
           }
         ],
         "final": [
           {
             "name": "Jahmyr Gibbs",
             "pos": "RB",
-            "pts": 325.4,
+            "pts": 354.1,
             "pos_rank": "RB1"
+          },
+          {
+            "name": "Justin Herbert",
+            "pos": "QB",
+            "pts": 193.32,
+            "pos_rank": "QB18"
           },
           {
             "name": "Tyler Shough",
             "pos": "QB",
             "pts": 192.12,
-            "pos_rank": "QB16"
-          },
-          {
-            "name": "Justin Herbert",
-            "pos": "QB",
-            "pts": 170.88,
-            "pos_rank": "QB21"
+            "pos_rank": "QB20"
           },
           {
             "name": "Bhayshul Tuten",
             "pos": "RB",
-            "pts": 159.2,
-            "pos_rank": "RB18"
+            "pts": 172.6,
+            "pos_rank": "RB17"
           },
           {
             "name": "Vikings",
             "pos": "DEF",
-            "pts": 148.0,
+            "pts": 149.0,
             "pos_rank": "DEF1"
           },
           {
             "name": "Cam Little",
             "pos": "K",
-            "pts": 133.0,
+            "pts": 145.0,
             "pos_rank": "K3"
-          },
-          {
-            "name": "Harold Fannin Jr.",
-            "pos": "TE",
-            "pts": 126.4,
-            "pos_rank": "TE6"
           },
           {
             "name": "Khalil Shakir",
             "pos": "WR",
-            "pts": 119.1,
-            "pos_rank": "WR25"
+            "pts": 141.6,
+            "pos_rank": "WR21"
           },
           {
-            "name": "Jalen Coker",
-            "pos": "WR",
-            "pts": 117.2,
-            "pos_rank": "WR26"
+            "name": "Harold Fannin Jr.",
+            "pos": "TE",
+            "pts": 141.3,
+            "pos_rank": "TE6"
           },
           {
             "name": "KC Concepcion Jr.",
             "pos": "WR",
-            "pts": 117.2,
-            "pos_rank": "WR27"
+            "pts": 121.8,
+            "pos_rank": "WR28"
+          },
+          {
+            "name": "Jalen Coker",
+            "pos": "WR",
+            "pts": 120.5,
+            "pos_rank": "WR29"
           },
           {
             "name": "Xavier Hutchinson",
             "pos": "WR",
-            "pts": 96.0,
-            "pos_rank": "WR39"
+            "pts": 100.4,
+            "pos_rank": "WR38"
           },
           {
             "name": "Chris Rodriguez Jr.",
             "pos": "RB",
-            "pts": 82.0,
-            "pos_rank": "RB37"
+            "pts": 83.5,
+            "pos_rank": "RB38"
           },
           {
             "name": "Raheim Sanders",
             "pos": "RB",
-            "pts": 41.2,
-            "pos_rank": "RB55"
+            "pts": 52.4,
+            "pos_rank": "RB51"
           },
           {
             "name": "Kedon Slovis",
             "pos": "QB",
-            "pts": 29.18,
-            "pos_rank": "QB43"
+            "pts": 32.86,
+            "pos_rank": "QB42"
           },
           {
             "name": "Mac Jones",
             "pos": "QB",
-            "pts": 17.4,
-            "pos_rank": "QB44"
+            "pts": 17.2,
+            "pos_rank": "QB43"
           },
           {
             "name": "DJ Uiagalelei",
@@ -15702,15 +15702,15 @@
             "pos_rank": "QB46"
           }
         ],
-        "final_week": 15,
+        "final_week": 16,
         "summary": {
           "wins": 7,
           "losses": 7,
           "ties": 0,
           "pf": 1776.64,
           "pa": 1552.74,
-          "pf_rank": 1,
-          "pa_rank": 7,
+          "pf_rank": 4,
+          "pa_rank": 12,
           "standing": 9,
           "playoff_finish": "In Progress",
           "last_game_pts": 159.58,
@@ -15725,50 +15725,50 @@
           {
             "name": "Bijan Robinson",
             "pos": "RB",
-            "pts": 230.6,
+            "pts": 240.6,
             "pos_rank": "RB3"
           },
           {
             "name": "Matthew Stafford",
             "pos": "QB",
-            "pts": 193.5,
+            "pts": 208.5,
             "pos_rank": "QB14"
           },
           {
             "name": "Sam Darnold",
             "pos": "QB",
-            "pts": 153.0,
-            "pos_rank": "QB22"
+            "pts": 169.74,
+            "pos_rank": "QB20"
           },
           {
             "name": "Tre Tucker",
             "pos": "WR",
-            "pts": 120.3,
-            "pos_rank": "WR22"
+            "pts": 128.8,
+            "pos_rank": "WR25"
           },
           {
             "name": "T.J. Hockenson",
             "pos": "TE",
-            "pts": 108.7,
+            "pts": 120.9,
             "pos_rank": "TE7"
           },
           {
             "name": "Jonah Coleman",
             "pos": "RB",
             "pts": 89.3,
-            "pos_rank": "RB30"
+            "pos_rank": "RB31"
           },
           {
             "name": "Brenton Strange",
             "pos": "TE",
-            "pts": 75.9,
+            "pts": 78.9,
             "pos_rank": "TE15"
           },
           {
             "name": "Drew Lock",
             "pos": "QB",
             "pts": 62.38,
-            "pos_rank": "QB37"
+            "pos_rank": "QB39"
           },
           {
             "name": "Jake Bates",
@@ -15780,152 +15780,152 @@
             "name": "George Holani",
             "pos": "RB",
             "pts": 30.5,
-            "pos_rank": "RB67"
+            "pos_rank": "RB70"
           },
           {
             "name": "Ashton Jeanty",
             "pos": "RB",
             "pts": 29.7,
-            "pos_rank": "RB68"
+            "pos_rank": "RB71"
           },
           {
             "name": "Mike Evans",
             "pos": "WR",
             "pts": 13.9,
-            "pos_rank": "WR100"
+            "pos_rank": "WR105"
           },
           {
             "name": "Wan'Dale Robinson",
             "pos": "WR",
             "pts": 6.3,
-            "pos_rank": "WR125"
+            "pos_rank": "WR129"
           },
           {
             "name": "Keenan Allen",
             "pos": "WR",
             "pts": 6.2,
-            "pos_rank": "WR126"
+            "pos_rank": "WR130"
           },
           {
             "name": "Chargers",
             "pos": "DEF",
             "pts": 6.0,
-            "pos_rank": "DEF55"
+            "pos_rank": "DEF61"
           },
           {
             "name": "Dylan Sampson",
             "pos": "RB",
             "pts": 0.0,
-            "pos_rank": "RB131"
+            "pos_rank": "RB139"
           }
         ],
         "final": [
           {
             "name": "Chuba Hubbard",
             "pos": "RB",
-            "pts": 283.0,
+            "pts": 307.5,
             "pos_rank": "RB2"
           },
           {
             "name": "CeeDee Lamb",
             "pos": "WR",
-            "pts": 243.5,
+            "pts": 246.6,
             "pos_rank": "WR2"
           },
           {
             "name": "Bijan Robinson",
             "pos": "RB",
-            "pts": 230.6,
+            "pts": 240.6,
             "pos_rank": "RB5"
           },
           {
             "name": "Matthew Stafford",
             "pos": "QB",
-            "pts": 193.5,
-            "pos_rank": "QB14"
+            "pts": 208.5,
+            "pos_rank": "QB15"
           },
           {
             "name": "Sam Darnold",
             "pos": "QB",
-            "pts": 153.0,
+            "pts": 169.74,
             "pos_rank": "QB22"
           },
           {
             "name": "Tre Tucker",
             "pos": "WR",
-            "pts": 120.3,
-            "pos_rank": "WR23"
-          },
-          {
-            "name": "Drew Stevens",
-            "pos": "K",
-            "pts": 117.0,
-            "pos_rank": "K10"
+            "pts": 128.8,
+            "pos_rank": "WR26"
           },
           {
             "name": "T.J. Hockenson",
             "pos": "TE",
-            "pts": 108.7,
+            "pts": 120.9,
             "pos_rank": "TE7"
+          },
+          {
+            "name": "Drew Stevens",
+            "pos": "K",
+            "pts": 120.0,
+            "pos_rank": "K11"
+          },
+          {
+            "name": "Texans",
+            "pos": "DEF",
+            "pts": 100.0,
+            "pos_rank": "DEF12"
           },
           {
             "name": "Makai Lemon",
             "pos": "WR",
-            "pts": 79.9,
+            "pts": 88.3,
             "pos_rank": "WR48"
           },
           {
             "name": "Brenton Strange",
             "pos": "TE",
-            "pts": 75.9,
-            "pos_rank": "TE19"
+            "pts": 78.9,
+            "pos_rank": "TE20"
           },
           {
-            "name": "Eagles",
-            "pos": "DEF",
-            "pts": 64.0,
-            "pos_rank": "DEF20"
+            "name": "Jordan Addison",
+            "pos": "WR",
+            "pts": 77.1,
+            "pos_rank": "WR55"
           },
           {
             "name": "Drew Lock",
             "pos": "QB",
             "pts": 62.38,
-            "pos_rank": "QB31"
-          },
-          {
-            "name": "Jordan Addison",
-            "pos": "WR",
-            "pts": 57.0,
-            "pos_rank": "WR61"
+            "pos_rank": "QB33"
           },
           {
             "name": "Chris Godwin Jr.",
             "pos": "WR",
             "pts": 56.0,
-            "pos_rank": "WR63"
+            "pos_rank": "WR64"
           },
           {
             "name": "Austin Ekeler",
             "pos": "RB",
-            "pts": 49.1,
-            "pos_rank": "RB49"
+            "pts": 51.6,
+            "pos_rank": "RB52"
           },
           {
             "name": "Jalen Milroe",
             "pos": "QB",
             "pts": 0.0,
-            "pos_rank": "QB54"
+            "pos_rank": "QB55"
           }
         ],
-        "final_week": 15,
+        "final_week": 16,
         "summary": {
           "wins": 7,
           "losses": 7,
           "ties": 0,
           "pf": 1716.5,
           "pa": 1544.28,
-          "pf_rank": 3,
-          "pa_rank": 8,
+          "pf_rank": 6,
+          "pa_rank": 13,
           "standing": 10,
           "playoff_finish": "In Progress",
           "last_game_pts": 138.0,
@@ -15940,44 +15940,50 @@
           {
             "name": "Patrick Mahomes",
             "pos": "QB",
-            "pts": 244.64,
-            "pos_rank": "QB9"
+            "pts": 251.1,
+            "pos_rank": "QB10"
           },
           {
             "name": "Trevor Lawrence",
             "pos": "QB",
             "pts": 231.88,
-            "pos_rank": "QB11"
+            "pos_rank": "QB12"
           },
           {
             "name": "Jaylen Warren",
             "pos": "RB",
-            "pts": 162.0,
-            "pos_rank": "RB14"
+            "pts": 165.9,
+            "pos_rank": "RB17"
           },
           {
             "name": "Brock Bowers",
             "pos": "TE",
-            "pts": 131.8,
+            "pts": 147.3,
             "pos_rank": "TE5"
           },
           {
             "name": "Will Reichard",
             "pos": "K",
-            "pts": 131.0,
+            "pts": 138.0,
             "pos_rank": "K2"
           },
           {
             "name": "DK Metcalf",
             "pos": "WR",
-            "pts": 106.1,
-            "pos_rank": "WR32"
+            "pts": 115.8,
+            "pos_rank": "WR29"
           },
           {
             "name": "Denzel Boston",
             "pos": "WR",
             "pts": 88.8,
-            "pos_rank": "WR37"
+            "pos_rank": "WR38"
+          },
+          {
+            "name": "Josh Jacobs",
+            "pos": "RB",
+            "pts": 81.1,
+            "pos_rank": "RB36"
           },
           {
             "name": "Juwan Johnson",
@@ -15989,12 +15995,6 @@
             "name": "David Montgomery",
             "pos": "RB",
             "pts": 67.7,
-            "pos_rank": "RB41"
-          },
-          {
-            "name": "Josh Jacobs",
-            "pos": "RB",
-            "pts": 64.1,
             "pos_rank": "RB43"
           },
           {
@@ -16007,123 +16007,123 @@
             "name": "Michael Penix Jr.",
             "pos": "QB",
             "pts": 42.16,
-            "pos_rank": "QB46"
+            "pos_rank": "QB48"
           },
           {
             "name": "Brian Thomas Jr.",
             "pos": "WR",
             "pts": 21.0,
-            "pos_rank": "WR85"
+            "pos_rank": "WR91"
           },
           {
             "name": "Jaguars",
             "pos": "DEF",
             "pts": 17.0,
-            "pos_rank": "DEF33"
+            "pos_rank": "DEF34"
           },
           {
             "name": "Kaleb Johnson",
             "pos": "RB",
             "pts": 4.2,
-            "pos_rank": "RB103"
+            "pos_rank": "RB108"
           },
           {
             "name": "Nick Mullens",
             "pos": "QB",
             "pts": -0.3,
-            "pos_rank": "QB95"
+            "pos_rank": "QB96"
           }
         ],
         "final": [
           {
             "name": "Patrick Mahomes",
             "pos": "QB",
-            "pts": 244.64,
-            "pos_rank": "QB9"
+            "pts": 251.1,
+            "pos_rank": "QB10"
           },
           {
             "name": "Trevor Lawrence",
             "pos": "QB",
             "pts": 231.88,
-            "pos_rank": "QB11"
+            "pos_rank": "QB12"
           },
           {
             "name": "Matthew Golden",
             "pos": "WR",
-            "pts": 197.3,
+            "pts": 203.7,
             "pos_rank": "WR6"
           },
           {
             "name": "Jaylen Warren",
             "pos": "RB",
-            "pts": 162.0,
-            "pos_rank": "RB15"
+            "pts": 165.9,
+            "pos_rank": "RB18"
           },
           {
             "name": "Brock Bowers",
             "pos": "TE",
-            "pts": 131.8,
+            "pts": 147.3,
             "pos_rank": "TE5"
           },
           {
             "name": "Will Reichard",
             "pos": "K",
-            "pts": 131.0,
-            "pos_rank": "K4"
+            "pts": 138.0,
+            "pos_rank": "K6"
           },
           {
             "name": "DK Metcalf",
             "pos": "WR",
-            "pts": 106.1,
-            "pos_rank": "WR33"
+            "pts": 115.8,
+            "pos_rank": "WR31"
+          },
+          {
+            "name": "Commanders",
+            "pos": "DEF",
+            "pts": 100.0,
+            "pos_rank": "DEF13"
           },
           {
             "name": "Woody Marks",
             "pos": "RB",
-            "pts": 91.1,
-            "pos_rank": "RB33"
+            "pts": 94.2,
+            "pos_rank": "RB34"
           },
           {
             "name": "Michael Mayer",
             "pos": "TE",
-            "pts": 86.0,
-            "pos_rank": "TE15"
-          },
-          {
-            "name": "Falcons",
-            "pos": "DEF",
-            "pts": 68.0,
-            "pos_rank": "DEF18"
-          },
-          {
-            "name": "Tyler Higbee",
-            "pos": "TE",
-            "pts": 65.3,
-            "pos_rank": "TE22"
+            "pts": 88.8,
+            "pos_rank": "TE16"
           },
           {
             "name": "Josh Jacobs",
             "pos": "RB",
-            "pts": 64.1,
-            "pos_rank": "RB45"
+            "pts": 81.1,
+            "pos_rank": "RB40"
           },
           {
             "name": "Treylon Burks",
             "pos": "WR",
-            "pts": 59.9,
+            "pts": 71.8,
             "pos_rank": "WR58"
+          },
+          {
+            "name": "Tyler Higbee",
+            "pos": "TE",
+            "pts": 66.2,
+            "pos_rank": "TE23"
           },
           {
             "name": "Emari Demercado",
             "pos": "RB",
             "pts": 10.3,
-            "pos_rank": "RB63"
+            "pos_rank": "RB66"
           },
           {
             "name": "Quinn Ewers",
             "pos": "QB",
-            "pts": 0.32,
-            "pos_rank": "QB51"
+            "pts": 3.22,
+            "pos_rank": "QB49"
           },
           {
             "name": "Justin Fields",
@@ -16132,15 +16132,15 @@
             "pos_rank": "QB56"
           }
         ],
-        "final_week": 15,
+        "final_week": 16,
         "summary": {
           "wins": 6,
           "losses": 8,
           "ties": 0,
           "pf": 1564.42,
           "pa": 1495.92,
-          "pf_rank": 8,
-          "pa_rank": 12,
+          "pf_rank": 11,
+          "pa_rank": 15,
           "standing": 11,
           "playoff_finish": "In Progress",
           "last_game_pts": 105.62,
@@ -16155,32 +16155,38 @@
           {
             "name": "Jordan Love",
             "pos": "QB",
-            "pts": 267.48,
+            "pts": 294.78,
             "pos_rank": "QB5"
           },
           {
             "name": "Bryce Young",
             "pos": "QB",
-            "pts": 246.18,
-            "pos_rank": "QB8"
+            "pts": 276.68,
+            "pos_rank": "QB6"
           },
           {
             "name": "George Pickens",
             "pos": "WR",
-            "pts": 156.1,
+            "pts": 167.6,
             "pos_rank": "WR12"
           },
           {
             "name": "Garrett Wilson",
             "pos": "WR",
-            "pts": 126.2,
-            "pos_rank": "WR20"
+            "pts": 141.9,
+            "pos_rank": "WR19"
           },
           {
             "name": "Caleb Douglas",
             "pos": "WR",
-            "pts": 90.0,
-            "pos_rank": "WR36"
+            "pts": 93.1,
+            "pos_rank": "WR37"
+          },
+          {
+            "name": "Kyle Pitts Sr.",
+            "pos": "TE",
+            "pts": 92.3,
+            "pos_rank": "TE11"
           },
           {
             "name": "Alvin Kamara",
@@ -16195,16 +16201,16 @@
             "pos_rank": "DEF3"
           },
           {
-            "name": "Kyle Pitts Sr.",
-            "pos": "TE",
-            "pts": 77.6,
-            "pos_rank": "TE14"
-          },
-          {
             "name": "Kyler Murray",
             "pos": "QB",
             "pts": 76.58,
-            "pos_rank": "QB32"
+            "pos_rank": "QB35"
+          },
+          {
+            "name": "Quentin Johnston",
+            "pos": "WR",
+            "pts": 49.6,
+            "pos_rank": "WR59"
           },
           {
             "name": "Harrison Butker",
@@ -16213,149 +16219,143 @@
             "pos_rank": "K21"
           },
           {
-            "name": "Quentin Johnston",
-            "pos": "WR",
-            "pts": 40.4,
-            "pos_rank": "WR64"
-          },
-          {
             "name": "De'Von Achane",
             "pos": "RB",
             "pts": 21.1,
-            "pos_rank": "RB75"
+            "pos_rank": "RB77"
           },
           {
             "name": "Michael Pittman Jr.",
             "pos": "WR",
             "pts": 12.4,
-            "pos_rank": "WR103"
+            "pos_rank": "WR108"
           },
           {
             "name": "Jerry Jeudy",
             "pos": "WR",
             "pts": 3.6,
-            "pos_rank": "WR137"
+            "pos_rank": "WR140"
           },
           {
             "name": "Jaylen Wright",
             "pos": "RB",
             "pts": 2.8,
-            "pos_rank": "RB109"
+            "pos_rank": "RB113"
           },
           {
             "name": "Emari Demercado",
             "pos": "RB",
             "pts": 1.5,
-            "pos_rank": "RB116"
+            "pos_rank": "RB120"
           }
         ],
         "final": [
           {
             "name": "Jordan Love",
             "pos": "QB",
-            "pts": 267.48,
+            "pts": 294.78,
             "pos_rank": "QB5"
           },
           {
             "name": "Bryce Young",
             "pos": "QB",
-            "pts": 246.18,
-            "pos_rank": "QB8"
+            "pts": 276.68,
+            "pos_rank": "QB6"
           },
           {
             "name": "George Pickens",
             "pos": "WR",
-            "pts": 156.1,
+            "pts": 167.6,
             "pos_rank": "WR14"
           },
           {
             "name": "Matt Gay",
             "pos": "K",
-            "pts": 129.0,
-            "pos_rank": "K5"
+            "pts": 143.0,
+            "pos_rank": "K4"
           },
           {
             "name": "Garrett Wilson",
             "pos": "WR",
-            "pts": 126.2,
-            "pos_rank": "WR21"
+            "pts": 141.9,
+            "pos_rank": "WR20"
+          },
+          {
+            "name": "Pat Bryant",
+            "pos": "WR",
+            "pts": 113.2,
+            "pos_rank": "WR33"
           },
           {
             "name": "Packers",
             "pos": "DEF",
-            "pts": 98.0,
+            "pts": 107.0,
             "pos_rank": "DEF10"
           },
           {
             "name": "Jacory Croskey-Merritt",
             "pos": "RB",
-            "pts": 97.1,
-            "pos_rank": "RB31"
-          },
-          {
-            "name": "Pat Bryant",
-            "pos": "WR",
-            "pts": 95.3,
-            "pos_rank": "WR41"
+            "pts": 98.5,
+            "pos_rank": "RB33"
           },
           {
             "name": "Caleb Douglas",
             "pos": "WR",
-            "pts": 90.0,
-            "pos_rank": "WR44"
+            "pts": 93.1,
+            "pos_rank": "WR45"
+          },
+          {
+            "name": "Kyle Pitts Sr.",
+            "pos": "TE",
+            "pts": 92.3,
+            "pos_rank": "TE13"
           },
           {
             "name": "Darren Waller",
             "pos": "TE",
             "pts": 87.0,
-            "pos_rank": "TE13"
+            "pos_rank": "TE17"
           },
           {
-            "name": "Alvin Kamara",
-            "pos": "RB",
-            "pts": 86.6,
-            "pos_rank": "RB36"
-          },
-          {
-            "name": "Malachi Fields",
+            "name": "Quentin Johnston",
             "pos": "WR",
-            "pts": 80.9,
-            "pos_rank": "WR47"
+            "pts": 78.8,
+            "pos_rank": "WR52"
           },
           {
-            "name": "Kyle Pitts Sr.",
-            "pos": "TE",
-            "pts": 77.6,
-            "pos_rank": "TE18"
+            "name": "Rachaad White",
+            "pos": "RB",
+            "pts": 75.9,
+            "pos_rank": "RB43"
           },
           {
             "name": "Dylan Sampson",
             "pos": "RB",
-            "pts": 58.4,
+            "pts": 65.6,
             "pos_rank": "RB46"
           },
           {
             "name": "Kenny Pickett",
             "pos": "QB",
-            "pts": 5.38,
+            "pts": 5.86,
             "pos_rank": "QB48"
           },
           {
             "name": "Tyrod Taylor",
             "pos": "QB",
-            "pts": -0.08,
-            "pos_rank": "QB55"
+            "pts": 0.36,
+            "pos_rank": "QB52"
           }
         ],
-        "final_week": 15,
+        "final_week": 16,
         "summary": {
           "wins": 6,
           "losses": 8,
           "ties": 0,
           "pf": 1456.04,
           "pa": 1600.14,
-          "pf_rank": 11,
-          "pa_rank": 6,
+          "pf_rank": 12,
+          "pa_rank": 10,
           "standing": 12,
           "playoff_finish": "In Progress",
           "last_game_pts": 131.36,
@@ -16371,37 +16371,37 @@
             "name": "Javonte Williams",
             "pos": "RB",
             "pts": 177.4,
-            "pos_rank": "RB12"
+            "pos_rank": "RB14"
           },
           {
             "name": "Luther Burden III",
             "pos": "WR",
-            "pts": 139.2,
-            "pos_rank": "WR15"
+            "pts": 157.4,
+            "pos_rank": "WR14"
           },
           {
             "name": "Nico Collins",
             "pos": "WR",
-            "pts": 138.8,
+            "pts": 145.0,
             "pos_rank": "WR17"
           },
           {
             "name": "Seahawks",
             "pos": "DEF",
-            "pts": 117.0,
+            "pts": 127.0,
             "pos_rank": "DEF2"
-          },
-          {
-            "name": "Malik Willis",
-            "pos": "QB",
-            "pts": 111.04,
-            "pos_rank": "QB24"
           },
           {
             "name": "Cam Skattebo",
             "pos": "RB",
-            "pts": 107.4,
-            "pos_rank": "RB25"
+            "pts": 126.1,
+            "pos_rank": "RB24"
+          },
+          {
+            "name": "Malik Willis",
+            "pos": "QB",
+            "pts": 123.24,
+            "pos_rank": "QB24"
           },
           {
             "name": "Daniel Jones",
@@ -16412,100 +16412,106 @@
           {
             "name": "Tyler Warren",
             "pos": "TE",
-            "pts": 83.4,
+            "pts": 91.9,
             "pos_rank": "TE12"
           },
           {
             "name": "Zach Charbonnet",
             "pos": "RB",
-            "pts": 72.8,
+            "pts": 80.0,
             "pos_rank": "RB37"
           },
           {
             "name": "Shedeur Sanders",
             "pos": "QB",
-            "pts": 60.32,
-            "pos_rank": "QB39"
+            "pts": 66.84,
+            "pos_rank": "QB38"
           },
           {
             "name": "Dominic Zvada",
             "pos": "K",
             "pts": 60.0,
-            "pos_rank": "K13"
+            "pos_rank": "K15"
           },
           {
             "name": "Jordan Addison",
             "pos": "WR",
             "pts": 44.9,
-            "pos_rank": "WR60"
+            "pos_rank": "WR61"
           },
           {
             "name": "Jadarian Price",
             "pos": "RB",
             "pts": 41.3,
-            "pos_rank": "RB59"
+            "pos_rank": "RB62"
           },
           {
             "name": "Courtland Sutton",
             "pos": "WR",
             "pts": 38.7,
-            "pos_rank": "WR66"
+            "pos_rank": "WR68"
           },
           {
             "name": "Jake Ferguson",
             "pos": "TE",
             "pts": 36.0,
-            "pos_rank": "TE21"
+            "pos_rank": "TE22"
           },
           {
             "name": "Jonathon Brooks",
             "pos": "RB",
             "pts": 8.3,
-            "pos_rank": "RB92"
+            "pos_rank": "RB96"
           }
         ],
         "final": [
           {
-            "name": "Ka'imi Fairbairn",
-            "pos": "K",
-            "pts": 142.0,
-            "pos_rank": "K1"
-          },
-          {
             "name": "Luther Burden III",
             "pos": "WR",
-            "pts": 139.2,
+            "pts": 157.4,
             "pos_rank": "WR16"
+          },
+          {
+            "name": "Ka'imi Fairbairn",
+            "pos": "K",
+            "pts": 148.0,
+            "pos_rank": "K2"
           },
           {
             "name": "Nico Collins",
             "pos": "WR",
-            "pts": 138.8,
+            "pts": 145.0,
             "pos_rank": "WR18"
           },
           {
             "name": "Seahawks",
             "pos": "DEF",
-            "pts": 117.0,
-            "pos_rank": "DEF6"
+            "pts": 127.0,
+            "pos_rank": "DEF4"
+          },
+          {
+            "name": "Cam Skattebo",
+            "pos": "RB",
+            "pts": 126.1,
+            "pos_rank": "RB26"
+          },
+          {
+            "name": "Malik Willis",
+            "pos": "QB",
+            "pts": 123.24,
+            "pos_rank": "QB25"
           },
           {
             "name": "Quinshon Judkins",
             "pos": "RB",
             "pts": 112.7,
-            "pos_rank": "RB27"
-          },
-          {
-            "name": "Malik Willis",
-            "pos": "QB",
-            "pts": 111.04,
-            "pos_rank": "QB25"
-          },
-          {
-            "name": "Cam Skattebo",
-            "pos": "RB",
-            "pts": 107.4,
             "pos_rank": "RB28"
+          },
+          {
+            "name": "DeMario Douglas",
+            "pos": "WR",
+            "pts": 105.0,
+            "pos_rank": "WR36"
           },
           {
             "name": "Daniel Jones",
@@ -16514,55 +16520,49 @@
             "pos_rank": "QB27"
           },
           {
-            "name": "DeMario Douglas",
-            "pos": "WR",
-            "pts": 101.5,
-            "pos_rank": "WR34"
-          },
-          {
             "name": "Tyler Warren",
             "pos": "TE",
-            "pts": 83.4,
-            "pos_rank": "TE16"
+            "pts": 91.9,
+            "pos_rank": "TE14"
           },
           {
             "name": "AJ Barner",
             "pos": "TE",
-            "pts": 75.9,
-            "pos_rank": "TE20"
+            "pts": 82.4,
+            "pos_rank": "TE19"
           },
           {
             "name": "Zach Charbonnet",
             "pos": "RB",
-            "pts": 72.8,
+            "pts": 80.0,
             "pos_rank": "RB41"
-          },
-          {
-            "name": "Mack Hollins",
-            "pos": "WR",
-            "pts": 66.6,
-            "pos_rank": "WR55"
           },
           {
             "name": "Shedeur Sanders",
             "pos": "QB",
-            "pts": 60.32,
-            "pos_rank": "QB33"
+            "pts": 66.84,
+            "pos_rank": "QB32"
           },
           {
             "name": "Anthony Richardson Sr.",
             "pos": "QB",
-            "pts": 45.34,
-            "pos_rank": "QB38"
+            "pts": 61.74,
+            "pos_rank": "QB34"
+          },
+          {
+            "name": "Harrison Wallace III",
+            "pos": "WR",
+            "pts": 46.8,
+            "pos_rank": "WR65"
           },
           {
             "name": "Jaylen Wright",
             "pos": "RB",
-            "pts": 22.8,
+            "pts": 26.4,
             "pos_rank": "RB61"
           }
         ],
-        "final_week": 15,
+        "final_week": 16,
         "summary": {
           "wins": 6,
           "losses": 8,
@@ -16570,7 +16570,7 @@
           "pf": 1440.78,
           "pa": 1522.8,
           "pf_rank": 13,
-          "pa_rank": 11,
+          "pa_rank": 14,
           "standing": 13,
           "playoff_finish": "In Progress",
           "last_game_pts": 138.8,
@@ -16585,26 +16585,26 @@
           {
             "name": "C.J. Stroud",
             "pos": "QB",
-            "pts": 260.56,
-            "pos_rank": "QB6"
+            "pts": 271.46,
+            "pos_rank": "QB7"
           },
           {
             "name": "George Kittle",
             "pos": "TE",
-            "pts": 157.9,
+            "pts": 169.7,
             "pos_rank": "TE3"
           },
           {
             "name": "Cairo Santos",
             "pos": "K",
-            "pts": 113.0,
+            "pts": 117.0,
             "pos_rank": "K3"
           },
           {
             "name": "Puka Nacua",
             "pos": "WR",
             "pts": 110.6,
-            "pos_rank": "WR30"
+            "pos_rank": "WR33"
           },
           {
             "name": "Jayden Daniels",
@@ -16622,25 +16622,25 @@
             "name": "MarShawn Lloyd",
             "pos": "RB",
             "pts": 50.7,
-            "pos_rank": "RB53"
+            "pos_rank": "RB56"
           },
           {
             "name": "Brian Robinson Jr.",
             "pos": "RB",
             "pts": 50.6,
-            "pos_rank": "RB54"
+            "pos_rank": "RB57"
           },
           {
             "name": "Jeremiyah Love",
             "pos": "RB",
             "pts": 47.9,
-            "pos_rank": "RB55"
+            "pos_rank": "RB59"
           },
           {
             "name": "Dontayvion Wicks",
             "pos": "WR",
             "pts": 43.9,
-            "pos_rank": "WR61"
+            "pos_rank": "WR63"
           },
           {
             "name": "Ravens",
@@ -16652,132 +16652,132 @@
             "name": "Terry McLaurin",
             "pos": "WR",
             "pts": 38.5,
-            "pos_rank": "WR67"
+            "pos_rank": "WR69"
           },
           {
             "name": "Keaton Mitchell",
             "pos": "RB",
             "pts": 34.9,
-            "pos_rank": "RB65"
+            "pos_rank": "RB67"
           },
           {
             "name": "Marcus Mariota",
             "pos": "QB",
             "pts": 34.5,
-            "pos_rank": "QB48"
+            "pos_rank": "QB50"
           },
           {
             "name": "Tyjae Spears",
             "pos": "RB",
             "pts": 19.6,
-            "pos_rank": "RB79"
+            "pos_rank": "RB82"
           },
           {
             "name": "Makai Lemon",
             "pos": "WR",
             "pts": 1.0,
-            "pos_rank": "WR149"
+            "pos_rank": "WR152"
           }
         ],
         "final": [
           {
             "name": "C.J. Stroud",
             "pos": "QB",
-            "pts": 260.56,
-            "pos_rank": "QB6"
+            "pts": 271.46,
+            "pos_rank": "QB7"
           },
           {
             "name": "George Kittle",
             "pos": "TE",
-            "pts": 157.9,
+            "pts": 169.7,
             "pos_rank": "TE3"
           },
           {
             "name": "Buccaneers",
             "pos": "DEF",
-            "pts": 121.0,
-            "pos_rank": "DEF4"
+            "pts": 127.0,
+            "pos_rank": "DEF5"
           },
           {
             "name": "Tyler Allgeier",
             "pos": "RB",
-            "pts": 120.3,
+            "pts": 126.2,
             "pos_rank": "RB25"
           },
           {
             "name": "Cairo Santos",
             "pos": "K",
-            "pts": 113.0,
-            "pos_rank": "K11"
-          },
-          {
-            "name": "Jaylen Waddle",
-            "pos": "WR",
-            "pts": 98.2,
-            "pos_rank": "WR36"
+            "pts": 117.0,
+            "pos_rank": "K12"
           },
           {
             "name": "Justice Hill",
             "pos": "RB",
-            "pts": 97.9,
+            "pts": 107.9,
             "pos_rank": "RB30"
           },
           {
-            "name": "Darius Cooper",
+            "name": "Jaylen Waddle",
             "pos": "WR",
-            "pts": 71.5,
-            "pos_rank": "WR52"
+            "pts": 107.1,
+            "pos_rank": "WR35"
           },
           {
             "name": "Joe Milton",
             "pos": "QB",
-            "pts": 66.0,
-            "pos_rank": "QB30"
+            "pts": 88.8,
+            "pos_rank": "QB29"
+          },
+          {
+            "name": "Ted Hurst III",
+            "pos": "WR",
+            "pts": 84.1,
+            "pos_rank": "WR50"
+          },
+          {
+            "name": "Marvin Harrison Jr.",
+            "pos": "WR",
+            "pts": 73.2,
+            "pos_rank": "WR56"
+          },
+          {
+            "name": "Tommy DeVito",
+            "pos": "QB",
+            "pts": 69.02,
+            "pos_rank": "QB31"
           },
           {
             "name": "Dallas Goedert",
             "pos": "TE",
             "pts": 64.2,
-            "pos_rank": "TE23"
-          },
-          {
-            "name": "Marvin Harrison Jr.",
-            "pos": "WR",
-            "pts": 59.4,
-            "pos_rank": "WR59"
-          },
-          {
-            "name": "Tommy DeVito",
-            "pos": "QB",
-            "pts": 52.62,
-            "pos_rank": "QB36"
+            "pos_rank": "TE24"
           },
           {
             "name": "Jeremiyah Love",
             "pos": "RB",
             "pts": 47.9,
-            "pos_rank": "RB50"
+            "pos_rank": "RB54"
+          },
+          {
+            "name": "Tyrone Tracy Jr.",
+            "pos": "RB",
+            "pts": 43.7,
+            "pos_rank": "RB57"
           },
           {
             "name": "Tanner McKee",
             "pos": "QB",
-            "pts": 34.0,
+            "pts": 35.76,
             "pos_rank": "QB41"
           },
           {
-            "name": "Will Shipley",
+            "name": "Jawhar Jordan",
             "pos": "RB",
-            "pts": 25.9,
-            "pos_rank": "RB58"
-          },
-          {
-            "name": "Tank Bigsby",
-            "pos": "RB",
-            "pts": 16.1,
-            "pos_rank": "RB62"
+            "pts": 18.1,
+            "pos_rank": "RB64"
           }
         ],
-        "final_week": 15,
+        "final_week": 16,
         "summary": {
           "wins": 4,
           "losses": 10,
@@ -16785,7 +16785,7 @@
           "pf": 1341.36,
           "pa": 1651.42,
           "pf_rank": 16,
-          "pa_rank": 2,
+          "pa_rank": 6,
           "standing": 14,
           "playoff_finish": "In Progress",
           "last_game_pts": 77.82,
@@ -16800,199 +16800,199 @@
           {
             "name": "Dak Prescott",
             "pos": "QB",
-            "pts": 280.12,
+            "pts": 308.16,
             "pos_rank": "QB3"
           },
           {
             "name": "Ja'Marr Chase",
             "pos": "WR",
-            "pts": 204.1,
-            "pos_rank": "WR5"
+            "pts": 226.7,
+            "pos_rank": "WR2"
           },
           {
             "name": "Brandon Aubrey",
             "pos": "K",
-            "pts": 113.0,
+            "pts": 116.0,
             "pos_rank": "K4"
           },
           {
             "name": "Devaughn Vele",
             "pos": "WR",
             "pts": 110.8,
-            "pos_rank": "WR29"
+            "pos_rank": "WR32"
+          },
+          {
+            "name": "Fernando Mendoza",
+            "pos": "QB",
+            "pts": 90.28,
+            "pos_rank": "QB30"
           },
           {
             "name": "Samaje Perine",
             "pos": "RB",
-            "pts": 79.2,
-            "pos_rank": "RB34"
+            "pts": 81.8,
+            "pos_rank": "RB35"
           },
           {
             "name": "Kaelon Black",
             "pos": "RB",
-            "pts": 68.5,
-            "pos_rank": "RB39"
+            "pts": 77.6,
+            "pos_rank": "RB38"
           },
           {
             "name": "Tre' Harris",
             "pos": "WR",
             "pts": 62.2,
-            "pos_rank": "WR46"
-          },
-          {
-            "name": "Fernando Mendoza",
-            "pos": "QB",
-            "pts": 61.32,
-            "pos_rank": "QB38"
+            "pos_rank": "WR48"
           },
           {
             "name": "Greg Dulcich",
             "pos": "TE",
             "pts": 21.2,
-            "pos_rank": "TE25"
+            "pos_rank": "TE27"
           },
           {
             "name": "Adonai Mitchell",
             "pos": "WR",
             "pts": 16.8,
-            "pos_rank": "WR92"
+            "pos_rank": "WR98"
           },
           {
             "name": "Christian McCaffrey",
             "pos": "RB",
             "pts": 11.3,
-            "pos_rank": "RB86"
+            "pos_rank": "RB89"
           },
           {
             "name": "Emeka Egbuka",
             "pos": "WR",
             "pts": 8.8,
-            "pos_rank": "WR116"
+            "pos_rank": "WR119"
           },
           {
             "name": "Packers",
             "pos": "DEF",
             "pts": 1.0,
-            "pos_rank": "DEF72"
+            "pos_rank": "DEF76"
           },
           {
             "name": "Najee Harris",
             "pos": "RB",
             "pts": 0.6,
-            "pos_rank": "RB120"
+            "pos_rank": "RB126"
           },
           {
             "name": "Joe Flacco",
             "pos": "QB",
             "pts": 0.0,
-            "pos_rank": "QB89"
+            "pos_rank": "QB90"
           },
           {
             "name": "Isaac TeSlaa",
             "pos": "WR",
             "pts": 0.0,
-            "pos_rank": "WR165"
+            "pos_rank": "WR167"
           }
         ],
         "final": [
           {
             "name": "Dak Prescott",
             "pos": "QB",
-            "pts": 280.12,
+            "pts": 308.16,
             "pos_rank": "QB3"
           },
           {
             "name": "Ja'Marr Chase",
             "pos": "WR",
-            "pts": 204.1,
-            "pos_rank": "WR5"
+            "pts": 226.7,
+            "pos_rank": "WR3"
           },
           {
             "name": "Ashton Jeanty",
             "pos": "RB",
-            "pts": 174.9,
+            "pts": 195.4,
             "pos_rank": "RB13"
+          },
+          {
+            "name": "Mike Evans",
+            "pos": "WR",
+            "pts": 123.1,
+            "pos_rank": "WR27"
+          },
+          {
+            "name": "Chiefs",
+            "pos": "DEF",
+            "pts": 119.0,
+            "pos_rank": "DEF8"
           },
           {
             "name": "Brandon Aubrey",
             "pos": "K",
-            "pts": 113.0,
-            "pos_rank": "K12"
+            "pts": 116.0,
+            "pos_rank": "K13"
           },
           {
             "name": "Devaughn Vele",
             "pos": "WR",
             "pts": 110.8,
-            "pos_rank": "WR30"
-          },
-          {
-            "name": "Mike Evans",
-            "pos": "WR",
-            "pts": 110.0,
-            "pos_rank": "WR31"
-          },
-          {
-            "name": "Rams",
-            "pos": "DEF",
-            "pts": 94.0,
-            "pos_rank": "DEF12"
+            "pos_rank": "WR34"
           },
           {
             "name": "Emanuel Wilson",
             "pos": "RB",
-            "pts": 89.7,
-            "pos_rank": "RB34"
+            "pts": 99.8,
+            "pos_rank": "RB32"
           },
           {
             "name": "Giants",
             "pos": "DEF",
-            "pts": 84.0,
-            "pos_rank": "DEF15"
+            "pts": 96.0,
+            "pos_rank": "DEF16"
           },
           {
-            "name": "Samaje Perine",
-            "pos": "RB",
-            "pts": 79.2,
-            "pos_rank": "RB39"
+            "name": "Fernando Mendoza",
+            "pos": "QB",
+            "pts": 90.28,
+            "pos_rank": "QB28"
           },
           {
             "name": "Dalton Schultz",
             "pos": "TE",
-            "pts": 78.8,
-            "pos_rank": "TE17"
+            "pts": 84.9,
+            "pos_rank": "TE18"
+          },
+          {
+            "name": "Samaje Perine",
+            "pos": "RB",
+            "pts": 81.8,
+            "pos_rank": "RB39"
           },
           {
             "name": "Kaelon Black",
             "pos": "RB",
-            "pts": 68.5,
-            "pos_rank": "RB44"
+            "pts": 77.6,
+            "pos_rank": "RB42"
           },
           {
             "name": "Tre' Harris",
             "pos": "WR",
             "pts": 62.2,
-            "pos_rank": "WR56"
-          },
-          {
-            "name": "Fernando Mendoza",
-            "pos": "QB",
-            "pts": 61.32,
-            "pos_rank": "QB32"
-          },
-          {
-            "name": "Justin Tucker",
-            "pos": "K",
-            "pts": 18.0,
-            "pos_rank": "K17"
+            "pos_rank": "WR61"
           },
           {
             "name": "Aidan O'Connell",
             "pos": "QB",
             "pts": 7.68,
             "pos_rank": "QB47"
+          },
+          {
+            "name": "Sam Howell",
+            "pos": "QB",
+            "pts": 0.8,
+            "pos_rank": "QB50"
           }
         ],
-        "final_week": 15,
+        "final_week": 16,
         "summary": {
           "wins": 3,
           "losses": 11,
@@ -17000,7 +17000,7 @@
           "pf": 1389.62,
           "pa": 1729.76,
           "pf_rank": 14,
-          "pa_rank": 1,
+          "pa_rank": 3,
           "standing": 15,
           "playoff_finish": "In Progress",
           "last_game_pts": 56.44,
@@ -17016,31 +17016,153 @@
             "name": "Drake Maye",
             "pos": "QB",
             "pts": 193.2,
-            "pos_rank": "QB15"
+            "pos_rank": "QB17"
           },
           {
             "name": "Rhamondre Stevenson",
             "pos": "RB",
-            "pts": 160.8,
+            "pts": 175.2,
             "pos_rank": "RB15"
+          },
+          {
+            "name": "Chase Brown",
+            "pos": "RB",
+            "pts": 153.2,
+            "pos_rank": "RB19"
           },
           {
             "name": "Matthew Golden",
             "pos": "WR",
             "pts": 146.9,
-            "pos_rank": "WR13"
-          },
-          {
-            "name": "Chase Brown",
-            "pos": "RB",
-            "pts": 143.1,
-            "pos_rank": "RB19"
+            "pos_rank": "WR16"
           },
           {
             "name": "Dalton Kincaid",
             "pos": "TE",
-            "pts": 96.9,
-            "pos_rank": "TE9"
+            "pts": 98.0,
+            "pos_rank": "TE10"
+          },
+          {
+            "name": "Lamar Jackson",
+            "pos": "QB",
+            "pts": 80.08,
+            "pos_rank": "QB34"
+          },
+          {
+            "name": "Chris Boswell",
+            "pos": "K",
+            "pts": 68.0,
+            "pos_rank": "K11"
+          },
+          {
+            "name": "Romeo Doubs",
+            "pos": "WR",
+            "pts": 66.1,
+            "pos_rank": "WR46"
+          },
+          {
+            "name": "Rashod Bateman",
+            "pos": "WR",
+            "pts": 28.6,
+            "pos_rank": "WR80"
+          },
+          {
+            "name": "Pat Bryant",
+            "pos": "WR",
+            "pts": 27.4,
+            "pos_rank": "WR84"
+          },
+          {
+            "name": "A.J. Brown",
+            "pos": "WR",
+            "pts": 18.3,
+            "pos_rank": "WR93"
+          },
+          {
+            "name": "Tank Bigsby",
+            "pos": "RB",
+            "pts": 15.6,
+            "pos_rank": "RB86"
+          },
+          {
+            "name": "Ja'Kobi Lane",
+            "pos": "WR",
+            "pts": 7.4,
+            "pos_rank": "WR123"
+          },
+          {
+            "name": "Bills",
+            "pos": "DEF",
+            "pts": 7.0,
+            "pos_rank": "DEF57"
+          },
+          {
+            "name": "Cyrus Allen",
+            "pos": "WR",
+            "pts": 0.0,
+            "pos_rank": "WR168"
+          },
+          {
+            "name": "Tyrone Tracy Jr.",
+            "pos": "RB",
+            "pts": -0.6,
+            "pos_rank": "RB142"
+          }
+        ],
+        "final": [
+          {
+            "name": "Drake Maye",
+            "pos": "QB",
+            "pts": 193.2,
+            "pos_rank": "QB19"
+          },
+          {
+            "name": "Rhamondre Stevenson",
+            "pos": "RB",
+            "pts": 175.2,
+            "pos_rank": "RB16"
+          },
+          {
+            "name": "Chase Brown",
+            "pos": "RB",
+            "pts": 153.2,
+            "pos_rank": "RB19"
+          },
+          {
+            "name": "Chris Boswell",
+            "pos": "K",
+            "pts": 126.0,
+            "pos_rank": "K10"
+          },
+          {
+            "name": "Dalton Kincaid",
+            "pos": "TE",
+            "pts": 98.0,
+            "pos_rank": "TE12"
+          },
+          {
+            "name": "Browns",
+            "pos": "DEF",
+            "pts": 98.0,
+            "pos_rank": "DEF14"
+          },
+          {
+            "name": "Josh Downs",
+            "pos": "WR",
+            "pts": 98.0,
+            "pos_rank": "WR41"
+          },
+          {
+            "name": "Ryan Flournoy",
+            "pos": "WR",
+            "pts": 96.5,
+            "pos_rank": "WR42"
+          },
+          {
+            "name": "Denzel Boston",
+            "pos": "WR",
+            "pts": 95.5,
+            "pos_rank": "WR43"
           },
           {
             "name": "Lamar Jackson",
@@ -17049,165 +17171,43 @@
             "pos_rank": "QB30"
           },
           {
-            "name": "Chris Boswell",
-            "pos": "K",
-            "pts": 68.0,
-            "pos_rank": "K9"
-          },
-          {
-            "name": "Romeo Doubs",
-            "pos": "WR",
-            "pts": 61.9,
-            "pos_rank": "WR47"
-          },
-          {
-            "name": "Rashod Bateman",
-            "pos": "WR",
-            "pts": 28.6,
-            "pos_rank": "WR77"
-          },
-          {
-            "name": "Pat Bryant",
-            "pos": "WR",
-            "pts": 27.4,
-            "pos_rank": "WR81"
-          },
-          {
-            "name": "A.J. Brown",
-            "pos": "WR",
-            "pts": 18.3,
-            "pos_rank": "WR88"
-          },
-          {
-            "name": "Tank Bigsby",
-            "pos": "RB",
-            "pts": 15.6,
-            "pos_rank": "RB83"
-          },
-          {
-            "name": "Ja'Kobi Lane",
-            "pos": "WR",
-            "pts": 7.4,
-            "pos_rank": "WR120"
-          },
-          {
-            "name": "Bills",
-            "pos": "DEF",
-            "pts": 7.0,
-            "pos_rank": "DEF52"
-          },
-          {
-            "name": "Cyrus Allen",
-            "pos": "WR",
-            "pts": 0.0,
-            "pos_rank": "WR166"
-          },
-          {
-            "name": "Tyrone Tracy Jr.",
-            "pos": "RB",
-            "pts": -0.6,
-            "pos_rank": "RB134"
-          }
-        ],
-        "final": [
-          {
-            "name": "Drake Maye",
-            "pos": "QB",
-            "pts": 193.2,
-            "pos_rank": "QB15"
-          },
-          {
-            "name": "Rhamondre Stevenson",
-            "pos": "RB",
-            "pts": 160.8,
-            "pos_rank": "RB16"
-          },
-          {
-            "name": "Chase Brown",
-            "pos": "RB",
-            "pts": 143.1,
-            "pos_rank": "RB19"
-          },
-          {
-            "name": "Chris Boswell",
-            "pos": "K",
-            "pts": 126.0,
-            "pos_rank": "K7"
-          },
-          {
-            "name": "Dalton Kincaid",
-            "pos": "TE",
-            "pts": 96.9,
-            "pos_rank": "TE10"
-          },
-          {
-            "name": "Josh Downs",
-            "pos": "WR",
-            "pts": 96.9,
-            "pos_rank": "WR37"
-          },
-          {
-            "name": "Browns",
-            "pos": "DEF",
-            "pts": 94.0,
-            "pos_rank": "DEF13"
-          },
-          {
-            "name": "Denzel Boston",
-            "pos": "WR",
-            "pts": 93.4,
-            "pos_rank": "WR42"
-          },
-          {
-            "name": "Ryan Flournoy",
-            "pos": "WR",
-            "pts": 90.8,
-            "pos_rank": "WR43"
-          },
-          {
-            "name": "Lamar Jackson",
-            "pos": "QB",
-            "pts": 80.08,
-            "pos_rank": "QB29"
-          },
-          {
             "name": "Josh Cameron",
             "pos": "WR",
-            "pts": 67.1,
-            "pos_rank": "WR54"
+            "pts": 70.6,
+            "pos_rank": "WR59"
           },
           {
             "name": "Romeo Doubs",
             "pos": "WR",
-            "pts": 61.9,
-            "pos_rank": "WR57"
+            "pts": 66.1,
+            "pos_rank": "WR60"
           },
           {
             "name": "Spencer Rattler",
             "pos": "QB",
-            "pts": 46.94,
-            "pos_rank": "QB37"
+            "pts": 61.28,
+            "pos_rank": "QB35"
+          },
+          {
+            "name": "Carson Beck",
+            "pos": "QB",
+            "pts": 15.96,
+            "pos_rank": "QB44"
+          },
+          {
+            "name": "Jalen McMillan",
+            "pos": "WR",
+            "pts": 13.2,
+            "pos_rank": "WR68"
           },
           {
             "name": "Josh Johnson",
             "pos": "QB",
             "pts": 12.78,
             "pos_rank": "QB45"
-          },
-          {
-            "name": "Jalen McMillan",
-            "pos": "WR",
-            "pts": 9.7,
-            "pos_rank": "WR68"
-          },
-          {
-            "name": "Carson Beck",
-            "pos": "QB",
-            "pts": 2.42,
-            "pos_rank": "QB49"
           }
         ],
-        "final_week": 15,
+        "final_week": 16,
         "summary": {
           "wins": 3,
           "losses": 11,
@@ -17215,7 +17215,7 @@
           "pf": 1366.86,
           "pa": 1608.68,
           "pf_rank": 15,
-          "pa_rank": 5,
+          "pa_rank": 8,
           "standing": 16,
           "playoff_finish": "In Progress",
           "last_game_pts": 101.88,
@@ -17224,8 +17224,8 @@
         }
       }
     },
-    "max_week": 15,
+    "max_week": 16,
     "in_progress": true,
-    "last_played_week": 14
+    "last_played_week": 15
   }
 }
