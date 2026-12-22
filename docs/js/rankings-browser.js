@@ -31,7 +31,10 @@
 
   // Build the ranking graphic sidebar
   function renderGraphic(weekData) {
-    if (!weekData || !weekData.teams) {
+    const hasRankings = Array.isArray(weekData?.teams) && weekData.teams.length > 0;
+    graphicPanel.hidden = !hasRankings;
+    articlePanel.parentElement.classList.toggle('rankings-layout--article', !hasRankings);
+    if (!hasRankings) {
       graphicPanel.innerHTML = '';
       return;
     }
