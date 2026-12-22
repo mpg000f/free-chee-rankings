@@ -23,6 +23,7 @@ CONSOLATION_ROUNDS = {"Consolation Semifinal", "5th Place Game", "7th Place Game
 import sys
 sys.path.insert(0, os.path.join(ROOT, "scripts"))
 from owner_mapping import canonical_team
+from postseason_results import merge_verified_results
 
 
 def load(*parts):
@@ -152,6 +153,10 @@ def build():
                 "o1": owner_of[s][k1], "t1": team_of[s][k1], "p1": round(m["team_1_points"], 2),
                 "o2": owner_of[s][k2], "t2": team_of[s][k2], "p2": round(m["team_2_points"], 2),
             })
+    for season in SEASONS:
+        games = merge_verified_results(games, season)
+    finished = {(g["season"], g["week"], frozenset((g["o1"], g["o2"]))) for g in games}
+    upcoming = [g for g in upcoming if (g["season"], g["week"], frozenset((g["o1"], g["o2"]))) not in finished]
     labelled = [s for s in SEASONS if assign_playoff_rounds(games, rosters, s)]
     print(f"  playoff rounds labelled for {len(labelled)}/{len(SEASONS)} seasons")
 
@@ -160,7 +165,7 @@ def build():
     # games stays flagged as a playoff — overstating a placement game is a
     # smaller error than quietly demoting a semifinal.
     for g in games:
-        g["consolation"] = g.get("round") in CONSOLATION_ROUNDS
+        g["consolation"] = g.get("bracket") == "relegation" or g.get("round") in CONSOLATION_ROUNDS
     cons = sum(g["consolation"] for g in games)
     print(f"  {cons} consolation-bracket games flagged (not counted as playoffs)")
 

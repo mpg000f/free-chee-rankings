@@ -619,13 +619,16 @@ async function init() {
             <tbody>${slate.map(row => {
               const probability = row.winsA / row.meetings;
               const line = count => americanOdds(Math.round(TRIALS * count / row.meetings));
-              const estimate = week === 15 ? [row.a, row.b].map(id => {
+              const final = schedule.postseason.find(g => g.week === week && [g.o1, g.o2].includes(teams[row.a].owner) && [g.o1, g.o2].includes(teams[row.b].owner) && Number.isFinite(g.p1) && Number.isFinite(g.p2));
+              const finalScores = final ? (final.o1 === teams[row.a].owner ? [final.p1, final.p2] : [final.p2, final.p1]) : null;
+              const estimate = !final && week === 15 ? [row.a, row.b].map(id => {
                 const owner = teams[id].owner;
                 if (Number.isFinite(schedule.playoffProjections[week]?.[owner])) return 'weekly projection';
                 const game = schedule.postseason.find(g => g.week === week && [g.o1, g.o2].includes(owner));
                 return game?.live || game?.optimized ? 'current matchup projection' : 'historical scoring';
               }) : [];
               return `<tr><td>${teamLabel(row.a)}<span class="playoff-versus">vs.</span>${teamLabel(row.b)}
+                ${finalScores ? `<small>Final: ${score(finalScores[0])}–${score(finalScores[1])}</small>` : ''}
                 ${estimate.length ? `<small>Model: ${escapeHtml([...new Set(estimate)].join(' / '))}</small>` : ''}</td>
                 <td><span>${(100 * probability).toFixed(1)}% / ${line(row.winsA)}</span>
                 <span>${(100 * (1 - probability)).toFixed(1)}% / ${line(row.winsB)}</span></td>

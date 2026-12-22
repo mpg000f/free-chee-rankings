@@ -7,6 +7,7 @@ from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
 from build_engagement_data import REG_SEASON_LAST_WEEK
+from postseason_results import merge_verified_results
 from optimize_playoff_lineups import attach_optimized_projections, nfl_kickoffs
 from requests import RequestException
 from pull_yahoo_data import current_week, get_oauth, pull_week_scores
@@ -168,6 +169,7 @@ def main():
     if not refresh_titles:
         postseason = postseason or previous.get("postseason", [])
         playoff_projections = previous.get("playoffProjections", {})
+    postseason = merge_verified_results(postseason, season)
     snapshot = {"season": season, **schedule, "postseason": postseason,
                 "playoffProjections": playoff_projections}
     if optimized_as_of:
