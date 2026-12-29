@@ -7490,17 +7490,18 @@
    "winner": 1,
    "consolation": true,
    "source": "Final Week 15 league workbook"
-  }
- ],
- "upcoming": [
+  },
   {
    "season": "2026",
    "week": 16,
    "playoff": true,
    "o1": "TJ",
    "t1": "Boone",
+   "p1": 93.76,
    "o2": "Gallo",
-   "t2": "Free Paid"
+   "t2": "Free Paid",
+   "p2": 80.54,
+   "consolation": false
   },
   {
    "season": "2026",
@@ -7508,8 +7509,11 @@
    "playoff": true,
    "o1": "TK",
    "t1": "Nick Wright Barely Legal",
+   "p1": 100.42,
    "o2": "Kevin",
-   "t2": "Tuanigamanuolepola Donny"
+   "t2": "Tuanigamanuolepola Donny",
+   "p2": 105.62,
+   "consolation": false
   },
   {
    "season": "2026",
@@ -7517,8 +7521,11 @@
    "playoff": true,
    "o1": "Mikey",
    "t1": "Pelosi's Powder",
+   "p1": 105.44,
    "o2": "Connor",
-   "t2": "Healthy as a Fucking Rhino"
+   "t2": "Healthy as a Fucking Rhino",
+   "p2": 82.8,
+   "consolation": false
   },
   {
    "season": "2026",
@@ -7526,6 +7533,47 @@
    "playoff": true,
    "o1": "Ger",
    "t1": "Ger",
+   "p1": 98.6,
+   "o2": "Paul",
+   "t2": "Hello Darkness My Old Friend",
+   "p2": 93.12,
+   "consolation": false
+  }
+ ],
+ "upcoming": [
+  {
+   "season": "2026",
+   "week": 17,
+   "playoff": true,
+   "o1": "TJ",
+   "t1": "Boone",
+   "o2": "Kevin",
+   "t2": "Tuanigamanuolepola Donny"
+  },
+  {
+   "season": "2026",
+   "week": 17,
+   "playoff": true,
+   "o1": "TK",
+   "t1": "Nick Wright Barely Legal",
+   "o2": "Gallo",
+   "t2": "Free Paid"
+  },
+  {
+   "season": "2026",
+   "week": 17,
+   "playoff": true,
+   "o1": "Mikey",
+   "t1": "Pelosi's Powder",
+   "o2": "Ger",
+   "t2": "Ger"
+  },
+  {
+   "season": "2026",
+   "week": 17,
+   "playoff": true,
+   "o1": "Connor",
+   "t1": "Healthy as a Fucking Rhino",
    "o2": "Paul",
    "t2": "Hello Darkness My Old Friend"
   }

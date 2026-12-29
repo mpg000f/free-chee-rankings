@@ -1,5 +1,401 @@
 [
   {
+    "transaction_id": "483",
+    "type": "add/drop",
+    "timestamp": "1798395657",
+    "status": "successful",
+    "players": [
+      {
+        "player_key": "470.p.41371",
+        "player_name": "Brevyn Spann-Ford",
+        "type": "add",
+        "source_team_key": "",
+        "destination_team_key": "470.l.165433.t.16"
+      },
+      {
+        "player_key": "470.p.34085",
+        "player_name": "Jake Ferguson",
+        "type": "drop",
+        "source_team_key": "470.l.165433.t.16",
+        "destination_team_key": ""
+      }
+    ]
+  },
+  {
+    "transaction_id": "482",
+    "type": "add/drop",
+    "timestamp": "1798381318",
+    "status": "successful",
+    "players": [
+      {
+        "player_key": "470.p.33971",
+        "player_name": "Jahan Dotson",
+        "type": "add",
+        "source_team_key": "",
+        "destination_team_key": "470.l.165433.t.4"
+      },
+      {
+        "player_key": "470.p.40881",
+        "player_name": "Drake Maye",
+        "type": "drop",
+        "source_team_key": "470.l.165433.t.4",
+        "destination_team_key": ""
+      }
+    ]
+  },
+  {
+    "transaction_id": "481",
+    "type": "add/drop",
+    "timestamp": "1798341399",
+    "status": "successful",
+    "players": [
+      {
+        "player_key": "470.p.100024",
+        "player_name": "Chargers",
+        "type": "add",
+        "source_team_key": "",
+        "destination_team_key": "470.l.165433.t.4"
+      },
+      {
+        "player_key": "470.p.34088",
+        "player_name": "Romeo Doubs",
+        "type": "drop",
+        "source_team_key": "470.l.165433.t.4",
+        "destination_team_key": ""
+      }
+    ]
+  },
+  {
+    "transaction_id": "480",
+    "type": "add/drop",
+    "timestamp": "1798341192",
+    "status": "successful",
+    "players": [
+      {
+        "player_key": "470.p.42386",
+        "player_name": "Corey Kiner",
+        "type": "add",
+        "source_team_key": "",
+        "destination_team_key": "470.l.165433.t.4"
+      },
+      {
+        "player_key": "470.p.31002",
+        "player_name": "Lamar Jackson",
+        "type": "drop",
+        "source_team_key": "470.l.165433.t.4",
+        "destination_team_key": ""
+      }
+    ]
+  },
+  {
+    "transaction_id": "479",
+    "type": "add/drop",
+    "timestamp": "1798318256",
+    "status": "successful",
+    "players": [
+      {
+        "player_key": "470.p.41983",
+        "player_name": "Tahj Brooks",
+        "type": "add",
+        "source_team_key": "",
+        "destination_team_key": "470.l.165433.t.4"
+      },
+      {
+        "player_key": "470.p.8937",
+        "player_name": "Josh Johnson",
+        "type": "drop",
+        "source_team_key": "470.l.165433.t.4",
+        "destination_team_key": ""
+      }
+    ]
+  },
+  {
+    "transaction_id": "478",
+    "type": "add/drop",
+    "timestamp": "1798231337",
+    "status": "successful",
+    "players": [
+      {
+        "player_key": "470.p.33605",
+        "player_name": "Khalil Herbert",
+        "type": "add",
+        "source_team_key": "",
+        "destination_team_key": "470.l.165433.t.12"
+      },
+      {
+        "player_key": "470.p.30197",
+        "player_name": "Chris Godwin Jr.",
+        "type": "drop",
+        "source_team_key": "470.l.165433.t.12",
+        "destination_team_key": ""
+      }
+    ]
+  },
+  {
+    "transaction_id": "477",
+    "type": "add/drop",
+    "timestamp": "1798216179",
+    "status": "successful",
+    "players": [
+      {
+        "player_key": "470.p.30161",
+        "player_name": "Joe Mixon",
+        "type": "add",
+        "source_team_key": "",
+        "destination_team_key": "470.l.165433.t.6"
+      },
+      {
+        "player_key": "470.p.41060",
+        "player_name": "Joe Milton",
+        "type": "drop",
+        "source_team_key": "470.l.165433.t.6",
+        "destination_team_key": ""
+      }
+    ]
+  },
+  {
+    "transaction_id": "476",
+    "type": "add/drop",
+    "timestamp": "1798116034",
+    "status": "successful",
+    "players": [
+      {
+        "player_key": "470.p.42696",
+        "player_name": "Malachi Fields",
+        "type": "add",
+        "source_team_key": "",
+        "destination_team_key": "470.l.165433.t.5"
+      },
+      {
+        "player_key": "470.p.30972",
+        "player_name": "Saquon Barkley",
+        "type": "drop",
+        "source_team_key": "470.l.165433.t.5",
+        "destination_team_key": ""
+      }
+    ]
+  },
+  {
+    "transaction_id": "475",
+    "type": "add/drop",
+    "timestamp": "1798054910",
+    "status": "successful",
+    "players": [
+      {
+        "player_key": "470.p.40926",
+        "player_name": "Jonathon Brooks",
+        "type": "add",
+        "source_team_key": "",
+        "destination_team_key": "470.l.165433.t.12"
+      },
+      {
+        "player_key": "470.p.31874",
+        "player_name": "Drew Lock",
+        "type": "drop",
+        "source_team_key": "470.l.165433.t.12",
+        "destination_team_key": ""
+      }
+    ]
+  },
+  {
+    "transaction_id": "474",
+    "type": "add/drop",
+    "timestamp": "1798039106",
+    "status": "successful",
+    "players": [
+      {
+        "player_key": "470.p.31482",
+        "player_name": "Eddy Pineiro",
+        "type": "add",
+        "source_team_key": "",
+        "destination_team_key": "470.l.165433.t.12"
+      },
+      {
+        "player_key": "470.p.43370",
+        "player_name": "Drew Stevens",
+        "type": "drop",
+        "source_team_key": "470.l.165433.t.12",
+        "destination_team_key": ""
+      }
+    ]
+  },
+  {
+    "transaction_id": "473",
+    "type": "add/drop",
+    "timestamp": "1798038657",
+    "status": "successful",
+    "players": [
+      {
+        "player_key": "470.p.100014",
+        "player_name": "Rams",
+        "type": "add",
+        "source_team_key": "",
+        "destination_team_key": "470.l.165433.t.3"
+      },
+      {
+        "player_key": "470.p.100023",
+        "player_name": "Steelers",
+        "type": "drop",
+        "source_team_key": "470.l.165433.t.3",
+        "destination_team_key": ""
+      }
+    ]
+  },
+  {
+    "transaction_id": "472",
+    "type": "add/drop",
+    "timestamp": "1798033193",
+    "status": "successful",
+    "players": [
+      {
+        "player_key": "470.p.34344",
+        "player_name": "Cameron Dicker",
+        "type": "add",
+        "source_team_key": "",
+        "destination_team_key": "470.l.165433.t.4"
+      },
+      {
+        "player_key": "470.p.28188",
+        "player_name": "Chris Boswell",
+        "type": "drop",
+        "source_team_key": "470.l.165433.t.4",
+        "destination_team_key": ""
+      }
+    ]
+  },
+  {
+    "transaction_id": "471",
+    "type": "add/drop",
+    "timestamp": "1798033034",
+    "status": "successful",
+    "players": [
+      {
+        "player_key": "470.p.33113",
+        "player_name": "Juwan Johnson",
+        "type": "add",
+        "source_team_key": "",
+        "destination_team_key": "470.l.165433.t.4"
+      },
+      {
+        "player_key": "470.p.40048",
+        "player_name": "Dalton Kincaid",
+        "type": "drop",
+        "source_team_key": "470.l.165433.t.4",
+        "destination_team_key": ""
+      }
+    ]
+  },
+  {
+    "transaction_id": "470",
+    "type": "add/drop",
+    "timestamp": "1798025465",
+    "status": "successful",
+    "players": [
+      {
+        "player_key": "470.p.32417",
+        "player_name": "Chase McLaughlin",
+        "type": "add",
+        "source_team_key": "",
+        "destination_team_key": "470.l.165433.t.6"
+      },
+      {
+        "player_key": "470.p.28227",
+        "player_name": "Cairo Santos",
+        "type": "drop",
+        "source_team_key": "470.l.165433.t.6",
+        "destination_team_key": ""
+      }
+    ]
+  },
+  {
+    "transaction_id": "469",
+    "type": "add/drop",
+    "timestamp": "1798025038",
+    "status": "successful",
+    "players": [
+      {
+        "player_key": "470.p.34054",
+        "player_name": "Brian Robinson Jr.",
+        "type": "add",
+        "source_team_key": "",
+        "destination_team_key": "470.l.165433.t.5"
+      },
+      {
+        "player_key": "470.p.40097",
+        "player_name": "Tank Dell",
+        "type": "drop",
+        "source_team_key": "470.l.165433.t.5",
+        "destination_team_key": ""
+      }
+    ]
+  },
+  {
+    "transaction_id": "468",
+    "type": "add/drop",
+    "timestamp": "1798024967",
+    "status": "successful",
+    "players": [
+      {
+        "player_key": "470.p.42791",
+        "player_name": "Reggie Virgil",
+        "type": "add",
+        "source_team_key": "",
+        "destination_team_key": "470.l.165433.t.6"
+      },
+      {
+        "player_key": "470.p.40893",
+        "player_name": "Marvin Harrison Jr.",
+        "type": "drop",
+        "source_team_key": "470.l.165433.t.6",
+        "destination_team_key": ""
+      }
+    ]
+  },
+  {
+    "transaction_id": "467",
+    "type": "add/drop",
+    "timestamp": "1798024781",
+    "status": "successful",
+    "players": [
+      {
+        "player_key": "470.p.28389",
+        "player_name": "Jameis Winston",
+        "type": "add",
+        "source_team_key": "",
+        "destination_team_key": "470.l.165433.t.5"
+      },
+      {
+        "player_key": "470.p.42386",
+        "player_name": "Corey Kiner",
+        "type": "drop",
+        "source_team_key": "470.l.165433.t.5",
+        "destination_team_key": ""
+      }
+    ]
+  },
+  {
+    "transaction_id": "466",
+    "type": "add/drop",
+    "timestamp": "1798017410",
+    "status": "successful",
+    "players": [
+      {
+        "player_key": "470.p.40095",
+        "player_name": "Tank Bigsby",
+        "type": "add",
+        "source_team_key": "",
+        "destination_team_key": "470.l.165433.t.6"
+      },
+      {
+        "player_key": "470.p.41064",
+        "player_name": "Jawhar Jordan",
+        "type": "drop",
+        "source_team_key": "470.l.165433.t.6",
+        "destination_team_key": ""
+      }
+    ]
+  },
+  {
     "transaction_id": "465",
     "type": "add/drop",
     "timestamp": "1797795838",

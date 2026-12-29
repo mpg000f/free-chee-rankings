@@ -30725,8 +30725,7 @@
     "player_key": "470.p.32671",
     "player_name": "Joe Burrow",
     "display_position": "QB",
-    "points": 0.0,
-    "season_points": 319.44
+    "points": 21.48
   },
   {
     "week": 16,
@@ -30734,8 +30733,7 @@
     "player_key": "470.p.33996",
     "player_name": "Kenneth Walker III",
     "display_position": "RB",
-    "points": 0.0,
-    "season_points": 234.2
+    "points": 15.6
   },
   {
     "week": 16,
@@ -30743,17 +30741,7 @@
     "player_key": "470.p.32711",
     "player_name": "Jonathan Taylor",
     "display_position": "RB",
-    "points": 0.0,
-    "season_points": 216.6
-  },
-  {
-    "week": 16,
-    "team_key": "470.l.165433.t.15",
-    "player_key": "470.p.31868",
-    "player_name": "Deebo Samuel Sr.",
-    "display_position": "WR",
-    "points": 0.0,
-    "season_points": 115.6
+    "points": 13.0
   },
   {
     "week": 16,
@@ -30761,8 +30749,15 @@
     "player_key": "470.p.42669",
     "player_name": "Germie Bernard",
     "display_position": "WR",
-    "points": 0.0,
-    "season_points": 77.6
+    "points": 6.8
+  },
+  {
+    "week": 16,
+    "team_key": "470.l.165433.t.15",
+    "player_key": "470.p.26699",
+    "player_name": "Keenan Allen",
+    "display_position": "WR",
+    "points": 11.4
   },
   {
     "week": 16,
@@ -30770,11 +30765,2064 @@
     "player_key": "470.p.34010",
     "player_name": "Trey McBride",
     "display_position": "TE",
-    "points": 0.0,
-    "season_points": 180.5
+    "points": 3.2
   },
   {
     "week": 16,
+    "team_key": "470.l.165433.t.15",
+    "player_key": "470.p.40915",
+    "player_name": "Adonai Mitchell",
+    "display_position": "WR",
+    "points": 0.0
+  },
+  {
+    "week": 16,
+    "team_key": "470.l.165433.t.15",
+    "player_key": "470.p.41989",
+    "player_name": "Will Howard",
+    "display_position": "QB",
+    "points": 0.64
+  },
+  {
+    "week": 16,
+    "team_key": "470.l.165433.t.15",
+    "player_key": "470.p.31868",
+    "player_name": "Deebo Samuel Sr.",
+    "display_position": "WR",
+    "points": 0.0
+  },
+  {
+    "week": 16,
+    "team_key": "470.l.165433.t.15",
+    "player_key": "470.p.31046",
+    "player_name": "Mason Rudolph",
+    "display_position": "QB",
+    "points": 0.0
+  },
+  {
+    "week": 16,
+    "team_key": "470.l.165433.t.15",
+    "player_key": "470.p.42630",
+    "player_name": "Jordyn Tyson",
+    "display_position": "WR",
+    "points": 11.6
+  },
+  {
+    "week": 16,
+    "team_key": "470.l.165433.t.15",
+    "player_key": "470.p.33443",
+    "player_name": "Pat Freiermuth",
+    "display_position": "TE",
+    "points": 0.0
+  },
+  {
+    "week": 16,
+    "team_key": "470.l.165433.t.15",
+    "player_key": "470.p.42859",
+    "player_name": "Seth McGowan",
+    "display_position": "RB",
+    "points": 3.6
+  },
+  {
+    "week": 16,
+    "team_key": "470.l.165433.t.15",
+    "player_key": "470.p.42086",
+    "player_name": "Josh Williams",
+    "display_position": "RB",
+    "points": 0.5
+  },
+  {
+    "week": 16,
+    "team_key": "470.l.165433.t.15",
+    "player_key": "470.p.32858",
+    "player_name": "Tyler Bass",
+    "display_position": "K",
+    "points": 6.0
+  },
+  {
+    "week": 16,
+    "team_key": "470.l.165433.t.15",
+    "player_key": "470.p.100020",
+    "player_name": "Jets",
+    "display_position": "DEF",
+    "points": 15.0
+  },
+  {
+    "week": 16,
+    "team_key": "470.l.165433.t.1",
+    "player_key": "470.p.40896",
+    "player_name": "Jayden Daniels",
+    "display_position": "QB",
+    "points": 13.42
+  },
+  {
+    "week": 16,
+    "team_key": "470.l.165433.t.1",
+    "player_key": "470.p.31960",
+    "player_name": "Tony Pollard",
+    "display_position": "RB",
+    "points": 18.0
+  },
+  {
+    "week": 16,
+    "team_key": "470.l.165433.t.1",
+    "player_key": "470.p.32705",
+    "player_name": "D'Andre Swift",
+    "display_position": "RB",
+    "points": 21.0
+  },
+  {
+    "week": 16,
+    "team_key": "470.l.165433.t.1",
+    "player_key": "470.p.33989",
+    "player_name": "Christian Watson",
+    "display_position": "WR",
+    "points": 8.06
+  },
+  {
+    "week": 16,
+    "team_key": "470.l.165433.t.1",
+    "player_key": "470.p.40234",
+    "player_name": "Parker Washington",
+    "display_position": "WR",
+    "points": 0.9
+  },
+  {
+    "week": 16,
+    "team_key": "470.l.165433.t.1",
+    "player_key": "470.p.33471",
+    "player_name": "Tommy Tremble",
+    "display_position": "TE",
+    "points": -0.1
+  },
+  {
+    "week": 16,
+    "team_key": "470.l.165433.t.1",
+    "player_key": "470.p.29279",
+    "player_name": "Derrick Henry",
+    "display_position": "RB",
+    "points": 0.4
+  },
+  {
+    "week": 16,
+    "team_key": "470.l.165433.t.1",
+    "player_key": "470.p.30971",
+    "player_name": "Baker Mayfield",
+    "display_position": "QB",
+    "points": 14.08
+  },
+  {
+    "week": 16,
+    "team_key": "470.l.165433.t.1",
+    "player_key": "470.p.42626",
+    "player_name": "Carnell Tate",
+    "display_position": "WR",
+    "points": 0.0
+  },
+  {
+    "week": 16,
+    "team_key": "470.l.165433.t.1",
+    "player_key": "470.p.42652",
+    "player_name": "Omar Cooper Jr.",
+    "display_position": "WR",
+    "points": 14.2
+  },
+  {
+    "week": 16,
+    "team_key": "470.l.165433.t.1",
+    "player_key": "470.p.42919",
+    "player_name": "Jalon Daniels",
+    "display_position": "QB",
+    "points": 0.0
+  },
+  {
+    "week": 16,
+    "team_key": "470.l.165433.t.1",
+    "player_key": "470.p.28390",
+    "player_name": "Marcus Mariota",
+    "display_position": "QB",
+    "points": 0.0
+  },
+  {
+    "week": 16,
+    "team_key": "470.l.165433.t.1",
+    "player_key": "470.p.34062",
+    "player_name": "Cade Otton",
+    "display_position": "TE",
+    "points": 3.6
+  },
+  {
+    "week": 16,
+    "team_key": "470.l.165433.t.1",
+    "player_key": "470.p.31906",
+    "player_name": "Devin Singletary",
+    "display_position": "RB",
+    "points": 1.0
+  },
+  {
+    "week": 16,
+    "team_key": "470.l.165433.t.1",
+    "player_key": "470.p.33537",
+    "player_name": "Evan McPherson",
+    "display_position": "K",
+    "points": 13.0
+  },
+  {
+    "week": 16,
+    "team_key": "470.l.165433.t.1",
+    "player_key": "470.p.100025",
+    "player_name": "49ers",
+    "display_position": "DEF",
+    "points": 5.0
+  },
+  {
+    "week": 16,
+    "team_key": "470.l.165433.t.16",
+    "player_key": "470.p.40875",
+    "player_name": "Bo Nix",
+    "display_position": "QB",
+    "points": 18.44
+  },
+  {
+    "week": 16,
+    "team_key": "470.l.165433.t.16",
+    "player_key": "470.p.40962",
+    "player_name": "Blake Corum",
+    "display_position": "RB",
+    "points": 14.0
+  },
+  {
+    "week": 16,
+    "team_key": "470.l.165433.t.16",
+    "player_key": "470.p.33423",
+    "player_name": "Javonte Williams",
+    "display_position": "RB",
+    "points": 5.4
+  },
+  {
+    "week": 16,
+    "team_key": "470.l.165433.t.16",
+    "player_key": "470.p.33966",
+    "player_name": "Chris Olave",
+    "display_position": "WR",
+    "points": 15.4
+  },
+  {
+    "week": 16,
+    "team_key": "470.l.165433.t.16",
+    "player_key": "470.p.40908",
+    "player_name": "Ladd McConkey",
+    "display_position": "WR",
+    "points": 7.7
+  },
+  {
+    "week": 16,
+    "team_key": "470.l.165433.t.16",
+    "player_key": "470.p.41905",
+    "player_name": "Gunnar Helm",
+    "display_position": "TE",
+    "points": 1.2
+  },
+  {
+    "week": 16,
+    "team_key": "470.l.165433.t.16",
+    "player_key": "470.p.34320",
+    "player_name": "Jordan Mason",
+    "display_position": "RB",
+    "points": 7.5
+  },
+  {
+    "week": 16,
+    "team_key": "470.l.165433.t.16",
+    "player_key": "470.p.29325",
+    "player_name": "Jacoby Brissett",
+    "display_position": "QB",
+    "points": 12.98
+  },
+  {
+    "week": 16,
+    "team_key": "470.l.165433.t.16",
+    "player_key": "470.p.40084",
+    "player_name": "Rashee Rice",
+    "display_position": "WR",
+    "points": 15.6
+  },
+  {
+    "week": 16,
+    "team_key": "470.l.165433.t.16",
+    "player_key": "470.p.33963",
+    "player_name": "Drake London",
+    "display_position": "WR",
+    "points": 0.0
+  },
+  {
+    "week": 16,
+    "team_key": "470.l.165433.t.16",
+    "player_key": "470.p.40993",
+    "player_name": "Bucky Irving",
+    "display_position": "RB",
+    "points": 0.0
+  },
+  {
+    "week": 16,
+    "team_key": "470.l.165433.t.16",
+    "player_key": "470.p.31965",
+    "player_name": "Jarrett Stidham",
+    "display_position": "QB",
+    "points": 0.0
+  },
+  {
+    "week": 16,
+    "team_key": "470.l.165433.t.16",
+    "player_key": "470.p.41371",
+    "player_name": "Brevyn Spann-Ford",
+    "display_position": "TE",
+    "points": 18.3
+  },
+  {
+    "week": 16,
+    "team_key": "470.l.165433.t.16",
+    "player_key": "470.p.31199",
+    "player_name": "Jason Sanders",
+    "display_position": "K",
+    "points": 10.0
+  },
+  {
+    "week": 16,
+    "team_key": "470.l.165433.t.16",
+    "player_key": "470.p.100018",
+    "player_name": "Saints",
+    "display_position": "DEF",
+    "points": 13.0
+  },
+  {
+    "week": 16,
+    "team_key": "470.l.165433.t.16",
+    "player_key": "470.p.100003",
+    "player_name": "Bears",
+    "display_position": "DEF",
+    "points": 7.0
+  },
+  {
+    "week": 16,
+    "team_key": "470.l.165433.t.8",
+    "player_key": "470.p.34218",
+    "player_name": "Brock Purdy",
+    "display_position": "QB",
+    "points": 4.64
+  },
+  {
+    "week": 16,
+    "team_key": "470.l.165433.t.8",
+    "player_key": "470.p.34120",
+    "player_name": "Kyren Williams",
+    "display_position": "RB",
+    "points": 7.6
+  },
+  {
+    "week": 16,
+    "team_key": "470.l.165433.t.8",
+    "player_key": "470.p.40742",
+    "player_name": "Sean Tucker",
+    "display_position": "RB",
+    "points": 20.4
+  },
+  {
+    "week": 16,
+    "team_key": "470.l.165433.t.8",
+    "player_key": "470.p.40899",
+    "player_name": "Malik Nabers",
+    "display_position": "WR",
+    "points": 5.1
+  },
+  {
+    "week": 16,
+    "team_key": "470.l.165433.t.8",
+    "player_key": "470.p.40041",
+    "player_name": "Jaxon Smith-Njigba",
+    "display_position": "WR",
+    "points": 22.7
+  },
+  {
+    "week": 16,
+    "team_key": "470.l.165433.t.8",
+    "player_key": "470.p.31012",
+    "player_name": "Mike Gesicki",
+    "display_position": "TE",
+    "points": 7.6
+  },
+  {
+    "week": 16,
+    "team_key": "470.l.165433.t.8",
+    "player_key": "470.p.42693",
+    "player_name": "Antonio Williams",
+    "display_position": "WR",
+    "points": 18.8
+  },
+  {
+    "week": 16,
+    "team_key": "470.l.165433.t.8",
+    "player_key": "470.p.34099",
+    "player_name": "Chig Okonkwo",
+    "display_position": "TE",
+    "points": 3.6
+  },
+  {
+    "week": 16,
+    "team_key": "470.l.165433.t.8",
+    "player_key": "470.p.42368",
+    "player_name": "Xavier Restrepo",
+    "display_position": "WR",
+    "points": 5.0
+  },
+  {
+    "week": 16,
+    "team_key": "470.l.165433.t.8",
+    "player_key": "470.p.42796",
+    "player_name": "Emmett Johnson",
+    "display_position": "RB",
+    "points": 4.3
+  },
+  {
+    "week": 16,
+    "team_key": "470.l.165433.t.8",
+    "player_key": "470.p.40641",
+    "player_name": "Keaton Mitchell",
+    "display_position": "RB",
+    "points": 0.7
+  },
+  {
+    "week": 16,
+    "team_key": "470.l.165433.t.8",
+    "player_key": "470.p.40889",
+    "player_name": "Michael Penix Jr.",
+    "display_position": "QB",
+    "points": 0.0
+  },
+  {
+    "week": 16,
+    "team_key": "470.l.165433.t.8",
+    "player_key": "470.p.41058",
+    "player_name": "Malik Washington",
+    "display_position": "WR",
+    "points": 0.0
+  },
+  {
+    "week": 16,
+    "team_key": "470.l.165433.t.8",
+    "player_key": "470.p.32695",
+    "player_name": "Brandon Aiyuk",
+    "display_position": "WR",
+    "points": 0.0
+  },
+  {
+    "week": 16,
+    "team_key": "470.l.165433.t.8",
+    "player_key": "470.p.42262",
+    "player_name": "Ryan Fitzgerald",
+    "display_position": "K",
+    "points": 1.0
+  },
+  {
+    "week": 16,
+    "team_key": "470.l.165433.t.8",
+    "player_key": "470.p.100013",
+    "player_name": "Raiders",
+    "display_position": "DEF",
+    "points": 14.0
+  },
+  {
+    "week": 16,
+    "team_key": "470.l.165433.t.3",
+    "player_key": "470.p.30977",
+    "player_name": "Josh Allen",
+    "display_position": "QB",
+    "points": 26.14
+  },
+  {
+    "week": 16,
+    "team_key": "470.l.165433.t.3",
+    "player_key": "470.p.42730",
+    "player_name": "Jonah Coleman",
+    "display_position": "RB",
+    "points": 6.7
+  },
+  {
+    "week": 16,
+    "team_key": "470.l.165433.t.3",
+    "player_key": "470.p.30121",
+    "player_name": "Christian McCaffrey",
+    "display_position": "RB",
+    "points": 7.2
+  },
+  {
+    "week": 16,
+    "team_key": "470.l.165433.t.3",
+    "player_key": "470.p.32692",
+    "player_name": "Justin Jefferson",
+    "display_position": "WR",
+    "points": 8.9
+  },
+  {
+    "week": 16,
+    "team_key": "470.l.165433.t.3",
+    "player_key": "470.p.41793",
+    "player_name": "Tetairoa McMillan",
+    "display_position": "WR",
+    "points": 16.7
+  },
+  {
+    "week": 16,
+    "team_key": "470.l.165433.t.3",
+    "player_key": "470.p.41795",
+    "player_name": "Colston Loveland",
+    "display_position": "TE",
+    "points": 3.7
+  },
+  {
+    "week": 16,
+    "team_key": "470.l.165433.t.3",
+    "player_key": "470.p.42025",
+    "player_name": "Kyle Monangai",
+    "display_position": "RB",
+    "points": 7.3
+  },
+  {
+    "week": 16,
+    "team_key": "470.l.165433.t.3",
+    "player_key": "470.p.40905",
+    "player_name": "J.J. McCarthy",
+    "display_position": "QB",
+    "points": 11.78
+  },
+  {
+    "week": 16,
+    "team_key": "470.l.165433.t.3",
+    "player_key": "470.p.32803",
+    "player_name": "Colby Parkinson",
+    "display_position": "TE",
+    "points": 5.0
+  },
+  {
+    "week": 16,
+    "team_key": "470.l.165433.t.3",
+    "player_key": "470.p.30295",
+    "player_name": "Aaron Jones Sr.",
+    "display_position": "RB",
+    "points": 11.0
+  },
+  {
+    "week": 16,
+    "team_key": "470.l.165433.t.3",
+    "player_key": "470.p.32231",
+    "player_name": "Jakobi Meyers",
+    "display_position": "WR",
+    "points": 13.6
+  },
+  {
+    "week": 16,
+    "team_key": "470.l.165433.t.3",
+    "player_key": "470.p.41006",
+    "player_name": "Sione Vaki",
+    "display_position": "RB",
+    "points": 4.2
+  },
+  {
+    "week": 16,
+    "team_key": "470.l.165433.t.3",
+    "player_key": "470.p.41804",
+    "player_name": "Emeka Egbuka",
+    "display_position": "WR",
+    "points": 18.9
+  },
+  {
+    "week": 16,
+    "team_key": "470.l.165433.t.3",
+    "player_key": "470.p.40835",
+    "player_name": "Jake Bates",
+    "display_position": "K",
+    "points": 4.0
+  },
+  {
+    "week": 16,
+    "team_key": "470.l.165433.t.3",
+    "player_key": "470.p.100033",
+    "player_name": "Ravens",
+    "display_position": "DEF",
+    "points": 8.0
+  },
+  {
+    "week": 16,
+    "team_key": "470.l.165433.t.3",
+    "player_key": "470.p.100014",
+    "player_name": "Rams",
+    "display_position": "DEF",
+    "points": 3.0
+  },
+  {
+    "week": 16,
+    "team_key": "470.l.165433.t.10",
+    "player_key": "470.p.29235",
+    "player_name": "Jared Goff",
+    "display_position": "QB",
+    "points": 13.0
+  },
+  {
+    "week": 16,
+    "team_key": "470.l.165433.t.10",
+    "player_key": "470.p.33413",
+    "player_name": "Travis Etienne Jr.",
+    "display_position": "RB",
+    "points": 6.2
+  },
+  {
+    "week": 16,
+    "team_key": "470.l.165433.t.10",
+    "player_key": "470.p.41807",
+    "player_name": "Omarion Hampton",
+    "display_position": "RB",
+    "points": 9.8
+  },
+  {
+    "week": 16,
+    "team_key": "470.l.165433.t.10",
+    "player_key": "470.p.33500",
+    "player_name": "Amon-Ra St. Brown",
+    "display_position": "WR",
+    "points": 12.9
+  },
+  {
+    "week": 16,
+    "team_key": "470.l.165433.t.10",
+    "player_key": "470.p.40039",
+    "player_name": "Zay Flowers",
+    "display_position": "WR",
+    "points": 8.4
+  },
+  {
+    "week": 16,
+    "team_key": "470.l.165433.t.10",
+    "player_key": "470.p.29269",
+    "player_name": "Hunter Henry",
+    "display_position": "TE",
+    "points": 2.7
+  },
+  {
+    "week": 16,
+    "team_key": "470.l.165433.t.10",
+    "player_key": "470.p.42035",
+    "player_name": "Konata Mumpfield",
+    "display_position": "WR",
+    "points": 10.3
+  },
+  {
+    "week": 16,
+    "team_key": "470.l.165433.t.10",
+    "player_key": "470.p.41786",
+    "player_name": "Cam Ward",
+    "display_position": "QB",
+    "points": 9.5
+  },
+  {
+    "week": 16,
+    "team_key": "470.l.165433.t.10",
+    "player_key": "470.p.41969",
+    "player_name": "Ollie Gordon II",
+    "display_position": "RB",
+    "points": 14.3
+  },
+  {
+    "week": 16,
+    "team_key": "470.l.165433.t.10",
+    "player_key": "470.p.40981",
+    "player_name": "Braelon Allen",
+    "display_position": "RB",
+    "points": 19.5
+  },
+  {
+    "week": 16,
+    "team_key": "470.l.165433.t.10",
+    "player_key": "470.p.42744",
+    "player_name": "Mike Washington Jr.",
+    "display_position": "RB",
+    "points": 3.2
+  },
+  {
+    "week": 16,
+    "team_key": "470.l.165433.t.10",
+    "player_key": "470.p.42801",
+    "player_name": "Cole Payton",
+    "display_position": "QB",
+    "points": 0.0
+  },
+  {
+    "week": 16,
+    "team_key": "470.l.165433.t.10",
+    "player_key": "470.p.41019",
+    "player_name": "Audric Estime",
+    "display_position": "RB",
+    "points": 22.2
+  },
+  {
+    "week": 16,
+    "team_key": "470.l.165433.t.10",
+    "player_key": "470.p.41499",
+    "player_name": "Spencer Shrader",
+    "display_position": "K",
+    "points": 2.0
+  },
+  {
+    "week": 16,
+    "team_key": "470.l.165433.t.10",
+    "player_key": "470.p.100007",
+    "player_name": "Broncos",
+    "display_position": "DEF",
+    "points": 8.0
+  },
+  {
+    "week": 16,
+    "team_key": "470.l.165433.t.10",
+    "player_key": "470.p.100002",
+    "player_name": "Bills",
+    "display_position": "DEF",
+    "points": 3.0
+  },
+  {
+    "week": 16,
+    "team_key": "470.l.165433.t.9",
+    "player_key": "470.p.40900",
+    "player_name": "Caleb Williams",
+    "display_position": "QB",
+    "points": 7.4
+  },
+  {
+    "week": 16,
+    "team_key": "470.l.165433.t.9",
+    "player_key": "470.p.34019",
+    "player_name": "James Cook III",
+    "display_position": "RB",
+    "points": 11.6
+  },
+  {
+    "week": 16,
+    "team_key": "470.l.165433.t.9",
+    "player_key": "470.p.33991",
+    "player_name": "Breece Hall",
+    "display_position": "RB",
+    "points": 7.0
+  },
+  {
+    "week": 16,
+    "team_key": "470.l.165433.t.9",
+    "player_key": "470.p.30994",
+    "player_name": "DJ Moore",
+    "display_position": "WR",
+    "points": 12.5
+  },
+  {
+    "week": 16,
+    "team_key": "470.l.165433.t.9",
+    "player_key": "470.p.40901",
+    "player_name": "Rome Odunze",
+    "display_position": "WR",
+    "points": 8.6
+  },
+  {
+    "week": 16,
+    "team_key": "470.l.165433.t.9",
+    "player_key": "470.p.26686",
+    "player_name": "Travis Kelce",
+    "display_position": "TE",
+    "points": 9.0
+  },
+  {
+    "week": 16,
+    "team_key": "470.l.165433.t.9",
+    "player_key": "470.p.34095",
+    "player_name": "Isaiah Likely",
+    "display_position": "TE",
+    "points": 19.1
+  },
+  {
+    "week": 16,
+    "team_key": "470.l.165433.t.9",
+    "player_key": "470.p.26662",
+    "player_name": "Geno Smith",
+    "display_position": "QB",
+    "points": 5.4
+  },
+  {
+    "week": 16,
+    "team_key": "470.l.165433.t.9",
+    "player_key": "470.p.28534",
+    "player_name": "Stefon Diggs",
+    "display_position": "WR",
+    "points": 1.2
+  },
+  {
+    "week": 16,
+    "team_key": "470.l.165433.t.9",
+    "player_key": "470.p.28442",
+    "player_name": "Ameer Abdullah",
+    "display_position": "RB",
+    "points": 7.2
+  },
+  {
+    "week": 16,
+    "team_key": "470.l.165433.t.9",
+    "player_key": "470.p.32725",
+    "player_name": "J.K. Dobbins",
+    "display_position": "RB",
+    "points": 9.4
+  },
+  {
+    "week": 16,
+    "team_key": "470.l.165433.t.9",
+    "player_key": "470.p.41904",
+    "player_name": "Elic Ayomanor",
+    "display_position": "WR",
+    "points": 5.7
+  },
+  {
+    "week": 16,
+    "team_key": "470.l.165433.t.9",
+    "player_key": "470.p.42809",
+    "player_name": "Kaytron Allen",
+    "display_position": "RB",
+    "points": 8.5
+  },
+  {
+    "week": 16,
+    "team_key": "470.l.165433.t.9",
+    "player_key": "470.p.41823",
+    "player_name": "TreVeyon Henderson",
+    "display_position": "RB",
+    "points": 0.0
+  },
+  {
+    "week": 16,
+    "team_key": "470.l.165433.t.9",
+    "player_key": "470.p.32384",
+    "player_name": "Joey Slye",
+    "display_position": "K",
+    "points": 6.0
+  },
+  {
+    "week": 16,
+    "team_key": "470.l.165433.t.9",
+    "player_key": "470.p.100004",
+    "player_name": "Bengals",
+    "display_position": "DEF",
+    "points": 12.0
+  },
+  {
+    "week": 16,
+    "team_key": "470.l.165433.t.5",
+    "player_key": "470.p.25812",
+    "player_name": "Kirk Cousins",
+    "display_position": "QB",
+    "points": 14.34
+  },
+  {
+    "week": 16,
+    "team_key": "470.l.165433.t.5",
+    "player_key": "470.p.41845",
+    "player_name": "RJ Harvey",
+    "display_position": "RB",
+    "points": 10.7
+  },
+  {
+    "week": 16,
+    "team_key": "470.l.165433.t.5",
+    "player_key": "470.p.34054",
+    "player_name": "Brian Robinson Jr.",
+    "display_position": "RB",
+    "points": 4.2
+  },
+  {
+    "week": 16,
+    "team_key": "470.l.165433.t.5",
+    "player_key": "470.p.33967",
+    "player_name": "Jameson Williams",
+    "display_position": "WR",
+    "points": 13.0
+  },
+  {
+    "week": 16,
+    "team_key": "470.l.165433.t.5",
+    "player_key": "470.p.32703",
+    "player_name": "Tee Higgins",
+    "display_position": "WR",
+    "points": 6.8
+  },
+  {
+    "week": 16,
+    "team_key": "470.l.165433.t.5",
+    "player_key": "470.p.40064",
+    "player_name": "Sam LaPorta",
+    "display_position": "TE",
+    "points": 4.0
+  },
+  {
+    "week": 16,
+    "team_key": "470.l.165433.t.5",
+    "player_key": "470.p.33398",
+    "player_name": "DeVonta Smith",
+    "display_position": "WR",
+    "points": 5.9
+  },
+  {
+    "week": 16,
+    "team_key": "470.l.165433.t.5",
+    "player_key": "470.p.33100",
+    "player_name": "Rico Dowdle",
+    "display_position": "RB",
+    "points": 3.6
+  },
+  {
+    "week": 16,
+    "team_key": "470.l.165433.t.5",
+    "player_key": "470.p.42696",
+    "player_name": "Malachi Fields",
+    "display_position": "WR",
+    "points": 1.4
+  },
+  {
+    "week": 16,
+    "team_key": "470.l.165433.t.5",
+    "player_key": "470.p.27581",
+    "player_name": "Davante Adams",
+    "display_position": "WR",
+    "points": 0.0
+  },
+  {
+    "week": 16,
+    "team_key": "470.l.165433.t.5",
+    "player_key": "470.p.24822",
+    "player_name": "Andy Dalton",
+    "display_position": "QB",
+    "points": 0.0
+  },
+  {
+    "week": 16,
+    "team_key": "470.l.165433.t.5",
+    "player_key": "470.p.41971",
+    "player_name": "Kyle McCord",
+    "display_position": "QB",
+    "points": 0.0
+  },
+  {
+    "week": 16,
+    "team_key": "470.l.165433.t.5",
+    "player_key": "470.p.34207",
+    "player_name": "Isiah Pacheco",
+    "display_position": "RB",
+    "points": 0.0
+  },
+  {
+    "week": 16,
+    "team_key": "470.l.165433.t.5",
+    "player_key": "470.p.28389",
+    "player_name": "Jameis Winston",
+    "display_position": "QB",
+    "points": 1.04
+  },
+  {
+    "week": 16,
+    "team_key": "470.l.165433.t.5",
+    "player_key": "470.p.28378",
+    "player_name": "Jason Myers",
+    "display_position": "K",
+    "points": 10.0
+  },
+  {
+    "week": 16,
+    "team_key": "470.l.165433.t.5",
+    "player_key": "470.p.100030",
+    "player_name": "Jaguars",
+    "display_position": "DEF",
+    "points": 8.0
+  },
+  {
+    "week": 16,
+    "team_key": "470.l.165433.t.2",
+    "player_key": "470.p.32676",
+    "player_name": "Justin Herbert",
+    "display_position": "QB",
+    "points": 19.92
+  },
+  {
+    "week": 16,
+    "team_key": "470.l.165433.t.2",
+    "player_key": "470.p.40059",
+    "player_name": "Jahmyr Gibbs",
+    "display_position": "RB",
+    "points": 22.4
+  },
+  {
+    "week": 16,
+    "team_key": "470.l.165433.t.2",
+    "player_key": "470.p.41900",
+    "player_name": "Bhayshul Tuten",
+    "display_position": "RB",
+    "points": 11.5
+  },
+  {
+    "week": 16,
+    "team_key": "470.l.165433.t.2",
+    "player_key": "470.p.34104",
+    "player_name": "Khalil Shakir",
+    "display_position": "WR",
+    "points": 19.8
+  },
+  {
+    "week": 16,
+    "team_key": "470.l.165433.t.2",
+    "player_key": "470.p.41293",
+    "player_name": "Jalen Coker",
+    "display_position": "WR",
+    "points": 12.3
+  },
+  {
+    "week": 16,
+    "team_key": "470.l.165433.t.2",
+    "player_key": "470.p.41877",
+    "player_name": "Harold Fannin Jr.",
+    "display_position": "TE",
+    "points": 8.4
+  },
+  {
+    "week": 16,
+    "team_key": "470.l.165433.t.2",
+    "player_key": "470.p.42646",
+    "player_name": "KC Concepcion Jr.",
+    "display_position": "WR",
+    "points": 4.0
+  },
+  {
+    "week": 16,
+    "team_key": "470.l.165433.t.2",
+    "player_key": "470.p.41476",
+    "player_name": "Kedon Slovis",
+    "display_position": "QB",
+    "points": 0.0
+  },
+  {
+    "week": 16,
+    "team_key": "470.l.165433.t.2",
+    "player_key": "470.p.40232",
+    "player_name": "Xavier Hutchinson",
+    "display_position": "WR",
+    "points": 2.0
+  },
+  {
+    "week": 16,
+    "team_key": "470.l.165433.t.2",
+    "player_key": "470.p.40231",
+    "player_name": "Chris Rodriguez Jr.",
+    "display_position": "RB",
+    "points": 0.3
+  },
+  {
+    "week": 16,
+    "team_key": "470.l.165433.t.2",
+    "player_key": "470.p.42139",
+    "player_name": "Raheim Sanders",
+    "display_position": "RB",
+    "points": 0.9
+  },
+  {
+    "week": 16,
+    "team_key": "470.l.165433.t.2",
+    "player_key": "470.p.41825",
+    "player_name": "Tyler Shough",
+    "display_position": "QB",
+    "points": 0.0
+  },
+  {
+    "week": 16,
+    "team_key": "470.l.165433.t.2",
+    "player_key": "470.p.33403",
+    "player_name": "Mac Jones",
+    "display_position": "QB",
+    "points": 0.0
+  },
+  {
+    "week": 16,
+    "team_key": "470.l.165433.t.2",
+    "player_key": "470.p.42079",
+    "player_name": "DJ Uiagalelei",
+    "display_position": "QB",
+    "points": 0.0
+  },
+  {
+    "week": 16,
+    "team_key": "470.l.165433.t.2",
+    "player_key": "470.p.41062",
+    "player_name": "Cam Little",
+    "display_position": "K",
+    "points": 18.0
+  },
+  {
+    "week": 16,
+    "team_key": "470.l.165433.t.2",
+    "player_key": "470.p.100016",
+    "player_name": "Vikings",
+    "display_position": "DEF",
+    "points": 7.0
+  },
+  {
+    "week": 16,
+    "team_key": "470.l.165433.t.12",
+    "player_key": "470.p.9265",
+    "player_name": "Matthew Stafford",
+    "display_position": "QB",
+    "points": 5.64
+  },
+  {
+    "week": 16,
+    "team_key": "470.l.165433.t.12",
+    "player_key": "470.p.33514",
+    "player_name": "Chuba Hubbard",
+    "display_position": "RB",
+    "points": 16.7
+  },
+  {
+    "week": 16,
+    "team_key": "470.l.165433.t.12",
+    "player_key": "470.p.30423",
+    "player_name": "Austin Ekeler",
+    "display_position": "RB",
+    "points": 3.0
+  },
+  {
+    "week": 16,
+    "team_key": "470.l.165433.t.12",
+    "player_key": "470.p.40114",
+    "player_name": "Tre Tucker",
+    "display_position": "WR",
+    "points": 1.3
+  },
+  {
+    "week": 16,
+    "team_key": "470.l.165433.t.12",
+    "player_key": "470.p.32687",
+    "player_name": "CeeDee Lamb",
+    "display_position": "WR",
+    "points": 9.2
+  },
+  {
+    "week": 16,
+    "team_key": "470.l.165433.t.12",
+    "player_key": "470.p.31840",
+    "player_name": "T.J. Hockenson",
+    "display_position": "TE",
+    "points": 6.4
+  },
+  {
+    "week": 16,
+    "team_key": "470.l.165433.t.12",
+    "player_key": "470.p.40042",
+    "player_name": "Jordan Addison",
+    "display_position": "WR",
+    "points": 4.7
+  },
+  {
+    "week": 16,
+    "team_key": "470.l.165433.t.12",
+    "player_key": "470.p.30973",
+    "player_name": "Sam Darnold",
+    "display_position": "QB",
+    "points": 11.22
+  },
+  {
+    "week": 16,
+    "team_key": "470.l.165433.t.12",
+    "player_key": "470.p.40055",
+    "player_name": "Bijan Robinson",
+    "display_position": "RB",
+    "points": 0.0
+  },
+  {
+    "week": 16,
+    "team_key": "470.l.165433.t.12",
+    "player_key": "470.p.42642",
+    "player_name": "Makai Lemon",
+    "display_position": "WR",
+    "points": 5.4
+  },
+  {
+    "week": 16,
+    "team_key": "470.l.165433.t.12",
+    "player_key": "470.p.41882",
+    "player_name": "Jalen Milroe",
+    "display_position": "QB",
+    "points": 0.0
+  },
+  {
+    "week": 16,
+    "team_key": "470.l.165433.t.12",
+    "player_key": "470.p.40078",
+    "player_name": "Brenton Strange",
+    "display_position": "TE",
+    "points": 6.0
+  },
+  {
+    "week": 16,
+    "team_key": "470.l.165433.t.12",
+    "player_key": "470.p.40926",
+    "player_name": "Jonathon Brooks",
+    "display_position": "RB",
+    "points": 2.5
+  },
+  {
+    "week": 16,
+    "team_key": "470.l.165433.t.12",
+    "player_key": "470.p.33605",
+    "player_name": "Khalil Herbert",
+    "display_position": "RB",
+    "points": 2.2
+  },
+  {
+    "week": 16,
+    "team_key": "470.l.165433.t.12",
+    "player_key": "470.p.31482",
+    "player_name": "Eddy Pineiro",
+    "display_position": "K",
+    "points": 12.0
+  },
+  {
+    "week": 16,
+    "team_key": "470.l.165433.t.12",
+    "player_key": "470.p.100034",
+    "player_name": "Texans",
+    "display_position": "DEF",
+    "points": 10.0
+  },
+  {
+    "week": 16,
+    "team_key": "470.l.165433.t.14",
+    "player_key": "470.p.30123",
+    "player_name": "Patrick Mahomes",
+    "display_position": "QB",
+    "points": 14.84
+  },
+  {
+    "week": 16,
+    "team_key": "470.l.165433.t.14",
+    "player_key": "470.p.34447",
+    "player_name": "Jaylen Warren",
+    "display_position": "RB",
+    "points": 3.6
+  },
+  {
+    "week": 16,
+    "team_key": "470.l.165433.t.14",
+    "player_key": "470.p.41902",
+    "player_name": "Woody Marks",
+    "display_position": "RB",
+    "points": 8.9
+  },
+  {
+    "week": 16,
+    "team_key": "470.l.165433.t.14",
+    "player_key": "470.p.31896",
+    "player_name": "DK Metcalf",
+    "display_position": "WR",
+    "points": 6.7
+  },
+  {
+    "week": 16,
+    "team_key": "470.l.165433.t.14",
+    "player_key": "470.p.41808",
+    "player_name": "Matthew Golden",
+    "display_position": "WR",
+    "points": 14.5
+  },
+  {
+    "week": 16,
+    "team_key": "470.l.165433.t.14",
+    "player_key": "470.p.40878",
+    "player_name": "Brock Bowers",
+    "display_position": "TE",
+    "points": 14.5
+  },
+  {
+    "week": 16,
+    "team_key": "470.l.165433.t.14",
+    "player_key": "470.p.31856",
+    "player_name": "Josh Jacobs",
+    "display_position": "RB",
+    "points": 4.6
+  },
+  {
+    "week": 16,
+    "team_key": "470.l.165433.t.14",
+    "player_key": "470.p.33389",
+    "player_name": "Trevor Lawrence",
+    "display_position": "QB",
+    "points": 14.64
+  },
+  {
+    "week": 16,
+    "team_key": "470.l.165433.t.14",
+    "player_key": "470.p.42037",
+    "player_name": "Quinn Ewers",
+    "display_position": "QB",
+    "points": 0.0
+  },
+  {
+    "week": 16,
+    "team_key": "470.l.165433.t.14",
+    "player_key": "470.p.29344",
+    "player_name": "Tyler Higbee",
+    "display_position": "TE",
+    "points": 3.4
+  },
+  {
+    "week": 16,
+    "team_key": "470.l.165433.t.14",
+    "player_key": "470.p.40065",
+    "player_name": "Michael Mayer",
+    "display_position": "TE",
+    "points": 0.0
+  },
+  {
+    "week": 16,
+    "team_key": "470.l.165433.t.14",
+    "player_key": "470.p.33973",
+    "player_name": "Treylon Burks",
+    "display_position": "WR",
+    "points": 0.0
+  },
+  {
+    "week": 16,
+    "team_key": "470.l.165433.t.14",
+    "player_key": "470.p.33399",
+    "player_name": "Justin Fields",
+    "display_position": "QB",
+    "points": 0.0
+  },
+  {
+    "week": 16,
+    "team_key": "470.l.165433.t.14",
+    "player_key": "470.p.40430",
+    "player_name": "Emari Demercado",
+    "display_position": "RB",
+    "points": 6.7
+  },
+  {
+    "week": 16,
+    "team_key": "470.l.165433.t.14",
+    "player_key": "470.p.41093",
+    "player_name": "Will Reichard",
+    "display_position": "K",
+    "points": 6.0
+  },
+  {
+    "week": 16,
+    "team_key": "470.l.165433.t.14",
+    "player_key": "470.p.100028",
+    "player_name": "Commanders",
+    "display_position": "DEF",
+    "points": 10.0
+  },
+  {
+    "week": 16,
+    "team_key": "470.l.165433.t.7",
+    "player_key": "470.p.40029",
+    "player_name": "Bryce Young",
+    "display_position": "QB",
+    "points": 13.28
+  },
+  {
+    "week": 16,
+    "team_key": "470.l.165433.t.7",
+    "player_key": "470.p.42010",
+    "player_name": "Jacory Croskey-Merritt",
+    "display_position": "RB",
+    "points": 20.7
+  },
+  {
+    "week": 16,
+    "team_key": "470.l.165433.t.7",
+    "player_key": "470.p.41907",
+    "player_name": "Dylan Sampson",
+    "display_position": "RB",
+    "points": 6.6
+  },
+  {
+    "week": 16,
+    "team_key": "470.l.165433.t.7",
+    "player_key": "470.p.41860",
+    "player_name": "Pat Bryant",
+    "display_position": "WR",
+    "points": 22.1
+  },
+  {
+    "week": 16,
+    "team_key": "470.l.165433.t.7",
+    "player_key": "470.p.33965",
+    "player_name": "Garrett Wilson",
+    "display_position": "WR",
+    "points": 22.1
+  },
+  {
+    "week": 16,
+    "team_key": "470.l.165433.t.7",
+    "player_key": "470.p.33392",
+    "player_name": "Kyle Pitts Sr.",
+    "display_position": "TE",
+    "points": 5.1
+  },
+  {
+    "week": 16,
+    "team_key": "470.l.165433.t.7",
+    "player_key": "470.p.34007",
+    "player_name": "George Pickens",
+    "display_position": "WR",
+    "points": 26.3
+  },
+  {
+    "week": 16,
+    "team_key": "470.l.165433.t.7",
+    "player_key": "470.p.32696",
+    "player_name": "Jordan Love",
+    "display_position": "QB",
+    "points": 17.2
+  },
+  {
+    "week": 16,
+    "team_key": "470.l.165433.t.7",
+    "player_key": "470.p.28592",
+    "player_name": "Darren Waller",
+    "display_position": "TE",
+    "points": 0.0
+  },
+  {
+    "week": 16,
+    "team_key": "470.l.165433.t.7",
+    "player_key": "470.p.42697",
+    "player_name": "Caleb Douglas",
+    "display_position": "WR",
+    "points": 22.0
+  },
+  {
+    "week": 16,
+    "team_key": "470.l.165433.t.7",
+    "player_key": "470.p.33975",
+    "player_name": "Kenny Pickett",
+    "display_position": "QB",
+    "points": 0.0
+  },
+  {
+    "week": 16,
+    "team_key": "470.l.165433.t.7",
+    "player_key": "470.p.24967",
+    "player_name": "Tyrod Taylor",
+    "display_position": "QB",
+    "points": 0.0
+  },
+  {
+    "week": 16,
+    "team_key": "470.l.165433.t.7",
+    "player_key": "470.p.40051",
+    "player_name": "Quentin Johnston",
+    "display_position": "WR",
+    "points": 12.4
+  },
+  {
+    "week": 16,
+    "team_key": "470.l.165433.t.7",
+    "player_key": "470.p.34047",
+    "player_name": "Rachaad White",
+    "display_position": "RB",
+    "points": 2.7
+  },
+  {
+    "week": 16,
+    "team_key": "470.l.165433.t.7",
+    "player_key": "470.p.31977",
+    "player_name": "Matt Gay",
+    "display_position": "K",
+    "points": 10.0
+  },
+  {
+    "week": 16,
+    "team_key": "470.l.165433.t.7",
+    "player_key": "470.p.100009",
+    "player_name": "Packers",
+    "display_position": "DEF",
+    "points": 5.0
+  },
+  {
+    "week": 16,
+    "team_key": "470.l.165433.t.11",
+    "player_key": "470.p.40040",
+    "player_name": "Anthony Richardson Sr.",
+    "display_position": "QB",
+    "points": 20.42
+  },
+  {
+    "week": 16,
+    "team_key": "470.l.165433.t.11",
+    "player_key": "470.p.41922",
+    "player_name": "Cam Skattebo",
+    "display_position": "RB",
+    "points": 3.3
+  },
+  {
+    "week": 16,
+    "team_key": "470.l.165433.t.11",
+    "player_key": "470.p.41821",
+    "player_name": "Quinshon Judkins",
+    "display_position": "RB",
+    "points": 4.5
+  },
+  {
+    "week": 16,
+    "team_key": "470.l.165433.t.11",
+    "player_key": "470.p.33477",
+    "player_name": "Nico Collins",
+    "display_position": "WR",
+    "points": 2.8
+  },
+  {
+    "week": 16,
+    "team_key": "470.l.165433.t.11",
+    "player_key": "470.p.41824",
+    "player_name": "Luther Burden III",
+    "display_position": "WR",
+    "points": 3.7
+  },
+  {
+    "week": 16,
+    "team_key": "470.l.165433.t.11",
+    "player_key": "470.p.41799",
+    "player_name": "Tyler Warren",
+    "display_position": "TE",
+    "points": 17.8
+  },
+  {
+    "week": 16,
+    "team_key": "470.l.165433.t.11",
+    "player_key": "470.p.42979",
+    "player_name": "Harrison Wallace III",
+    "display_position": "WR",
+    "points": 7.0
+  },
+  {
+    "week": 16,
+    "team_key": "470.l.165433.t.11",
+    "player_key": "470.p.41930",
+    "player_name": "Shedeur Sanders",
+    "display_position": "QB",
+    "points": 14.68
+  },
+  {
+    "week": 16,
+    "team_key": "470.l.165433.t.11",
+    "player_key": "470.p.34042",
+    "player_name": "Malik Willis",
+    "display_position": "QB",
+    "points": 7.32
+  },
+  {
+    "week": 16,
+    "team_key": "470.l.165433.t.11",
+    "player_key": "470.p.40075",
+    "player_name": "Zach Charbonnet",
+    "display_position": "RB",
+    "points": 0.0
+  },
+  {
+    "week": 16,
+    "team_key": "470.l.165433.t.11",
+    "player_key": "470.p.41010",
+    "player_name": "Jaylen Wright",
+    "display_position": "RB",
+    "points": 1.3
+  },
+  {
+    "week": 16,
+    "team_key": "470.l.165433.t.11",
+    "player_key": "470.p.40222",
+    "player_name": "DeMario Douglas",
+    "display_position": "WR",
+    "points": 0.8
+  },
+  {
+    "week": 16,
+    "team_key": "470.l.165433.t.11",
+    "player_key": "470.p.41001",
+    "player_name": "AJ Barner",
+    "display_position": "TE",
+    "points": 8.8
+  },
+  {
+    "week": 16,
+    "team_key": "470.l.165433.t.11",
+    "player_key": "470.p.31838",
+    "player_name": "Daniel Jones",
+    "display_position": "QB",
+    "points": 6.84
+  },
+  {
+    "week": 16,
+    "team_key": "470.l.165433.t.11",
+    "player_key": "470.p.29792",
+    "player_name": "Ka'imi Fairbairn",
+    "display_position": "K",
+    "points": 6.0
+  },
+  {
+    "week": 16,
+    "team_key": "470.l.165433.t.11",
+    "player_key": "470.p.100026",
+    "player_name": "Seahawks",
+    "display_position": "DEF",
+    "points": 9.0
+  },
+  {
+    "week": 16,
+    "team_key": "470.l.165433.t.6",
+    "player_key": "470.p.40030",
+    "player_name": "C.J. Stroud",
+    "display_position": "QB",
+    "points": 14.06
+  },
+  {
+    "week": 16,
+    "team_key": "470.l.165433.t.6",
+    "player_key": "470.p.40095",
+    "player_name": "Tank Bigsby",
+    "display_position": "RB",
+    "points": 12.7
+  },
+  {
+    "week": 16,
+    "team_key": "470.l.165433.t.6",
+    "player_key": "470.p.31945",
+    "player_name": "Justice Hill",
+    "display_position": "RB",
+    "points": 16.8
+  },
+  {
+    "week": 16,
+    "team_key": "470.l.165433.t.6",
+    "player_key": "470.p.33394",
+    "player_name": "Jaylen Waddle",
+    "display_position": "WR",
+    "points": 7.4
+  },
+  {
+    "week": 16,
+    "team_key": "470.l.165433.t.6",
+    "player_key": "470.p.42791",
+    "player_name": "Reggie Virgil",
+    "display_position": "WR",
+    "points": 3.5
+  },
+  {
+    "week": 16,
+    "team_key": "470.l.165433.t.6",
+    "player_key": "470.p.30259",
+    "player_name": "George Kittle",
+    "display_position": "TE",
+    "points": 3.7
+  },
+  {
+    "week": 16,
+    "team_key": "470.l.165433.t.6",
+    "player_key": "470.p.34107",
+    "player_name": "Tyler Allgeier",
+    "display_position": "RB",
+    "points": 14.5
+  },
+  {
+    "week": 16,
+    "team_key": "470.l.165433.t.6",
+    "player_key": "470.p.40533",
+    "player_name": "Tommy DeVito",
+    "display_position": "QB",
+    "points": 1.96
+  },
+  {
+    "week": 16,
+    "team_key": "470.l.165433.t.6",
+    "player_key": "470.p.42706",
+    "player_name": "Ted Hurst III",
+    "display_position": "WR",
+    "points": 7.6
+  },
+  {
+    "week": 16,
+    "team_key": "470.l.165433.t.6",
+    "player_key": "470.p.42625",
+    "player_name": "Jeremiyah Love",
+    "display_position": "RB",
+    "points": 12.3
+  },
+  {
+    "week": 16,
+    "team_key": "470.l.165433.t.6",
+    "player_key": "470.p.31019",
+    "player_name": "Dallas Goedert",
+    "display_position": "TE",
+    "points": 5.4
+  },
+  {
+    "week": 16,
+    "team_key": "470.l.165433.t.6",
+    "player_key": "470.p.40220",
+    "player_name": "Tanner McKee",
+    "display_position": "QB",
+    "points": 5.26
+  },
+  {
+    "week": 16,
+    "team_key": "470.l.165433.t.6",
+    "player_key": "470.p.41048",
+    "player_name": "Tyrone Tracy Jr.",
+    "display_position": "RB",
+    "points": 5.8
+  },
+  {
+    "week": 16,
+    "team_key": "470.l.165433.t.6",
+    "player_key": "470.p.30161",
+    "player_name": "Joe Mixon",
+    "display_position": "RB",
+    "points": 2.2
+  },
+  {
+    "week": 16,
+    "team_key": "470.l.165433.t.6",
+    "player_key": "470.p.32417",
+    "player_name": "Chase McLaughlin",
+    "display_position": "K",
+    "points": 16.0
+  },
+  {
+    "week": 16,
+    "team_key": "470.l.165433.t.6",
+    "player_key": "470.p.100027",
+    "player_name": "Buccaneers",
+    "display_position": "DEF",
+    "points": 10.0
+  },
+  {
+    "week": 16,
+    "team_key": "470.l.165433.t.13",
+    "player_key": "470.p.42623",
+    "player_name": "Fernando Mendoza",
+    "display_position": "QB",
+    "points": 11.24
+  },
+  {
+    "week": 16,
+    "team_key": "470.l.165433.t.13",
+    "player_key": "470.p.30227",
+    "player_name": "Samaje Perine",
+    "display_position": "RB",
+    "points": 30.1
+  },
+  {
+    "week": 16,
+    "team_key": "470.l.165433.t.13",
+    "player_key": "470.p.41791",
+    "player_name": "Ashton Jeanty",
+    "display_position": "RB",
+    "points": 22.7
+  },
+  {
+    "week": 16,
+    "team_key": "470.l.165433.t.13",
+    "player_key": "470.p.33393",
+    "player_name": "Ja'Marr Chase",
+    "display_position": "WR",
+    "points": 11.5
+  },
+  {
+    "week": 16,
+    "team_key": "470.l.165433.t.13",
+    "player_key": "470.p.27535",
+    "player_name": "Mike Evans",
+    "display_position": "WR",
+    "points": 0.0
+  },
+  {
+    "week": 16,
+    "team_key": "470.l.165433.t.13",
+    "player_key": "470.p.31107",
+    "player_name": "Dalton Schultz",
+    "display_position": "TE",
+    "points": 0.0
+  },
+  {
+    "week": 16,
+    "team_key": "470.l.165433.t.13",
+    "player_key": "470.p.41097",
+    "player_name": "Devaughn Vele",
+    "display_position": "WR",
+    "points": 2.6
+  },
+  {
+    "week": 16,
+    "team_key": "470.l.165433.t.13",
+    "player_key": "470.p.29369",
+    "player_name": "Dak Prescott",
+    "display_position": "QB",
+    "points": 21.88
+  },
+  {
+    "week": 16,
+    "team_key": "470.l.165433.t.13",
+    "player_key": "470.p.41840",
+    "player_name": "Tre' Harris",
+    "display_position": "WR",
+    "points": 0.0
+  },
+  {
+    "week": 16,
+    "team_key": "470.l.165433.t.13",
+    "player_key": "470.p.42712",
+    "player_name": "Kaelon Black",
+    "display_position": "RB",
+    "points": 1.0
+  },
+  {
+    "week": 16,
+    "team_key": "470.l.165433.t.13",
+    "player_key": "470.p.40138",
+    "player_name": "Aidan O'Connell",
+    "display_position": "QB",
+    "points": 0.0
+  },
+  {
+    "week": 16,
+    "team_key": "470.l.165433.t.13",
+    "player_key": "470.p.40707",
+    "player_name": "Emanuel Wilson",
+    "display_position": "RB",
+    "points": 12.9
+  },
+  {
+    "week": 16,
+    "team_key": "470.l.165433.t.13",
+    "player_key": "470.p.34100",
+    "player_name": "Sam Howell",
+    "display_position": "QB",
+    "points": 0.0
+  },
+  {
+    "week": 16,
+    "team_key": "470.l.165433.t.13",
+    "player_key": "470.p.40819",
+    "player_name": "Brandon Aubrey",
+    "display_position": "K",
+    "points": 8.0
+  },
+  {
+    "week": 16,
+    "team_key": "470.l.165433.t.13",
+    "player_key": "470.p.100012",
+    "player_name": "Chiefs",
+    "display_position": "DEF",
+    "points": 14.0
+  },
+  {
+    "week": 16,
+    "team_key": "470.l.165433.t.13",
+    "player_key": "470.p.100019",
+    "player_name": "Giants",
+    "display_position": "DEF",
+    "points": 8.0
+  },
+  {
+    "week": 16,
+    "team_key": "470.l.165433.t.4",
+    "player_key": "470.p.41043",
+    "player_name": "Spencer Rattler",
+    "display_position": "QB",
+    "points": 24.52
+  },
+  {
+    "week": 16,
+    "team_key": "470.l.165433.t.4",
+    "player_key": "470.p.33508",
+    "player_name": "Rhamondre Stevenson",
+    "display_position": "RB",
+    "points": 6.4
+  },
+  {
+    "week": 16,
+    "team_key": "470.l.165433.t.4",
+    "player_key": "470.p.41983",
+    "player_name": "Tahj Brooks",
+    "display_position": "RB",
+    "points": 3.0
+  },
+  {
+    "week": 16,
+    "team_key": "470.l.165433.t.4",
+    "player_key": "470.p.40126",
+    "player_name": "Josh Downs",
+    "display_position": "WR",
+    "points": 5.2
+  },
+  {
+    "week": 16,
+    "team_key": "470.l.165433.t.4",
+    "player_key": "470.p.42661",
+    "player_name": "Denzel Boston",
+    "display_position": "WR",
+    "points": 16.4
+  },
+  {
+    "week": 16,
+    "team_key": "470.l.165433.t.4",
+    "player_key": "470.p.33113",
+    "player_name": "Juwan Johnson",
+    "display_position": "TE",
+    "points": 10.7
+  },
+  {
+    "week": 16,
+    "team_key": "470.l.165433.t.4",
+    "player_key": "470.p.33971",
+    "player_name": "Jahan Dotson",
+    "display_position": "WR",
+    "points": 10.2
+  },
+  {
+    "week": 16,
+    "team_key": "470.l.165433.t.4",
+    "player_key": "470.p.42687",
+    "player_name": "Carson Beck",
+    "display_position": "QB",
+    "points": 3.04
+  },
+  {
+    "week": 16,
+    "team_key": "470.l.165433.t.4",
+    "player_key": "470.p.41087",
+    "player_name": "Ryan Flournoy",
+    "display_position": "WR",
+    "points": 0.0
+  },
+  {
+    "week": 16,
+    "team_key": "470.l.165433.t.4",
+    "player_key": "470.p.40196",
+    "player_name": "Chase Brown",
+    "display_position": "RB",
+    "points": 0.0
+  },
+  {
+    "week": 16,
+    "team_key": "470.l.165433.t.4",
+    "player_key": "470.p.42813",
+    "player_name": "Josh Cameron",
+    "display_position": "WR",
+    "points": 0.0
+  },
+  {
+    "week": 16,
+    "team_key": "470.l.165433.t.4",
+    "player_key": "470.p.40954",
+    "player_name": "Jalen McMillan",
+    "display_position": "WR",
+    "points": 0.0
+  },
+  {
+    "week": 16,
+    "team_key": "470.l.165433.t.4",
+    "player_key": "470.p.42386",
+    "player_name": "Corey Kiner",
+    "display_position": "RB",
+    "points": 2.4
+  },
+  {
+    "week": 16,
+    "team_key": "470.l.165433.t.4",
+    "player_key": "470.p.34344",
+    "player_name": "Cameron Dicker",
+    "display_position": "K",
+    "points": 10.0
+  },
+  {
+    "week": 16,
+    "team_key": "470.l.165433.t.4",
+    "player_key": "470.p.100024",
+    "player_name": "Chargers",
+    "display_position": "DEF",
+    "points": 11.0
+  },
+  {
+    "week": 16,
+    "team_key": "470.l.165433.t.4",
+    "player_key": "470.p.100005",
+    "player_name": "Browns",
+    "display_position": "DEF",
+    "points": 17.0
+  },
+  {
+    "week": 17,
+    "team_key": "470.l.165433.t.15",
+    "player_key": "470.p.32671",
+    "player_name": "Joe Burrow",
+    "display_position": "QB",
+    "points": 0.0,
+    "season_points": 340.92
+  },
+  {
+    "week": 17,
+    "team_key": "470.l.165433.t.15",
+    "player_key": "470.p.33996",
+    "player_name": "Kenneth Walker III",
+    "display_position": "RB",
+    "points": 0.0,
+    "season_points": 249.8
+  },
+  {
+    "week": 17,
+    "team_key": "470.l.165433.t.15",
+    "player_key": "470.p.32711",
+    "player_name": "Jonathan Taylor",
+    "display_position": "RB",
+    "points": 0.0,
+    "season_points": 229.6
+  },
+  {
+    "week": 17,
+    "team_key": "470.l.165433.t.15",
+    "player_key": "470.p.42669",
+    "player_name": "Germie Bernard",
+    "display_position": "WR",
+    "points": 0.0,
+    "season_points": 84.4
+  },
+  {
+    "week": 17,
+    "team_key": "470.l.165433.t.15",
+    "player_key": "470.p.26699",
+    "player_name": "Keenan Allen",
+    "display_position": "WR",
+    "points": 0.0,
+    "season_points": 114.8
+  },
+  {
+    "week": 17,
+    "team_key": "470.l.165433.t.15",
+    "player_key": "470.p.34010",
+    "player_name": "Trey McBride",
+    "display_position": "TE",
+    "points": 0.0,
+    "season_points": 183.7
+  },
+  {
+    "week": 17,
     "team_key": "470.l.165433.t.15",
     "player_key": "470.p.40915",
     "player_name": "Adonai Mitchell",
@@ -30783,25 +32831,25 @@
     "season_points": 78.4
   },
   {
-    "week": 16,
+    "week": 17,
     "team_key": "470.l.165433.t.15",
     "player_key": "470.p.41989",
     "player_name": "Will Howard",
     "display_position": "QB",
     "points": 0.0,
-    "season_points": 0.0
+    "season_points": 0.64
   },
   {
-    "week": 16,
+    "week": 17,
     "team_key": "470.l.165433.t.15",
-    "player_key": "470.p.26699",
-    "player_name": "Keenan Allen",
+    "player_key": "470.p.31868",
+    "player_name": "Deebo Samuel Sr.",
     "display_position": "WR",
     "points": 0.0,
-    "season_points": 103.4
+    "season_points": 115.6
   },
   {
-    "week": 16,
+    "week": 17,
     "team_key": "470.l.165433.t.15",
     "player_key": "470.p.31046",
     "player_name": "Mason Rudolph",
@@ -30810,16 +32858,16 @@
     "season_points": 50.5
   },
   {
-    "week": 16,
+    "week": 17,
     "team_key": "470.l.165433.t.15",
     "player_key": "470.p.42630",
     "player_name": "Jordyn Tyson",
     "display_position": "WR",
     "points": 0.0,
-    "season_points": 44.0
+    "season_points": 55.6
   },
   {
-    "week": 16,
+    "week": 17,
     "team_key": "470.l.165433.t.15",
     "player_key": "470.p.33443",
     "player_name": "Pat Freiermuth",
@@ -30828,115 +32876,115 @@
     "season_points": 109.0
   },
   {
-    "week": 16,
+    "week": 17,
     "team_key": "470.l.165433.t.15",
     "player_key": "470.p.42859",
     "player_name": "Seth McGowan",
     "display_position": "RB",
     "points": 0.0,
-    "season_points": 56.7
+    "season_points": 60.3
   },
   {
-    "week": 16,
+    "week": 17,
     "team_key": "470.l.165433.t.15",
     "player_key": "470.p.42086",
     "player_name": "Josh Williams",
     "display_position": "RB",
     "points": 0.0,
-    "season_points": 12.4
+    "season_points": 12.9
   },
   {
-    "week": 16,
+    "week": 17,
     "team_key": "470.l.165433.t.15",
     "player_key": "470.p.32858",
     "player_name": "Tyler Bass",
     "display_position": "K",
     "points": 0.0,
-    "season_points": 132.0
+    "season_points": 138.0
   },
   {
-    "week": 16,
+    "week": 17,
     "team_key": "470.l.165433.t.15",
     "player_key": "470.p.100020",
     "player_name": "Jets",
     "display_position": "DEF",
     "points": 0.0,
-    "season_points": 94.0
+    "season_points": 109.0
   },
   {
-    "week": 16,
+    "week": 17,
     "team_key": "470.l.165433.t.1",
     "player_key": "470.p.40896",
     "player_name": "Jayden Daniels",
     "display_position": "QB",
     "points": 0.0,
-    "season_points": 193.96
+    "season_points": 207.38
   },
   {
-    "week": 16,
+    "week": 17,
     "team_key": "470.l.165433.t.1",
     "player_key": "470.p.31960",
     "player_name": "Tony Pollard",
     "display_position": "RB",
     "points": 0.0,
-    "season_points": 202.4
+    "season_points": 220.4
   },
   {
-    "week": 16,
+    "week": 17,
     "team_key": "470.l.165433.t.1",
     "player_key": "470.p.32705",
     "player_name": "D'Andre Swift",
     "display_position": "RB",
     "points": 0.0,
-    "season_points": 196.4
+    "season_points": 217.4
   },
   {
-    "week": 16,
+    "week": 17,
     "team_key": "470.l.165433.t.1",
     "player_key": "470.p.33989",
     "player_name": "Christian Watson",
     "display_position": "WR",
     "points": 0.0,
-    "season_points": 218.8
+    "season_points": 226.86
   },
   {
-    "week": 16,
+    "week": 17,
     "team_key": "470.l.165433.t.1",
     "player_key": "470.p.40234",
     "player_name": "Parker Washington",
     "display_position": "WR",
     "points": 0.0,
-    "season_points": 139.9
+    "season_points": 140.8
   },
   {
-    "week": 16,
+    "week": 17,
     "team_key": "470.l.165433.t.1",
     "player_key": "470.p.33471",
     "player_name": "Tommy Tremble",
     "display_position": "TE",
     "points": 0.0,
-    "season_points": 99.7
+    "season_points": 99.6
   },
   {
-    "week": 16,
+    "week": 17,
     "team_key": "470.l.165433.t.1",
     "player_key": "470.p.29279",
     "player_name": "Derrick Henry",
     "display_position": "RB",
     "points": 0.0,
-    "season_points": 199.48
+    "season_points": 199.88
   },
   {
-    "week": 16,
+    "week": 17,
     "team_key": "470.l.165433.t.1",
     "player_key": "470.p.30971",
     "player_name": "Baker Mayfield",
     "display_position": "QB",
     "points": 0.0,
-    "season_points": 144.36
+    "season_points": 158.44
   },
   {
-    "week": 16,
+    "week": 17,
     "team_key": "470.l.165433.t.1",
     "player_key": "470.p.42626",
     "player_name": "Carnell Tate",
@@ -30945,16 +32993,16 @@
     "season_points": 142.7
   },
   {
-    "week": 16,
+    "week": 17,
     "team_key": "470.l.165433.t.1",
     "player_key": "470.p.42652",
     "player_name": "Omar Cooper Jr.",
     "display_position": "WR",
     "points": 0.0,
-    "season_points": 57.9
+    "season_points": 72.1
   },
   {
-    "week": 16,
+    "week": 17,
     "team_key": "470.l.165433.t.1",
     "player_key": "470.p.42919",
     "player_name": "Jalon Daniels",
@@ -30963,7 +33011,7 @@
     "season_points": 39.54
   },
   {
-    "week": 16,
+    "week": 17,
     "team_key": "470.l.165433.t.1",
     "player_key": "470.p.28390",
     "player_name": "Marcus Mariota",
@@ -30972,79 +33020,79 @@
     "season_points": 54.62
   },
   {
-    "week": 16,
+    "week": 17,
     "team_key": "470.l.165433.t.1",
     "player_key": "470.p.34062",
     "player_name": "Cade Otton",
     "display_position": "TE",
     "points": 0.0,
-    "season_points": 71.4
+    "season_points": 75.0
   },
   {
-    "week": 16,
+    "week": 17,
     "team_key": "470.l.165433.t.1",
     "player_key": "470.p.31906",
     "player_name": "Devin Singletary",
     "display_position": "RB",
     "points": 0.0,
-    "season_points": 50.6
+    "season_points": 51.6
   },
   {
-    "week": 16,
+    "week": 17,
     "team_key": "470.l.165433.t.1",
     "player_key": "470.p.33537",
     "player_name": "Evan McPherson",
     "display_position": "K",
     "points": 0.0,
-    "season_points": 130.0
+    "season_points": 143.0
   },
   {
-    "week": 16,
+    "week": 17,
     "team_key": "470.l.165433.t.1",
     "player_key": "470.p.100025",
     "player_name": "49ers",
     "display_position": "DEF",
     "points": 0.0,
-    "season_points": 131.0
+    "season_points": 136.0
   },
   {
-    "week": 16,
+    "week": 17,
     "team_key": "470.l.165433.t.16",
     "player_key": "470.p.40875",
     "player_name": "Bo Nix",
     "display_position": "QB",
     "points": 0.0,
-    "season_points": 213.38
+    "season_points": 231.82
   },
   {
-    "week": 16,
+    "week": 17,
     "team_key": "470.l.165433.t.16",
     "player_key": "470.p.40962",
     "player_name": "Blake Corum",
     "display_position": "RB",
     "points": 0.0,
-    "season_points": 182.5
+    "season_points": 196.5
   },
   {
-    "week": 16,
+    "week": 17,
     "team_key": "470.l.165433.t.16",
     "player_key": "470.p.33423",
     "player_name": "Javonte Williams",
     "display_position": "RB",
     "points": 0.0,
-    "season_points": 224.1
+    "season_points": 229.5
   },
   {
-    "week": 16,
+    "week": 17,
     "team_key": "470.l.165433.t.16",
     "player_key": "470.p.33966",
     "player_name": "Chris Olave",
     "display_position": "WR",
     "points": 0.0,
-    "season_points": 192.4
+    "season_points": 207.8
   },
   {
-    "week": 16,
+    "week": 17,
     "team_key": "470.l.165433.t.16",
     "player_key": "470.p.33963",
     "player_name": "Drake London",
@@ -31053,43 +33101,52 @@
     "season_points": 168.7
   },
   {
-    "week": 16,
+    "week": 17,
     "team_key": "470.l.165433.t.16",
     "player_key": "470.p.41905",
     "player_name": "Gunnar Helm",
     "display_position": "TE",
     "points": 0.0,
-    "season_points": 63.1
+    "season_points": 64.3
   },
   {
-    "week": 16,
+    "week": 17,
     "team_key": "470.l.165433.t.16",
     "player_key": "470.p.40908",
     "player_name": "Ladd McConkey",
     "display_position": "WR",
     "points": 0.0,
-    "season_points": 98.1
+    "season_points": 105.8
   },
   {
-    "week": 16,
+    "week": 17,
     "team_key": "470.l.165433.t.16",
     "player_key": "470.p.29325",
     "player_name": "Jacoby Brissett",
     "display_position": "QB",
     "points": 0.0,
-    "season_points": 187.5
+    "season_points": 200.48
   },
   {
-    "week": 16,
+    "week": 17,
     "team_key": "470.l.165433.t.16",
-    "player_key": "470.p.34085",
-    "player_name": "Jake Ferguson",
-    "display_position": "TE",
+    "player_key": "470.p.40084",
+    "player_name": "Rashee Rice",
+    "display_position": "WR",
     "points": 0.0,
-    "season_points": 45.1
+    "season_points": 104.1
   },
   {
-    "week": 16,
+    "week": 17,
+    "team_key": "470.l.165433.t.16",
+    "player_key": "470.p.34320",
+    "player_name": "Jordan Mason",
+    "display_position": "RB",
+    "points": 0.0,
+    "season_points": 81.8
+  },
+  {
+    "week": 17,
     "team_key": "470.l.165433.t.16",
     "player_key": "470.p.40993",
     "player_name": "Bucky Irving",
@@ -31098,25 +33155,7 @@
     "season_points": 221.4
   },
   {
-    "week": 16,
-    "team_key": "470.l.165433.t.16",
-    "player_key": "470.p.34320",
-    "player_name": "Jordan Mason",
-    "display_position": "RB",
-    "points": 0.0,
-    "season_points": 74.3
-  },
-  {
-    "week": 16,
-    "team_key": "470.l.165433.t.16",
-    "player_key": "470.p.40084",
-    "player_name": "Rashee Rice",
-    "display_position": "WR",
-    "points": 0.0,
-    "season_points": 88.5
-  },
-  {
-    "week": 16,
+    "week": 17,
     "team_key": "470.l.165433.t.16",
     "player_key": "470.p.31965",
     "player_name": "Jarrett Stidham",
@@ -31125,133 +33164,142 @@
     "season_points": 0.36
   },
   {
-    "week": 16,
+    "week": 17,
+    "team_key": "470.l.165433.t.16",
+    "player_key": "470.p.41371",
+    "player_name": "Brevyn Spann-Ford",
+    "display_position": "TE",
+    "points": 0.0,
+    "season_points": 58.0
+  },
+  {
+    "week": 17,
     "team_key": "470.l.165433.t.16",
     "player_key": "470.p.31199",
     "player_name": "Jason Sanders",
     "display_position": "K",
     "points": 0.0,
-    "season_points": 149.0
+    "season_points": 159.0
   },
   {
-    "week": 16,
+    "week": 17,
     "team_key": "470.l.165433.t.16",
     "player_key": "470.p.100018",
     "player_name": "Saints",
     "display_position": "DEF",
     "points": 0.0,
-    "season_points": 81.0
+    "season_points": 94.0
   },
   {
-    "week": 16,
+    "week": 17,
     "team_key": "470.l.165433.t.16",
     "player_key": "470.p.100003",
     "player_name": "Bears",
     "display_position": "DEF",
     "points": 0.0,
-    "season_points": 122.0
+    "season_points": 129.0
   },
   {
-    "week": 16,
+    "week": 17,
     "team_key": "470.l.165433.t.8",
     "player_key": "470.p.34218",
     "player_name": "Brock Purdy",
     "display_position": "QB",
     "points": 0.0,
-    "season_points": 302.54
+    "season_points": 307.18
   },
   {
-    "week": 16,
+    "week": 17,
     "team_key": "470.l.165433.t.8",
     "player_key": "470.p.34120",
     "player_name": "Kyren Williams",
     "display_position": "RB",
     "points": 0.0,
-    "season_points": 177.7
+    "season_points": 185.3
   },
   {
-    "week": 16,
+    "week": 17,
     "team_key": "470.l.165433.t.8",
     "player_key": "470.p.40742",
     "player_name": "Sean Tucker",
     "display_position": "RB",
     "points": 0.0,
-    "season_points": 45.1
+    "season_points": 65.5
   },
   {
-    "week": 16,
+    "week": 17,
     "team_key": "470.l.165433.t.8",
     "player_key": "470.p.40899",
     "player_name": "Malik Nabers",
     "display_position": "WR",
     "points": 0.0,
-    "season_points": 165.1
+    "season_points": 170.2
   },
   {
-    "week": 16,
+    "week": 17,
     "team_key": "470.l.165433.t.8",
     "player_key": "470.p.40041",
     "player_name": "Jaxon Smith-Njigba",
     "display_position": "WR",
     "points": 0.0,
-    "season_points": 304.76
+    "season_points": 327.46
   },
   {
-    "week": 16,
+    "week": 17,
     "team_key": "470.l.165433.t.8",
     "player_key": "470.p.31012",
     "player_name": "Mike Gesicki",
     "display_position": "TE",
     "points": 0.0,
-    "season_points": 90.5
+    "season_points": 98.1
   },
   {
-    "week": 16,
+    "week": 17,
     "team_key": "470.l.165433.t.8",
     "player_key": "470.p.42693",
     "player_name": "Antonio Williams",
     "display_position": "WR",
     "points": 0.0,
-    "season_points": 93.1
+    "season_points": 111.9
   },
   {
-    "week": 16,
+    "week": 17,
     "team_key": "470.l.165433.t.8",
     "player_key": "470.p.34099",
     "player_name": "Chig Okonkwo",
     "display_position": "TE",
     "points": 0.0,
-    "season_points": 57.5
+    "season_points": 61.1
   },
   {
-    "week": 16,
+    "week": 17,
     "team_key": "470.l.165433.t.8",
     "player_key": "470.p.42368",
     "player_name": "Xavier Restrepo",
     "display_position": "WR",
     "points": 0.0,
-    "season_points": 29.7
+    "season_points": 34.7
   },
   {
-    "week": 16,
+    "week": 17,
     "team_key": "470.l.165433.t.8",
     "player_key": "470.p.42796",
     "player_name": "Emmett Johnson",
     "display_position": "RB",
     "points": 0.0,
-    "season_points": 132.6
+    "season_points": 136.9
   },
   {
-    "week": 16,
+    "week": 17,
     "team_key": "470.l.165433.t.8",
     "player_key": "470.p.40641",
     "player_name": "Keaton Mitchell",
     "display_position": "RB",
     "points": 0.0,
-    "season_points": 45.3
+    "season_points": 46.0
   },
   {
-    "week": 16,
+    "week": 17,
     "team_key": "470.l.165433.t.8",
     "player_key": "470.p.40889",
     "player_name": "Michael Penix Jr.",
@@ -31260,7 +33308,7 @@
     "season_points": 125.3
   },
   {
-    "week": 16,
+    "week": 17,
     "team_key": "470.l.165433.t.8",
     "player_key": "470.p.41058",
     "player_name": "Malik Washington",
@@ -31269,7 +33317,7 @@
     "season_points": 79.06
   },
   {
-    "week": 16,
+    "week": 17,
     "team_key": "470.l.165433.t.8",
     "player_key": "470.p.32695",
     "player_name": "Brandon Aiyuk",
@@ -31278,268 +33326,268 @@
     "season_points": 0.0
   },
   {
-    "week": 16,
+    "week": 17,
     "team_key": "470.l.165433.t.8",
     "player_key": "470.p.42262",
     "player_name": "Ryan Fitzgerald",
     "display_position": "K",
     "points": 0.0,
-    "season_points": 101.0
+    "season_points": 102.0
   },
   {
-    "week": 16,
+    "week": 17,
     "team_key": "470.l.165433.t.8",
     "player_key": "470.p.100013",
     "player_name": "Raiders",
     "display_position": "DEF",
     "points": 0.0,
-    "season_points": 80.0
+    "season_points": 94.0
   },
   {
-    "week": 16,
+    "week": 17,
     "team_key": "470.l.165433.t.3",
     "player_key": "470.p.30977",
     "player_name": "Josh Allen",
     "display_position": "QB",
     "points": 0.0,
-    "season_points": 341.58
+    "season_points": 367.72
   },
   {
-    "week": 16,
+    "week": 17,
     "team_key": "470.l.165433.t.3",
     "player_key": "470.p.42730",
     "player_name": "Jonah Coleman",
     "display_position": "RB",
     "points": 0.0,
-    "season_points": 142.9
+    "season_points": 149.6
   },
   {
-    "week": 16,
+    "week": 17,
     "team_key": "470.l.165433.t.3",
     "player_key": "470.p.30121",
     "player_name": "Christian McCaffrey",
     "display_position": "RB",
     "points": 0.0,
-    "season_points": 281.9
+    "season_points": 289.1
   },
   {
-    "week": 16,
+    "week": 17,
     "team_key": "470.l.165433.t.3",
     "player_key": "470.p.32692",
     "player_name": "Justin Jefferson",
     "display_position": "WR",
     "points": 0.0,
-    "season_points": 174.8
+    "season_points": 183.7
   },
   {
-    "week": 16,
+    "week": 17,
     "team_key": "470.l.165433.t.3",
     "player_key": "470.p.41793",
     "player_name": "Tetairoa McMillan",
     "display_position": "WR",
     "points": 0.0,
-    "season_points": 200.4
+    "season_points": 217.1
   },
   {
-    "week": 16,
-    "team_key": "470.l.165433.t.3",
-    "player_key": "470.p.32803",
-    "player_name": "Colby Parkinson",
-    "display_position": "TE",
-    "points": 0.0,
-    "season_points": 51.9
-  },
-  {
-    "week": 16,
-    "team_key": "470.l.165433.t.3",
-    "player_key": "470.p.30295",
-    "player_name": "Aaron Jones Sr.",
-    "display_position": "RB",
-    "points": 0.0,
-    "season_points": 141.5
-  },
-  {
-    "week": 16,
-    "team_key": "470.l.165433.t.3",
-    "player_key": "470.p.40905",
-    "player_name": "J.J. McCarthy",
-    "display_position": "QB",
-    "points": 0.0,
-    "season_points": 118.62
-  },
-  {
-    "week": 16,
-    "team_key": "470.l.165433.t.3",
-    "player_key": "470.p.32231",
-    "player_name": "Jakobi Meyers",
-    "display_position": "WR",
-    "points": 0.0,
-    "season_points": 119.1
-  },
-  {
-    "week": 16,
+    "week": 17,
     "team_key": "470.l.165433.t.3",
     "player_key": "470.p.41795",
     "player_name": "Colston Loveland",
     "display_position": "TE",
     "points": 0.0,
-    "season_points": 74.2
+    "season_points": 77.9
   },
   {
-    "week": 16,
+    "week": 17,
     "team_key": "470.l.165433.t.3",
     "player_key": "470.p.42025",
     "player_name": "Kyle Monangai",
     "display_position": "RB",
     "points": 0.0,
-    "season_points": 109.4
+    "season_points": 116.7
   },
   {
-    "week": 16,
+    "week": 17,
+    "team_key": "470.l.165433.t.3",
+    "player_key": "470.p.40905",
+    "player_name": "J.J. McCarthy",
+    "display_position": "QB",
+    "points": 0.0,
+    "season_points": 130.4
+  },
+  {
+    "week": 17,
+    "team_key": "470.l.165433.t.3",
+    "player_key": "470.p.32803",
+    "player_name": "Colby Parkinson",
+    "display_position": "TE",
+    "points": 0.0,
+    "season_points": 56.9
+  },
+  {
+    "week": 17,
+    "team_key": "470.l.165433.t.3",
+    "player_key": "470.p.30295",
+    "player_name": "Aaron Jones Sr.",
+    "display_position": "RB",
+    "points": 0.0,
+    "season_points": 152.5
+  },
+  {
+    "week": 17,
+    "team_key": "470.l.165433.t.3",
+    "player_key": "470.p.32231",
+    "player_name": "Jakobi Meyers",
+    "display_position": "WR",
+    "points": 0.0,
+    "season_points": 132.7
+  },
+  {
+    "week": 17,
     "team_key": "470.l.165433.t.3",
     "player_key": "470.p.41006",
     "player_name": "Sione Vaki",
     "display_position": "RB",
     "points": 0.0,
-    "season_points": 43.3
+    "season_points": 47.5
   },
   {
-    "week": 16,
+    "week": 17,
     "team_key": "470.l.165433.t.3",
     "player_key": "470.p.41804",
     "player_name": "Emeka Egbuka",
     "display_position": "WR",
     "points": 0.0,
-    "season_points": 99.9
+    "season_points": 118.8
   },
   {
-    "week": 16,
+    "week": 17,
     "team_key": "470.l.165433.t.3",
     "player_key": "470.p.40835",
     "player_name": "Jake Bates",
     "display_position": "K",
     "points": 0.0,
-    "season_points": 128.0
+    "season_points": 132.0
   },
   {
-    "week": 16,
+    "week": 17,
     "team_key": "470.l.165433.t.3",
     "player_key": "470.p.100033",
     "player_name": "Ravens",
     "display_position": "DEF",
     "points": 0.0,
-    "season_points": 81.0
+    "season_points": 89.0
   },
   {
-    "week": 16,
+    "week": 17,
     "team_key": "470.l.165433.t.3",
-    "player_key": "470.p.100023",
-    "player_name": "Steelers",
+    "player_key": "470.p.100014",
+    "player_name": "Rams",
     "display_position": "DEF",
     "points": 0.0,
-    "season_points": 134.0
+    "season_points": 102.0
   },
   {
-    "week": 16,
+    "week": 17,
     "team_key": "470.l.165433.t.10",
     "player_key": "470.p.29235",
     "player_name": "Jared Goff",
     "display_position": "QB",
     "points": 0.0,
-    "season_points": 256.7
+    "season_points": 269.7
   },
   {
-    "week": 16,
+    "week": 17,
     "team_key": "470.l.165433.t.10",
     "player_key": "470.p.33413",
     "player_name": "Travis Etienne Jr.",
     "display_position": "RB",
     "points": 0.0,
-    "season_points": 86.5
+    "season_points": 92.7
   },
   {
-    "week": 16,
+    "week": 17,
     "team_key": "470.l.165433.t.10",
     "player_key": "470.p.41807",
     "player_name": "Omarion Hampton",
     "display_position": "RB",
     "points": 0.0,
-    "season_points": 132.3
+    "season_points": 142.1
   },
   {
-    "week": 16,
+    "week": 17,
     "team_key": "470.l.165433.t.10",
     "player_key": "470.p.33500",
     "player_name": "Amon-Ra St. Brown",
     "display_position": "WR",
     "points": 0.0,
-    "season_points": 215.4
+    "season_points": 228.3
   },
   {
-    "week": 16,
+    "week": 17,
     "team_key": "470.l.165433.t.10",
     "player_key": "470.p.40039",
     "player_name": "Zay Flowers",
     "display_position": "WR",
     "points": 0.0,
-    "season_points": 170.5
+    "season_points": 178.9
   },
   {
-    "week": 16,
+    "week": 17,
     "team_key": "470.l.165433.t.10",
     "player_key": "470.p.29269",
     "player_name": "Hunter Henry",
     "display_position": "TE",
     "points": 0.0,
-    "season_points": 102.2
+    "season_points": 104.9
   },
   {
-    "week": 16,
+    "week": 17,
     "team_key": "470.l.165433.t.10",
     "player_key": "470.p.42035",
     "player_name": "Konata Mumpfield",
     "display_position": "WR",
     "points": 0.0,
-    "season_points": 72.1
+    "season_points": 82.4
   },
   {
-    "week": 16,
+    "week": 17,
     "team_key": "470.l.165433.t.10",
     "player_key": "470.p.41786",
     "player_name": "Cam Ward",
     "display_position": "QB",
     "points": 0.0,
-    "season_points": 238.7
+    "season_points": 248.2
   },
   {
-    "week": 16,
+    "week": 17,
     "team_key": "470.l.165433.t.10",
     "player_key": "470.p.41969",
     "player_name": "Ollie Gordon II",
     "display_position": "RB",
     "points": 0.0,
-    "season_points": 116.7
+    "season_points": 131.0
   },
   {
-    "week": 16,
+    "week": 17,
     "team_key": "470.l.165433.t.10",
     "player_key": "470.p.40981",
     "player_name": "Braelon Allen",
     "display_position": "RB",
     "points": 0.0,
-    "season_points": 144.3
+    "season_points": 163.8
   },
   {
-    "week": 16,
+    "week": 17,
     "team_key": "470.l.165433.t.10",
     "player_key": "470.p.42744",
     "player_name": "Mike Washington Jr.",
     "display_position": "RB",
     "points": 0.0,
-    "season_points": 57.6
+    "season_points": 60.8
   },
   {
-    "week": 16,
+    "week": 17,
     "team_key": "470.l.165433.t.10",
     "player_key": "470.p.42801",
     "player_name": "Cole Payton",
@@ -31548,160 +33596,160 @@
     "season_points": 0.0
   },
   {
-    "week": 16,
+    "week": 17,
     "team_key": "470.l.165433.t.10",
     "player_key": "470.p.41019",
     "player_name": "Audric Estime",
     "display_position": "RB",
     "points": 0.0,
-    "season_points": 57.5
+    "season_points": 79.7
   },
   {
-    "week": 16,
+    "week": 17,
     "team_key": "470.l.165433.t.10",
     "player_key": "470.p.41499",
     "player_name": "Spencer Shrader",
     "display_position": "K",
     "points": 0.0,
-    "season_points": 138.0
+    "season_points": 140.0
   },
   {
-    "week": 16,
+    "week": 17,
     "team_key": "470.l.165433.t.10",
     "player_key": "470.p.100007",
     "player_name": "Broncos",
     "display_position": "DEF",
     "points": 0.0,
-    "season_points": 110.0
+    "season_points": 118.0
   },
   {
-    "week": 16,
+    "week": 17,
     "team_key": "470.l.165433.t.10",
     "player_key": "470.p.100002",
     "player_name": "Bills",
     "display_position": "DEF",
     "points": 0.0,
-    "season_points": 96.0
+    "season_points": 99.0
   },
   {
-    "week": 16,
+    "week": 17,
     "team_key": "470.l.165433.t.9",
     "player_key": "470.p.40900",
     "player_name": "Caleb Williams",
     "display_position": "QB",
     "points": 0.0,
-    "season_points": 227.06
+    "season_points": 234.46
   },
   {
-    "week": 16,
+    "week": 17,
     "team_key": "470.l.165433.t.9",
     "player_key": "470.p.34019",
     "player_name": "James Cook III",
     "display_position": "RB",
     "points": 0.0,
-    "season_points": 249.3
+    "season_points": 260.9
   },
   {
-    "week": 16,
+    "week": 17,
     "team_key": "470.l.165433.t.9",
     "player_key": "470.p.33991",
     "player_name": "Breece Hall",
     "display_position": "RB",
     "points": 0.0,
-    "season_points": 92.8
+    "season_points": 99.8
   },
   {
-    "week": 16,
+    "week": 17,
     "team_key": "470.l.165433.t.9",
     "player_key": "470.p.30994",
     "player_name": "DJ Moore",
     "display_position": "WR",
     "points": 0.0,
-    "season_points": 137.3
+    "season_points": 149.8
   },
   {
-    "week": 16,
+    "week": 17,
     "team_key": "470.l.165433.t.9",
     "player_key": "470.p.40901",
     "player_name": "Rome Odunze",
     "display_position": "WR",
     "points": 0.0,
-    "season_points": 151.4
+    "season_points": 160.0
   },
   {
-    "week": 16,
+    "week": 17,
     "team_key": "470.l.165433.t.9",
     "player_key": "470.p.26686",
     "player_name": "Travis Kelce",
     "display_position": "TE",
     "points": 0.0,
-    "season_points": 151.4
+    "season_points": 160.4
   },
   {
-    "week": 16,
+    "week": 17,
     "team_key": "470.l.165433.t.9",
     "player_key": "470.p.34095",
     "player_name": "Isaiah Likely",
     "display_position": "TE",
     "points": 0.0,
-    "season_points": 170.8
+    "season_points": 189.9
   },
   {
-    "week": 16,
+    "week": 17,
     "team_key": "470.l.165433.t.9",
     "player_key": "470.p.26662",
     "player_name": "Geno Smith",
     "display_position": "QB",
     "points": 0.0,
-    "season_points": 199.18
+    "season_points": 204.58
   },
   {
-    "week": 16,
+    "week": 17,
     "team_key": "470.l.165433.t.9",
     "player_key": "470.p.28534",
     "player_name": "Stefon Diggs",
     "display_position": "WR",
     "points": 0.0,
-    "season_points": 130.4
+    "season_points": 131.6
   },
   {
-    "week": 16,
+    "week": 17,
     "team_key": "470.l.165433.t.9",
     "player_key": "470.p.28442",
     "player_name": "Ameer Abdullah",
     "display_position": "RB",
     "points": 0.0,
-    "season_points": 25.4
+    "season_points": 32.6
   },
   {
-    "week": 16,
+    "week": 17,
     "team_key": "470.l.165433.t.9",
     "player_key": "470.p.32725",
     "player_name": "J.K. Dobbins",
     "display_position": "RB",
     "points": 0.0,
-    "season_points": 74.8
+    "season_points": 84.2
   },
   {
-    "week": 16,
+    "week": 17,
     "team_key": "470.l.165433.t.9",
     "player_key": "470.p.41904",
     "player_name": "Elic Ayomanor",
     "display_position": "WR",
     "points": 0.0,
-    "season_points": 89.3
+    "season_points": 95.0
   },
   {
-    "week": 16,
+    "week": 17,
     "team_key": "470.l.165433.t.9",
     "player_key": "470.p.42809",
     "player_name": "Kaytron Allen",
     "display_position": "RB",
     "points": 0.0,
-    "season_points": 19.5
+    "season_points": 28.0
   },
   {
-    "week": 16,
+    "week": 17,
     "team_key": "470.l.165433.t.9",
     "player_key": "470.p.41823",
     "player_name": "TreVeyon Henderson",
@@ -31710,133 +33758,106 @@
     "season_points": 31.3
   },
   {
-    "week": 16,
+    "week": 17,
     "team_key": "470.l.165433.t.9",
     "player_key": "470.p.32384",
     "player_name": "Joey Slye",
     "display_position": "K",
     "points": 0.0,
-    "season_points": 115.0
+    "season_points": 121.0
   },
   {
-    "week": 16,
+    "week": 17,
     "team_key": "470.l.165433.t.9",
     "player_key": "470.p.100004",
     "player_name": "Bengals",
     "display_position": "DEF",
     "points": 0.0,
-    "season_points": 101.0
+    "season_points": 113.0
   },
   {
-    "week": 16,
+    "week": 17,
     "team_key": "470.l.165433.t.5",
     "player_key": "470.p.25812",
     "player_name": "Kirk Cousins",
     "display_position": "QB",
     "points": 0.0,
-    "season_points": 262.32
+    "season_points": 276.66
   },
   {
-    "week": 16,
+    "week": 17,
     "team_key": "470.l.165433.t.5",
     "player_key": "470.p.41845",
     "player_name": "RJ Harvey",
     "display_position": "RB",
     "points": 0.0,
-    "season_points": 90.3
+    "season_points": 101.0
   },
   {
-    "week": 16,
+    "week": 17,
     "team_key": "470.l.165433.t.5",
-    "player_key": "470.p.33100",
-    "player_name": "Rico Dowdle",
+    "player_key": "470.p.34054",
+    "player_name": "Brian Robinson Jr.",
     "display_position": "RB",
     "points": 0.0,
-    "season_points": 61.9
+    "season_points": 60.6
   },
   {
-    "week": 16,
+    "week": 17,
     "team_key": "470.l.165433.t.5",
     "player_key": "470.p.33967",
     "player_name": "Jameson Williams",
     "display_position": "WR",
     "points": 0.0,
-    "season_points": 169.2
+    "season_points": 182.2
   },
   {
-    "week": 16,
+    "week": 17,
     "team_key": "470.l.165433.t.5",
     "player_key": "470.p.32703",
     "player_name": "Tee Higgins",
     "display_position": "WR",
     "points": 0.0,
-    "season_points": 180.9
+    "season_points": 187.7
   },
   {
-    "week": 16,
+    "week": 17,
     "team_key": "470.l.165433.t.5",
     "player_key": "470.p.40064",
     "player_name": "Sam LaPorta",
     "display_position": "TE",
     "points": 0.0,
-    "season_points": 109.7
+    "season_points": 113.7
   },
   {
-    "week": 16,
+    "week": 17,
     "team_key": "470.l.165433.t.5",
     "player_key": "470.p.33398",
     "player_name": "DeVonta Smith",
     "display_position": "WR",
     "points": 0.0,
-    "season_points": 132.0
+    "season_points": 137.9
   },
   {
-    "week": 16,
+    "week": 17,
     "team_key": "470.l.165433.t.5",
-    "player_key": "470.p.24822",
-    "player_name": "Andy Dalton",
-    "display_position": "QB",
-    "points": 0.0,
-    "season_points": 54.68
-  },
-  {
-    "week": 16,
-    "team_key": "470.l.165433.t.5",
-    "player_key": "470.p.30972",
-    "player_name": "Saquon Barkley",
+    "player_key": "470.p.33100",
+    "player_name": "Rico Dowdle",
     "display_position": "RB",
     "points": 0.0,
-    "season_points": 104.9
+    "season_points": 65.5
   },
   {
-    "week": 16,
+    "week": 17,
     "team_key": "470.l.165433.t.5",
-    "player_key": "470.p.40097",
-    "player_name": "Tank Dell",
+    "player_key": "470.p.42696",
+    "player_name": "Malachi Fields",
     "display_position": "WR",
     "points": 0.0,
-    "season_points": 58.0
+    "season_points": 83.3
   },
   {
-    "week": 16,
-    "team_key": "470.l.165433.t.5",
-    "player_key": "470.p.41971",
-    "player_name": "Kyle McCord",
-    "display_position": "QB",
-    "points": 0.0,
-    "season_points": 57.44
-  },
-  {
-    "week": 16,
-    "team_key": "470.l.165433.t.5",
-    "player_key": "470.p.42386",
-    "player_name": "Corey Kiner",
-    "display_position": "RB",
-    "points": 0.0,
-    "season_points": 41.2
-  },
-  {
-    "week": 16,
+    "week": 17,
     "team_key": "470.l.165433.t.5",
     "player_key": "470.p.27581",
     "player_name": "Davante Adams",
@@ -31845,7 +33866,25 @@
     "season_points": 87.0
   },
   {
-    "week": 16,
+    "week": 17,
+    "team_key": "470.l.165433.t.5",
+    "player_key": "470.p.24822",
+    "player_name": "Andy Dalton",
+    "display_position": "QB",
+    "points": 0.0,
+    "season_points": 54.68
+  },
+  {
+    "week": 17,
+    "team_key": "470.l.165433.t.5",
+    "player_key": "470.p.41971",
+    "player_name": "Kyle McCord",
+    "display_position": "QB",
+    "points": 0.0,
+    "season_points": 57.44
+  },
+  {
+    "week": 17,
     "team_key": "470.l.165433.t.5",
     "player_key": "470.p.34207",
     "player_name": "Isiah Pacheco",
@@ -31854,88 +33893,97 @@
     "season_points": 8.2
   },
   {
-    "week": 16,
+    "week": 17,
+    "team_key": "470.l.165433.t.5",
+    "player_key": "470.p.28389",
+    "player_name": "Jameis Winston",
+    "display_position": "QB",
+    "points": 0.0,
+    "season_points": 97.66
+  },
+  {
+    "week": 17,
     "team_key": "470.l.165433.t.5",
     "player_key": "470.p.28378",
     "player_name": "Jason Myers",
     "display_position": "K",
     "points": 0.0,
-    "season_points": 110.0
+    "season_points": 120.0
   },
   {
-    "week": 16,
+    "week": 17,
     "team_key": "470.l.165433.t.5",
     "player_key": "470.p.100030",
     "player_name": "Jaguars",
     "display_position": "DEF",
     "points": 0.0,
-    "season_points": 125.0
+    "season_points": 133.0
   },
   {
-    "week": 16,
+    "week": 17,
     "team_key": "470.l.165433.t.2",
     "player_key": "470.p.32676",
     "player_name": "Justin Herbert",
     "display_position": "QB",
     "points": 0.0,
-    "season_points": 193.32
+    "season_points": 213.24
   },
   {
-    "week": 16,
+    "week": 17,
     "team_key": "470.l.165433.t.2",
     "player_key": "470.p.40059",
     "player_name": "Jahmyr Gibbs",
     "display_position": "RB",
     "points": 0.0,
-    "season_points": 354.1
+    "season_points": 376.5
   },
   {
-    "week": 16,
+    "week": 17,
     "team_key": "470.l.165433.t.2",
     "player_key": "470.p.41900",
     "player_name": "Bhayshul Tuten",
     "display_position": "RB",
     "points": 0.0,
-    "season_points": 172.6
+    "season_points": 184.1
   },
   {
-    "week": 16,
+    "week": 17,
     "team_key": "470.l.165433.t.2",
     "player_key": "470.p.34104",
     "player_name": "Khalil Shakir",
     "display_position": "WR",
     "points": 0.0,
-    "season_points": 141.6
+    "season_points": 161.4
   },
   {
-    "week": 16,
+    "week": 17,
     "team_key": "470.l.165433.t.2",
     "player_key": "470.p.41293",
     "player_name": "Jalen Coker",
     "display_position": "WR",
     "points": 0.0,
-    "season_points": 120.5
+    "season_points": 132.8
   },
   {
-    "week": 16,
+    "week": 17,
     "team_key": "470.l.165433.t.2",
     "player_key": "470.p.41877",
     "player_name": "Harold Fannin Jr.",
     "display_position": "TE",
     "points": 0.0,
-    "season_points": 141.3
+    "season_points": 149.7
   },
   {
-    "week": 16,
+    "week": 17,
     "team_key": "470.l.165433.t.2",
     "player_key": "470.p.42646",
     "player_name": "KC Concepcion Jr.",
     "display_position": "WR",
     "points": 0.0,
-    "season_points": 121.8
+    "season_points": 125.8
   },
   {
-    "week": 16,
+    "week": 17,
     "team_key": "470.l.165433.t.2",
     "player_key": "470.p.41476",
     "player_name": "Kedon Slovis",
@@ -31944,34 +33992,34 @@
     "season_points": 32.86
   },
   {
-    "week": 16,
+    "week": 17,
     "team_key": "470.l.165433.t.2",
     "player_key": "470.p.40232",
     "player_name": "Xavier Hutchinson",
     "display_position": "WR",
     "points": 0.0,
-    "season_points": 100.4
+    "season_points": 102.4
   },
   {
-    "week": 16,
+    "week": 17,
     "team_key": "470.l.165433.t.2",
     "player_key": "470.p.40231",
     "player_name": "Chris Rodriguez Jr.",
     "display_position": "RB",
     "points": 0.0,
-    "season_points": 83.5
+    "season_points": 83.8
   },
   {
-    "week": 16,
+    "week": 17,
     "team_key": "470.l.165433.t.2",
     "player_key": "470.p.42139",
     "player_name": "Raheim Sanders",
     "display_position": "RB",
     "points": 0.0,
-    "season_points": 52.4
+    "season_points": 53.3
   },
   {
-    "week": 16,
+    "week": 17,
     "team_key": "470.l.165433.t.2",
     "player_key": "470.p.41825",
     "player_name": "Tyler Shough",
@@ -31980,7 +34028,7 @@
     "season_points": 192.12
   },
   {
-    "week": 16,
+    "week": 17,
     "team_key": "470.l.165433.t.2",
     "player_key": "470.p.33403",
     "player_name": "Mac Jones",
@@ -31989,7 +34037,7 @@
     "season_points": 17.2
   },
   {
-    "week": 16,
+    "week": 17,
     "team_key": "470.l.165433.t.2",
     "player_key": "470.p.42079",
     "player_name": "DJ Uiagalelei",
@@ -31998,34 +34046,43 @@
     "season_points": 9.66
   },
   {
-    "week": 16,
+    "week": 17,
     "team_key": "470.l.165433.t.2",
     "player_key": "470.p.41062",
     "player_name": "Cam Little",
     "display_position": "K",
     "points": 0.0,
-    "season_points": 145.0
+    "season_points": 163.0
   },
   {
-    "week": 16,
+    "week": 17,
     "team_key": "470.l.165433.t.2",
     "player_key": "470.p.100016",
     "player_name": "Vikings",
     "display_position": "DEF",
     "points": 0.0,
-    "season_points": 149.0
+    "season_points": 156.0
   },
   {
-    "week": 16,
+    "week": 17,
     "team_key": "470.l.165433.t.12",
     "player_key": "470.p.9265",
     "player_name": "Matthew Stafford",
     "display_position": "QB",
     "points": 0.0,
-    "season_points": 208.5
+    "season_points": 214.14
   },
   {
-    "week": 16,
+    "week": 17,
+    "team_key": "470.l.165433.t.12",
+    "player_key": "470.p.33514",
+    "player_name": "Chuba Hubbard",
+    "display_position": "RB",
+    "points": 0.0,
+    "season_points": 324.2
+  },
+  {
+    "week": 17,
     "team_key": "470.l.165433.t.12",
     "player_key": "470.p.40055",
     "player_name": "Bijan Robinson",
@@ -32034,70 +34091,70 @@
     "season_points": 240.6
   },
   {
-    "week": 16,
-    "team_key": "470.l.165433.t.12",
-    "player_key": "470.p.33514",
-    "player_name": "Chuba Hubbard",
-    "display_position": "RB",
-    "points": 0.0,
-    "season_points": 307.5
-  },
-  {
-    "week": 16,
+    "week": 17,
     "team_key": "470.l.165433.t.12",
     "player_key": "470.p.40114",
     "player_name": "Tre Tucker",
     "display_position": "WR",
     "points": 0.0,
-    "season_points": 128.8
+    "season_points": 130.1
   },
   {
-    "week": 16,
+    "week": 17,
     "team_key": "470.l.165433.t.12",
     "player_key": "470.p.32687",
     "player_name": "CeeDee Lamb",
     "display_position": "WR",
     "points": 0.0,
-    "season_points": 246.6
+    "season_points": 255.8
   },
   {
-    "week": 16,
+    "week": 17,
     "team_key": "470.l.165433.t.12",
     "player_key": "470.p.31840",
     "player_name": "T.J. Hockenson",
     "display_position": "TE",
     "points": 0.0,
-    "season_points": 120.9
+    "season_points": 127.3
   },
   {
-    "week": 16,
+    "week": 17,
     "team_key": "470.l.165433.t.12",
     "player_key": "470.p.40042",
     "player_name": "Jordan Addison",
     "display_position": "WR",
     "points": 0.0,
-    "season_points": 77.1
+    "season_points": 81.8
   },
   {
-    "week": 16,
+    "week": 17,
     "team_key": "470.l.165433.t.12",
     "player_key": "470.p.30973",
     "player_name": "Sam Darnold",
     "display_position": "QB",
     "points": 0.0,
-    "season_points": 169.74
+    "season_points": 180.96
   },
   {
-    "week": 16,
+    "week": 17,
+    "team_key": "470.l.165433.t.12",
+    "player_key": "470.p.30423",
+    "player_name": "Austin Ekeler",
+    "display_position": "RB",
+    "points": 0.0,
+    "season_points": 54.6
+  },
+  {
+    "week": 17,
     "team_key": "470.l.165433.t.12",
     "player_key": "470.p.42642",
     "player_name": "Makai Lemon",
     "display_position": "WR",
     "points": 0.0,
-    "season_points": 88.3
+    "season_points": 93.7
   },
   {
-    "week": 16,
+    "week": 17,
     "team_key": "470.l.165433.t.12",
     "player_key": "470.p.41882",
     "player_name": "Jalen Milroe",
@@ -32106,133 +34163,124 @@
     "season_points": 0.0
   },
   {
-    "week": 16,
+    "week": 17,
     "team_key": "470.l.165433.t.12",
     "player_key": "470.p.40078",
     "player_name": "Brenton Strange",
     "display_position": "TE",
     "points": 0.0,
-    "season_points": 78.9
+    "season_points": 84.9
   },
   {
-    "week": 16,
+    "week": 17,
     "team_key": "470.l.165433.t.12",
-    "player_key": "470.p.31874",
-    "player_name": "Drew Lock",
-    "display_position": "QB",
-    "points": 0.0,
-    "season_points": 62.38
-  },
-  {
-    "week": 16,
-    "team_key": "470.l.165433.t.12",
-    "player_key": "470.p.30197",
-    "player_name": "Chris Godwin Jr.",
-    "display_position": "WR",
-    "points": 0.0,
-    "season_points": 56.0
-  },
-  {
-    "week": 16,
-    "team_key": "470.l.165433.t.12",
-    "player_key": "470.p.30423",
-    "player_name": "Austin Ekeler",
+    "player_key": "470.p.40926",
+    "player_name": "Jonathon Brooks",
     "display_position": "RB",
     "points": 0.0,
-    "season_points": 51.6
+    "season_points": 31.0
   },
   {
-    "week": 16,
+    "week": 17,
     "team_key": "470.l.165433.t.12",
-    "player_key": "470.p.43370",
-    "player_name": "Drew Stevens",
+    "player_key": "470.p.33605",
+    "player_name": "Khalil Herbert",
+    "display_position": "RB",
+    "points": 0.0,
+    "season_points": 18.4
+  },
+  {
+    "week": 17,
+    "team_key": "470.l.165433.t.12",
+    "player_key": "470.p.31482",
+    "player_name": "Eddy Pineiro",
     "display_position": "K",
     "points": 0.0,
-    "season_points": 120.0
+    "season_points": 96.0
   },
   {
-    "week": 16,
+    "week": 17,
     "team_key": "470.l.165433.t.12",
     "player_key": "470.p.100034",
     "player_name": "Texans",
     "display_position": "DEF",
     "points": 0.0,
-    "season_points": 100.0
+    "season_points": 110.0
   },
   {
-    "week": 16,
+    "week": 17,
     "team_key": "470.l.165433.t.14",
     "player_key": "470.p.30123",
     "player_name": "Patrick Mahomes",
     "display_position": "QB",
     "points": 0.0,
-    "season_points": 251.1
+    "season_points": 265.94
   },
   {
-    "week": 16,
+    "week": 17,
     "team_key": "470.l.165433.t.14",
     "player_key": "470.p.34447",
     "player_name": "Jaylen Warren",
     "display_position": "RB",
     "points": 0.0,
-    "season_points": 165.9
+    "season_points": 169.5
   },
   {
-    "week": 16,
+    "week": 17,
     "team_key": "470.l.165433.t.14",
     "player_key": "470.p.41902",
     "player_name": "Woody Marks",
     "display_position": "RB",
     "points": 0.0,
-    "season_points": 94.2
+    "season_points": 103.1
   },
   {
-    "week": 16,
+    "week": 17,
     "team_key": "470.l.165433.t.14",
     "player_key": "470.p.31896",
     "player_name": "DK Metcalf",
     "display_position": "WR",
     "points": 0.0,
-    "season_points": 115.8
+    "season_points": 122.5
   },
   {
-    "week": 16,
+    "week": 17,
     "team_key": "470.l.165433.t.14",
     "player_key": "470.p.41808",
     "player_name": "Matthew Golden",
     "display_position": "WR",
     "points": 0.0,
-    "season_points": 203.7
+    "season_points": 218.2
   },
   {
-    "week": 16,
+    "week": 17,
     "team_key": "470.l.165433.t.14",
     "player_key": "470.p.40878",
     "player_name": "Brock Bowers",
     "display_position": "TE",
     "points": 0.0,
-    "season_points": 147.3
+    "season_points": 161.8
   },
   {
-    "week": 16,
+    "week": 17,
     "team_key": "470.l.165433.t.14",
     "player_key": "470.p.31856",
     "player_name": "Josh Jacobs",
     "display_position": "RB",
     "points": 0.0,
-    "season_points": 81.1
+    "season_points": 85.7
   },
   {
-    "week": 16,
+    "week": 17,
     "team_key": "470.l.165433.t.14",
     "player_key": "470.p.33389",
     "player_name": "Trevor Lawrence",
     "display_position": "QB",
     "points": 0.0,
-    "season_points": 231.88
+    "season_points": 246.52
   },
   {
-    "week": 16,
+    "week": 17,
     "team_key": "470.l.165433.t.14",
     "player_key": "470.p.42037",
     "player_name": "Quinn Ewers",
@@ -32241,16 +34289,16 @@
     "season_points": 3.22
   },
   {
-    "week": 16,
+    "week": 17,
     "team_key": "470.l.165433.t.14",
     "player_key": "470.p.29344",
     "player_name": "Tyler Higbee",
     "display_position": "TE",
     "points": 0.0,
-    "season_points": 66.2
+    "season_points": 69.6
   },
   {
-    "week": 16,
+    "week": 17,
     "team_key": "470.l.165433.t.14",
     "player_key": "470.p.40065",
     "player_name": "Michael Mayer",
@@ -32259,7 +34307,7 @@
     "season_points": 88.8
   },
   {
-    "week": 16,
+    "week": 17,
     "team_key": "470.l.165433.t.14",
     "player_key": "470.p.33973",
     "player_name": "Treylon Burks",
@@ -32268,7 +34316,7 @@
     "season_points": 71.8
   },
   {
-    "week": 16,
+    "week": 17,
     "team_key": "470.l.165433.t.14",
     "player_key": "470.p.33399",
     "player_name": "Justin Fields",
@@ -32277,106 +34325,106 @@
     "season_points": -2.3
   },
   {
-    "week": 16,
+    "week": 17,
     "team_key": "470.l.165433.t.14",
     "player_key": "470.p.40430",
     "player_name": "Emari Demercado",
     "display_position": "RB",
     "points": 0.0,
-    "season_points": 10.3
+    "season_points": 17.0
   },
   {
-    "week": 16,
+    "week": 17,
     "team_key": "470.l.165433.t.14",
     "player_key": "470.p.41093",
     "player_name": "Will Reichard",
     "display_position": "K",
     "points": 0.0,
-    "season_points": 138.0
+    "season_points": 144.0
   },
   {
-    "week": 16,
+    "week": 17,
     "team_key": "470.l.165433.t.14",
     "player_key": "470.p.100028",
     "player_name": "Commanders",
     "display_position": "DEF",
     "points": 0.0,
-    "season_points": 100.0
+    "season_points": 110.0
   },
   {
-    "week": 16,
+    "week": 17,
     "team_key": "470.l.165433.t.7",
     "player_key": "470.p.40029",
     "player_name": "Bryce Young",
     "display_position": "QB",
     "points": 0.0,
-    "season_points": 276.68
+    "season_points": 289.96
   },
   {
-    "week": 16,
+    "week": 17,
     "team_key": "470.l.165433.t.7",
     "player_key": "470.p.42010",
     "player_name": "Jacory Croskey-Merritt",
     "display_position": "RB",
     "points": 0.0,
-    "season_points": 98.5
+    "season_points": 119.2
   },
   {
-    "week": 16,
+    "week": 17,
     "team_key": "470.l.165433.t.7",
     "player_key": "470.p.41907",
     "player_name": "Dylan Sampson",
     "display_position": "RB",
     "points": 0.0,
-    "season_points": 65.6
+    "season_points": 72.2
   },
   {
-    "week": 16,
+    "week": 17,
     "team_key": "470.l.165433.t.7",
     "player_key": "470.p.41860",
     "player_name": "Pat Bryant",
     "display_position": "WR",
     "points": 0.0,
-    "season_points": 113.2
+    "season_points": 135.3
   },
   {
-    "week": 16,
+    "week": 17,
     "team_key": "470.l.165433.t.7",
     "player_key": "470.p.33965",
     "player_name": "Garrett Wilson",
     "display_position": "WR",
     "points": 0.0,
-    "season_points": 141.9
+    "season_points": 164.0
   },
   {
-    "week": 16,
+    "week": 17,
     "team_key": "470.l.165433.t.7",
     "player_key": "470.p.33392",
     "player_name": "Kyle Pitts Sr.",
     "display_position": "TE",
     "points": 0.0,
-    "season_points": 92.3
+    "season_points": 97.4
   },
   {
-    "week": 16,
+    "week": 17,
     "team_key": "470.l.165433.t.7",
     "player_key": "470.p.34007",
     "player_name": "George Pickens",
     "display_position": "WR",
     "points": 0.0,
-    "season_points": 167.6
+    "season_points": 193.9
   },
   {
-    "week": 16,
+    "week": 17,
     "team_key": "470.l.165433.t.7",
     "player_key": "470.p.32696",
     "player_name": "Jordan Love",
     "display_position": "QB",
     "points": 0.0,
-    "season_points": 294.78
+    "season_points": 311.98
   },
   {
-    "week": 16,
+    "week": 17,
     "team_key": "470.l.165433.t.7",
     "player_key": "470.p.28592",
     "player_name": "Darren Waller",
@@ -32385,16 +34433,16 @@
     "season_points": 87.0
   },
   {
-    "week": 16,
+    "week": 17,
     "team_key": "470.l.165433.t.7",
     "player_key": "470.p.42697",
     "player_name": "Caleb Douglas",
     "display_position": "WR",
     "points": 0.0,
-    "season_points": 93.1
+    "season_points": 115.1
   },
   {
-    "week": 16,
+    "week": 17,
     "team_key": "470.l.165433.t.7",
     "player_key": "470.p.33975",
     "player_name": "Kenny Pickett",
@@ -32403,7 +34451,7 @@
     "season_points": 5.86
   },
   {
-    "week": 16,
+    "week": 17,
     "team_key": "470.l.165433.t.7",
     "player_key": "470.p.24967",
     "player_name": "Tyrod Taylor",
@@ -32412,52 +34460,124 @@
     "season_points": 0.36
   },
   {
-    "week": 16,
+    "week": 17,
     "team_key": "470.l.165433.t.7",
     "player_key": "470.p.40051",
     "player_name": "Quentin Johnston",
     "display_position": "WR",
     "points": 0.0,
-    "season_points": 78.8
+    "season_points": 91.2
   },
   {
-    "week": 16,
+    "week": 17,
     "team_key": "470.l.165433.t.7",
     "player_key": "470.p.34047",
     "player_name": "Rachaad White",
     "display_position": "RB",
     "points": 0.0,
-    "season_points": 75.9
+    "season_points": 78.6
   },
   {
-    "week": 16,
+    "week": 17,
     "team_key": "470.l.165433.t.7",
     "player_key": "470.p.31977",
     "player_name": "Matt Gay",
     "display_position": "K",
     "points": 0.0,
-    "season_points": 143.0
+    "season_points": 153.0
   },
   {
-    "week": 16,
+    "week": 17,
     "team_key": "470.l.165433.t.7",
     "player_key": "470.p.100009",
     "player_name": "Packers",
     "display_position": "DEF",
     "points": 0.0,
-    "season_points": 107.0
+    "season_points": 112.0
   },
   {
-    "week": 16,
+    "week": 17,
+    "team_key": "470.l.165433.t.11",
+    "player_key": "470.p.40040",
+    "player_name": "Anthony Richardson Sr.",
+    "display_position": "QB",
+    "points": 0.0,
+    "season_points": 82.16
+  },
+  {
+    "week": 17,
+    "team_key": "470.l.165433.t.11",
+    "player_key": "470.p.41922",
+    "player_name": "Cam Skattebo",
+    "display_position": "RB",
+    "points": 0.0,
+    "season_points": 129.4
+  },
+  {
+    "week": 17,
+    "team_key": "470.l.165433.t.11",
+    "player_key": "470.p.41821",
+    "player_name": "Quinshon Judkins",
+    "display_position": "RB",
+    "points": 0.0,
+    "season_points": 117.2
+  },
+  {
+    "week": 17,
+    "team_key": "470.l.165433.t.11",
+    "player_key": "470.p.33477",
+    "player_name": "Nico Collins",
+    "display_position": "WR",
+    "points": 0.0,
+    "season_points": 147.8
+  },
+  {
+    "week": 17,
+    "team_key": "470.l.165433.t.11",
+    "player_key": "470.p.41824",
+    "player_name": "Luther Burden III",
+    "display_position": "WR",
+    "points": 0.0,
+    "season_points": 161.1
+  },
+  {
+    "week": 17,
+    "team_key": "470.l.165433.t.11",
+    "player_key": "470.p.41799",
+    "player_name": "Tyler Warren",
+    "display_position": "TE",
+    "points": 0.0,
+    "season_points": 109.7
+  },
+  {
+    "week": 17,
+    "team_key": "470.l.165433.t.11",
+    "player_key": "470.p.42979",
+    "player_name": "Harrison Wallace III",
+    "display_position": "WR",
+    "points": 0.0,
+    "season_points": 53.8
+  },
+  {
+    "week": 17,
     "team_key": "470.l.165433.t.11",
     "player_key": "470.p.41930",
     "player_name": "Shedeur Sanders",
     "display_position": "QB",
     "points": 0.0,
-    "season_points": 66.84
+    "season_points": 81.52
   },
   {
-    "week": 16,
+    "week": 17,
+    "team_key": "470.l.165433.t.11",
+    "player_key": "470.p.34042",
+    "player_name": "Malik Willis",
+    "display_position": "QB",
+    "points": 0.0,
+    "season_points": 130.56
+  },
+  {
+    "week": 17,
     "team_key": "470.l.165433.t.11",
     "player_key": "470.p.40075",
     "player_name": "Zach Charbonnet",
@@ -32466,313 +34586,241 @@
     "season_points": 80.0
   },
   {
-    "week": 16,
-    "team_key": "470.l.165433.t.11",
-    "player_key": "470.p.41922",
-    "player_name": "Cam Skattebo",
-    "display_position": "RB",
-    "points": 0.0,
-    "season_points": 126.1
-  },
-  {
-    "week": 16,
-    "team_key": "470.l.165433.t.11",
-    "player_key": "470.p.33477",
-    "player_name": "Nico Collins",
-    "display_position": "WR",
-    "points": 0.0,
-    "season_points": 145.0
-  },
-  {
-    "week": 16,
-    "team_key": "470.l.165433.t.11",
-    "player_key": "470.p.41824",
-    "player_name": "Luther Burden III",
-    "display_position": "WR",
-    "points": 0.0,
-    "season_points": 157.4
-  },
-  {
-    "week": 16,
-    "team_key": "470.l.165433.t.11",
-    "player_key": "470.p.41799",
-    "player_name": "Tyler Warren",
-    "display_position": "TE",
-    "points": 0.0,
-    "season_points": 91.9
-  },
-  {
-    "week": 16,
-    "team_key": "470.l.165433.t.11",
-    "player_key": "470.p.42979",
-    "player_name": "Harrison Wallace III",
-    "display_position": "WR",
-    "points": 0.0,
-    "season_points": 46.8
-  },
-  {
-    "week": 16,
-    "team_key": "470.l.165433.t.11",
-    "player_key": "470.p.40040",
-    "player_name": "Anthony Richardson Sr.",
-    "display_position": "QB",
-    "points": 0.0,
-    "season_points": 61.74
-  },
-  {
-    "week": 16,
-    "team_key": "470.l.165433.t.11",
-    "player_key": "470.p.41821",
-    "player_name": "Quinshon Judkins",
-    "display_position": "RB",
-    "points": 0.0,
-    "season_points": 112.7
-  },
-  {
-    "week": 16,
+    "week": 17,
     "team_key": "470.l.165433.t.11",
     "player_key": "470.p.41010",
     "player_name": "Jaylen Wright",
     "display_position": "RB",
     "points": 0.0,
-    "season_points": 26.4
+    "season_points": 27.7
   },
   {
-    "week": 16,
+    "week": 17,
     "team_key": "470.l.165433.t.11",
     "player_key": "470.p.40222",
     "player_name": "DeMario Douglas",
     "display_position": "WR",
     "points": 0.0,
-    "season_points": 105.0
+    "season_points": 105.8
   },
   {
-    "week": 16,
+    "week": 17,
     "team_key": "470.l.165433.t.11",
     "player_key": "470.p.41001",
     "player_name": "AJ Barner",
     "display_position": "TE",
     "points": 0.0,
-    "season_points": 82.4
+    "season_points": 91.2
   },
   {
-    "week": 16,
+    "week": 17,
     "team_key": "470.l.165433.t.11",
     "player_key": "470.p.31838",
     "player_name": "Daniel Jones",
     "display_position": "QB",
     "points": 0.0,
-    "season_points": 101.76
+    "season_points": 108.6
   },
   {
-    "week": 16,
-    "team_key": "470.l.165433.t.11",
-    "player_key": "470.p.34042",
-    "player_name": "Malik Willis",
-    "display_position": "QB",
-    "points": 0.0,
-    "season_points": 123.24
-  },
-  {
-    "week": 16,
+    "week": 17,
     "team_key": "470.l.165433.t.11",
     "player_key": "470.p.29792",
     "player_name": "Ka'imi Fairbairn",
     "display_position": "K",
     "points": 0.0,
-    "season_points": 148.0
+    "season_points": 154.0
   },
   {
-    "week": 16,
+    "week": 17,
     "team_key": "470.l.165433.t.11",
     "player_key": "470.p.100026",
     "player_name": "Seahawks",
     "display_position": "DEF",
     "points": 0.0,
-    "season_points": 127.0
+    "season_points": 136.0
   },
   {
-    "week": 16,
+    "week": 17,
     "team_key": "470.l.165433.t.6",
     "player_key": "470.p.40030",
     "player_name": "C.J. Stroud",
     "display_position": "QB",
     "points": 0.0,
-    "season_points": 271.46
+    "season_points": 285.52
   },
   {
-    "week": 16,
+    "week": 17,
+    "team_key": "470.l.165433.t.6",
+    "player_key": "470.p.40095",
+    "player_name": "Tank Bigsby",
+    "display_position": "RB",
+    "points": 0.0,
+    "season_points": 30.1
+  },
+  {
+    "week": 17,
     "team_key": "470.l.165433.t.6",
     "player_key": "470.p.31945",
     "player_name": "Justice Hill",
     "display_position": "RB",
     "points": 0.0,
-    "season_points": 107.9
+    "season_points": 124.7
   },
   {
-    "week": 16,
-    "team_key": "470.l.165433.t.6",
-    "player_key": "470.p.34107",
-    "player_name": "Tyler Allgeier",
-    "display_position": "RB",
-    "points": 0.0,
-    "season_points": 126.2
-  },
-  {
-    "week": 16,
+    "week": 17,
     "team_key": "470.l.165433.t.6",
     "player_key": "470.p.33394",
     "player_name": "Jaylen Waddle",
     "display_position": "WR",
     "points": 0.0,
-    "season_points": 107.1
+    "season_points": 114.5
   },
   {
-    "week": 16,
+    "week": 17,
     "team_key": "470.l.165433.t.6",
-    "player_key": "470.p.42706",
-    "player_name": "Ted Hurst III",
+    "player_key": "470.p.42791",
+    "player_name": "Reggie Virgil",
     "display_position": "WR",
     "points": 0.0,
-    "season_points": 84.1
+    "season_points": 51.2
   },
   {
-    "week": 16,
+    "week": 17,
     "team_key": "470.l.165433.t.6",
     "player_key": "470.p.30259",
     "player_name": "George Kittle",
     "display_position": "TE",
     "points": 0.0,
-    "season_points": 169.7
+    "season_points": 173.4
   },
   {
-    "week": 16,
+    "week": 17,
     "team_key": "470.l.165433.t.6",
-    "player_key": "470.p.40893",
-    "player_name": "Marvin Harrison Jr.",
-    "display_position": "WR",
+    "player_key": "470.p.34107",
+    "player_name": "Tyler Allgeier",
+    "display_position": "RB",
     "points": 0.0,
-    "season_points": 73.2
+    "season_points": 140.7
   },
   {
-    "week": 16,
+    "week": 17,
     "team_key": "470.l.165433.t.6",
     "player_key": "470.p.40533",
     "player_name": "Tommy DeVito",
     "display_position": "QB",
     "points": 0.0,
-    "season_points": 69.02
+    "season_points": 70.98
   },
   {
-    "week": 16,
+    "week": 17,
     "team_key": "470.l.165433.t.6",
-    "player_key": "470.p.41060",
-    "player_name": "Joe Milton",
-    "display_position": "QB",
+    "player_key": "470.p.42706",
+    "player_name": "Ted Hurst III",
+    "display_position": "WR",
     "points": 0.0,
-    "season_points": 88.8
+    "season_points": 91.7
   },
   {
-    "week": 16,
-    "team_key": "470.l.165433.t.6",
-    "player_key": "470.p.41064",
-    "player_name": "Jawhar Jordan",
-    "display_position": "RB",
-    "points": 0.0,
-    "season_points": 18.1
-  },
-  {
-    "week": 16,
+    "week": 17,
     "team_key": "470.l.165433.t.6",
     "player_key": "470.p.42625",
     "player_name": "Jeremiyah Love",
     "display_position": "RB",
     "points": 0.0,
-    "season_points": 47.9
+    "season_points": 60.2
   },
   {
-    "week": 16,
+    "week": 17,
     "team_key": "470.l.165433.t.6",
     "player_key": "470.p.31019",
     "player_name": "Dallas Goedert",
     "display_position": "TE",
     "points": 0.0,
-    "season_points": 64.2
+    "season_points": 69.6
   },
   {
-    "week": 16,
+    "week": 17,
     "team_key": "470.l.165433.t.6",
     "player_key": "470.p.40220",
     "player_name": "Tanner McKee",
     "display_position": "QB",
     "points": 0.0,
-    "season_points": 35.76
+    "season_points": 41.02
   },
   {
-    "week": 16,
+    "week": 17,
     "team_key": "470.l.165433.t.6",
     "player_key": "470.p.41048",
     "player_name": "Tyrone Tracy Jr.",
     "display_position": "RB",
     "points": 0.0,
-    "season_points": 43.7
+    "season_points": 49.5
   },
   {
-    "week": 16,
+    "week": 17,
     "team_key": "470.l.165433.t.6",
-    "player_key": "470.p.28227",
-    "player_name": "Cairo Santos",
+    "player_key": "470.p.30161",
+    "player_name": "Joe Mixon",
+    "display_position": "RB",
+    "points": 0.0,
+    "season_points": 2.2
+  },
+  {
+    "week": 17,
+    "team_key": "470.l.165433.t.6",
+    "player_key": "470.p.32417",
+    "player_name": "Chase McLaughlin",
     "display_position": "K",
     "points": 0.0,
-    "season_points": 117.0
+    "season_points": 139.0
   },
   {
-    "week": 16,
+    "week": 17,
     "team_key": "470.l.165433.t.6",
     "player_key": "470.p.100027",
     "player_name": "Buccaneers",
     "display_position": "DEF",
     "points": 0.0,
-    "season_points": 127.0
+    "season_points": 137.0
   },
   {
-    "week": 16,
+    "week": 17,
     "team_key": "470.l.165433.t.13",
     "player_key": "470.p.42623",
     "player_name": "Fernando Mendoza",
     "display_position": "QB",
     "points": 0.0,
-    "season_points": 90.28
+    "season_points": 101.52
   },
   {
-    "week": 16,
+    "week": 17,
     "team_key": "470.l.165433.t.13",
     "player_key": "470.p.30227",
     "player_name": "Samaje Perine",
     "display_position": "RB",
     "points": 0.0,
-    "season_points": 81.8
+    "season_points": 111.9
   },
   {
-    "week": 16,
+    "week": 17,
     "team_key": "470.l.165433.t.13",
     "player_key": "470.p.41791",
     "player_name": "Ashton Jeanty",
     "display_position": "RB",
     "points": 0.0,
-    "season_points": 195.4
+    "season_points": 218.1
   },
   {
-    "week": 16,
+    "week": 17,
     "team_key": "470.l.165433.t.13",
     "player_key": "470.p.33393",
     "player_name": "Ja'Marr Chase",
     "display_position": "WR",
     "points": 0.0,
-    "season_points": 226.7
+    "season_points": 238.2
   },
   {
-    "week": 16,
+    "week": 17,
     "team_key": "470.l.165433.t.13",
     "player_key": "470.p.27535",
     "player_name": "Mike Evans",
@@ -32781,7 +34829,7 @@
     "season_points": 123.1
   },
   {
-    "week": 16,
+    "week": 17,
     "team_key": "470.l.165433.t.13",
     "player_key": "470.p.31107",
     "player_name": "Dalton Schultz",
@@ -32790,25 +34838,25 @@
     "season_points": 84.9
   },
   {
-    "week": 16,
+    "week": 17,
     "team_key": "470.l.165433.t.13",
     "player_key": "470.p.41097",
     "player_name": "Devaughn Vele",
     "display_position": "WR",
     "points": 0.0,
-    "season_points": 110.8
+    "season_points": 113.4
   },
   {
-    "week": 16,
+    "week": 17,
     "team_key": "470.l.165433.t.13",
     "player_key": "470.p.29369",
     "player_name": "Dak Prescott",
     "display_position": "QB",
     "points": 0.0,
-    "season_points": 308.16
+    "season_points": 330.04
   },
   {
-    "week": 16,
+    "week": 17,
     "team_key": "470.l.165433.t.13",
     "player_key": "470.p.41840",
     "player_name": "Tre' Harris",
@@ -32817,16 +34865,16 @@
     "season_points": 62.2
   },
   {
-    "week": 16,
+    "week": 17,
     "team_key": "470.l.165433.t.13",
     "player_key": "470.p.42712",
     "player_name": "Kaelon Black",
     "display_position": "RB",
     "points": 0.0,
-    "season_points": 77.6
+    "season_points": 78.6
   },
   {
-    "week": 16,
+    "week": 17,
     "team_key": "470.l.165433.t.13",
     "player_key": "470.p.40138",
     "player_name": "Aidan O'Connell",
@@ -32835,16 +34883,16 @@
     "season_points": 7.68
   },
   {
-    "week": 16,
+    "week": 17,
     "team_key": "470.l.165433.t.13",
     "player_key": "470.p.40707",
     "player_name": "Emanuel Wilson",
     "display_position": "RB",
     "points": 0.0,
-    "season_points": 99.8
+    "season_points": 112.7
   },
   {
-    "week": 16,
+    "week": 17,
     "team_key": "470.l.165433.t.13",
     "player_key": "470.p.34100",
     "player_name": "Sam Howell",
@@ -32853,106 +34901,106 @@
     "season_points": 0.8
   },
   {
-    "week": 16,
+    "week": 17,
     "team_key": "470.l.165433.t.13",
     "player_key": "470.p.40819",
     "player_name": "Brandon Aubrey",
     "display_position": "K",
     "points": 0.0,
-    "season_points": 116.0
+    "season_points": 124.0
   },
   {
-    "week": 16,
+    "week": 17,
     "team_key": "470.l.165433.t.13",
     "player_key": "470.p.100012",
     "player_name": "Chiefs",
     "display_position": "DEF",
     "points": 0.0,
-    "season_points": 119.0
+    "season_points": 133.0
   },
   {
-    "week": 16,
+    "week": 17,
     "team_key": "470.l.165433.t.13",
     "player_key": "470.p.100019",
     "player_name": "Giants",
     "display_position": "DEF",
     "points": 0.0,
-    "season_points": 96.0
+    "season_points": 104.0
   },
   {
-    "week": 16,
+    "week": 17,
     "team_key": "470.l.165433.t.4",
     "player_key": "470.p.41043",
     "player_name": "Spencer Rattler",
     "display_position": "QB",
     "points": 0.0,
-    "season_points": 61.28
+    "season_points": 85.8
   },
   {
-    "week": 16,
-    "team_key": "470.l.165433.t.4",
-    "player_key": "470.p.40196",
-    "player_name": "Chase Brown",
-    "display_position": "RB",
-    "points": 0.0,
-    "season_points": 153.2
-  },
-  {
-    "week": 16,
+    "week": 17,
     "team_key": "470.l.165433.t.4",
     "player_key": "470.p.33508",
     "player_name": "Rhamondre Stevenson",
     "display_position": "RB",
     "points": 0.0,
-    "season_points": 175.2
+    "season_points": 181.6
   },
   {
-    "week": 16,
+    "week": 17,
+    "team_key": "470.l.165433.t.4",
+    "player_key": "470.p.41983",
+    "player_name": "Tahj Brooks",
+    "display_position": "RB",
+    "points": 0.0,
+    "season_points": 6.9
+  },
+  {
+    "week": 17,
     "team_key": "470.l.165433.t.4",
     "player_key": "470.p.40126",
     "player_name": "Josh Downs",
     "display_position": "WR",
     "points": 0.0,
-    "season_points": 98.0
+    "season_points": 103.2
   },
   {
-    "week": 16,
+    "week": 17,
     "team_key": "470.l.165433.t.4",
     "player_key": "470.p.42661",
     "player_name": "Denzel Boston",
     "display_position": "WR",
     "points": 0.0,
-    "season_points": 95.5
+    "season_points": 111.9
   },
   {
-    "week": 16,
+    "week": 17,
     "team_key": "470.l.165433.t.4",
-    "player_key": "470.p.40048",
-    "player_name": "Dalton Kincaid",
+    "player_key": "470.p.33113",
+    "player_name": "Juwan Johnson",
     "display_position": "TE",
     "points": 0.0,
-    "season_points": 98.0
+    "season_points": 98.7
   },
   {
-    "week": 16,
+    "week": 17,
     "team_key": "470.l.165433.t.4",
-    "player_key": "470.p.42813",
-    "player_name": "Josh Cameron",
+    "player_key": "470.p.33971",
+    "player_name": "Jahan Dotson",
     "display_position": "WR",
     "points": 0.0,
-    "season_points": 70.6
+    "season_points": 90.5
   },
   {
-    "week": 16,
+    "week": 17,
     "team_key": "470.l.165433.t.4",
-    "player_key": "470.p.34088",
-    "player_name": "Romeo Doubs",
-    "display_position": "WR",
+    "player_key": "470.p.42687",
+    "player_name": "Carson Beck",
+    "display_position": "QB",
     "points": 0.0,
-    "season_points": 66.1
+    "season_points": 19.0
   },
   {
-    "week": 16,
+    "week": 17,
     "team_key": "470.l.165433.t.4",
     "player_key": "470.p.41087",
     "player_name": "Ryan Flournoy",
@@ -32961,43 +35009,25 @@
     "season_points": 96.5
   },
   {
-    "week": 16,
+    "week": 17,
     "team_key": "470.l.165433.t.4",
-    "player_key": "470.p.42687",
-    "player_name": "Carson Beck",
-    "display_position": "QB",
+    "player_key": "470.p.40196",
+    "player_name": "Chase Brown",
+    "display_position": "RB",
     "points": 0.0,
-    "season_points": 15.96
+    "season_points": 153.2
   },
   {
-    "week": 16,
+    "week": 17,
     "team_key": "470.l.165433.t.4",
-    "player_key": "470.p.8937",
-    "player_name": "Josh Johnson",
-    "display_position": "QB",
+    "player_key": "470.p.42813",
+    "player_name": "Josh Cameron",
+    "display_position": "WR",
     "points": 0.0,
-    "season_points": 12.78
+    "season_points": 70.6
   },
   {
-    "week": 16,
-    "team_key": "470.l.165433.t.4",
-    "player_key": "470.p.40881",
-    "player_name": "Drake Maye",
-    "display_position": "QB",
-    "points": 0.0,
-    "season_points": 193.2
-  },
-  {
-    "week": 16,
-    "team_key": "470.l.165433.t.4",
-    "player_key": "470.p.31002",
-    "player_name": "Lamar Jackson",
-    "display_position": "QB",
-    "points": 0.0,
-    "season_points": 80.08
-  },
-  {
-    "week": 16,
+    "week": 17,
     "team_key": "470.l.165433.t.4",
     "player_key": "470.p.40954",
     "player_name": "Jalen McMillan",
@@ -33006,21 +35036,39 @@
     "season_points": 13.2
   },
   {
-    "week": 16,
+    "week": 17,
     "team_key": "470.l.165433.t.4",
-    "player_key": "470.p.28188",
-    "player_name": "Chris Boswell",
-    "display_position": "K",
+    "player_key": "470.p.42386",
+    "player_name": "Corey Kiner",
+    "display_position": "RB",
     "points": 0.0,
-    "season_points": 126.0
+    "season_points": 43.6
   },
   {
-    "week": 16,
+    "week": 17,
+    "team_key": "470.l.165433.t.4",
+    "player_key": "470.p.34344",
+    "player_name": "Cameron Dicker",
+    "display_position": "K",
+    "points": 0.0,
+    "season_points": 115.0
+  },
+  {
+    "week": 17,
+    "team_key": "470.l.165433.t.4",
+    "player_key": "470.p.100024",
+    "player_name": "Chargers",
+    "display_position": "DEF",
+    "points": 0.0,
+    "season_points": 90.0
+  },
+  {
+    "week": 17,
     "team_key": "470.l.165433.t.4",
     "player_key": "470.p.100005",
     "player_name": "Browns",
     "display_position": "DEF",
     "points": 0.0,
-    "season_points": 98.0
+    "season_points": 115.0
   }
 ]
