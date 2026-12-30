@@ -119,7 +119,7 @@ CANONICAL_TEAMS = {
         "Gallo": "Free Paid",
         "Ger": "Ger",
         "Justin": "Phenom",
-        "Kevin": "Tuanigamanuolepola Donny",
+        "Kevin": "BEST Margarita Recipe",
         "Matt": "The Art of the Deal",
         "Mikey": "Pelosi's Powder",
         "Mitch": "Charles Dickens",

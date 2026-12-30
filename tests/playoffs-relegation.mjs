@@ -20,7 +20,7 @@ assert.equal(settled.lastPlace.slice(0,15).reduce((a,b)=>a+b),0);
 for (const g of postseason) g.p2=g.p1;
 assert.equal(createModel({teams,games:[],postseason}).run([], {includeLeverage:false}).lastPlace[15],10000);
 for (const n of result.lastPlace) {
- const line=americanOdds(n); if(line!=='—') assert.equal(Number(line.replace('−','-'))%10,0);
+ const line=americanOdds(n); if(line!=='—') assert.equal(Math.abs(Number(line.replace('−','-')))%10,0);
 }
 console.log('Relegation bracket checks passed. Current odds:');
 console.log(JSON.stringify(schedule.teams.map((t,i)=>({owner:t.owner,risk:result.lastPlace[i]/100,line:americanOdds(result.lastPlace[i])})).sort((a,b)=>b.risk-a.risk),null,2));
@@ -62,15 +62,21 @@ assert.deepEqual(fixed.matchups.filter(m=>m.bracket==='relegation'&&m.week===16)
 assert.equal(fixed.matchups.find(m=>m.bracket==='relegation'&&m.week===17).winsB,10000);
 console.log('Matchup odds and reseeding in both brackets verified.');
 
-// Week 15 workbook finals settle both brackets and leave only four contenders each.
+// Weeks 15 and 16 are settled, so each bracket is down to its final pairing.
 assert.equal(schedule.postseason.filter(g=>g.week===15&&Number.isFinite(g.p1)&&Number.isFinite(g.p2)).length,8);
-const activeTitles=new Set(['TJ','Kevin','TK','Gallo']);
-const activeRelegation=new Set(['Justin','Chris','Joey','Mitch']);
+assert.equal(schedule.postseason.filter(g=>g.week===16&&Number.isFinite(g.p1)&&Number.isFinite(g.p2)).length,6);
+const activeTitles=new Set(['TJ','Kevin']);
+const activeRelegation=new Set(['Justin','Chris']);
 for (const [i,t] of schedule.teams.entries()) {
   if (!activeTitles.has(t.owner)) assert.equal(result.titles[i],0);
   if (!activeRelegation.has(t.owner)) assert.equal(result.lastPlace[i],0);
 }
-const pairs=bracket=>result.matchups.filter(m=>m.bracket===bracket&&m.week===16).map(m=>[schedule.teams[m.a].owner,schedule.teams[m.b].owner].sort().join(':')).sort();
-assert.deepEqual(pairs('championship'),['Gallo:TJ','Kevin:TK']);
-assert.deepEqual(pairs('relegation'),['Chris:Joey','Justin:Mitch']);
-console.log('Final Week 15 scores, remaining contenders and reseeded semifinals verified.');
+const pairsFor=(bracket,week)=>result.matchups.filter(m=>m.bracket===bracket&&m.week===week).map(m=>[schedule.teams[m.a].owner,schedule.teams[m.b].owner].sort().join(':')).sort();
+assert.deepEqual(pairsFor('championship',16),['Gallo:TJ','Kevin:TK']);
+assert.deepEqual(pairsFor('relegation',16),['Chris:Joey','Justin:Mitch']);
+// The championship and the relegation final are both decided pairings now.
+assert.deepEqual(pairsFor('championship',17),['Kevin:TJ']);
+assert.deepEqual(pairsFor('relegation',17),['Chris:Justin']);
+for (const bracket of ['championship','relegation'])
+  assert.equal(result.matchups.find(m=>m.bracket===bracket&&m.week===17).meetings,10000);
+console.log('Weeks 15-16 settled; championship and relegation finals verified.');

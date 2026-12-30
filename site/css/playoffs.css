@@ -80,3 +80,18 @@
 .playoff-matchup-odds td:nth-child(2) span { display: block; padding: .3rem 0; white-space: nowrap; }
 .playoff-matchup-odds .playoff-versus { display: block; font-size: .72rem; color: var(--text-dim); margin: .15rem 0; }
 .playoff-matchup-odds td { vertical-align: middle; }
+
+/* Championship week leads the page: full width, accent framing, bigger type. */
+.playoff-now {
+  grid-column: 1 / -1;
+  border: 2px solid var(--accent);
+  order: -1;
+}
+.playoff-now > .playoff-panel-header h2 { font-size: 1.45rem; }
+.playoff-now .playoff-matchup-odds { font-size: .95rem; }
+.playoff-now .playoff-matchup-odds caption { font-size: 1.02rem; padding-top: .9rem; }
+.playoff-now .playoff-matchup-odds td:nth-child(2) span { font-size: 1rem; }
+.playoff-now .playoff-bracket-title { font-size: 1rem; }
+@media (max-width: 780px) {
+  .playoff-now > .playoff-panel-header h2 { font-size: 1.2rem; }
+}

@@ -217,8 +217,14 @@ def optimized_total(roster, slots, projections, kickoffs, now, actual, current_w
                 rostered_specialists.update(player["eligible"] & {"K", "DEF"})
     if matched < 5:
         raise ValueError("Insufficient matches between Yahoo roster and player projections")
-    if current_week and abs(accrued - actual) > .1:
+    if current_week and actual is None:
+        # Relegation teams have no Yahoo matchup and so no scoreboard total to
+        # reconcile against; their own locked starters are the base instead.
+        actual = accrued
+    elif current_week and abs(accrued - actual) > .1:
         raise ValueError("Locked Yahoo starters do not match the scoreboard total")
+    if actual is None:
+        actual = 0.0
 
     for slot in sorted(({"K", "DEF"} & set(available_slots)) - rostered_specialists):
         available = []
@@ -269,11 +275,13 @@ def attach_optimized_projections(fixtures, oauth, league_key, owners, season, no
                   for game in scheduled for side in (1, 2)}
         estimates = {}
         for owner, roster in rosters.items():
-            if week == current_week and owner not in actual:
+            # Postseason weeks price the relegation bracket too, and those
+            # teams never appear in a Yahoo matchup.
+            if week == current_week and week < 15 and owner not in actual:
                 continue
             try:
                 estimates[owner] = optimized_total(roster, slots, projections, timings[week],
-                                                   now, actual.get(owner, 0), week == current_week,
+                                                   now, actual.get(owner), week == current_week,
                                                    free_agents if week < 15 else ())
             except ValueError as error:
                 print(f"Week {week} {owner}: {error}")

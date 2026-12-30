@@ -29,7 +29,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Oswald:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/style.css?v=5bce7805e6">
-  <link rel="stylesheet" href="css/playoffs.css?v=a1aa5d8c76">
+  <link rel="stylesheet" href="css/playoffs.css?v=2e3995c33e">
 </head>
 <body>
   <nav class="navbar">
@@ -79,13 +79,22 @@
     <main class="page-container playoff-page">
     <header class="playoff-header">
       <h1>Playoff Model</h1>
-      <p>See matchup win odds, the championship path and the relegation bracket.</p>
+      <p>Championship week. The title game and the relegation final lead the page; earlier rounds sit below.</p>
       <p id="playoff-season" class="playoff-note" role="status">Loading league results…</p>
       <p id="playoff-feed" class="playoff-note"></p>
       <p id="playoff-lineups" class="playoff-note"></p>
     </header>
 
     <div id="playoff-content" class="playoff-layout" hidden>
+      <section id="playoff-now" class="playoff-panel playoff-now" aria-labelledby="playoff-now-heading" hidden>
+        <div class="playoff-panel-header">
+          <h2 id="playoff-now-heading">Championship week</h2>
+        </div>
+        <p id="playoff-now-note" class="playoff-note"></p>
+        <div id="playoff-now-bracket"></div>
+        <div id="playoff-now-placement"></div>
+      </section>
+
       <section id="playoff-personal" class="playoff-panel playoff-personal" aria-labelledby="personal-heading">
         <div class="playoff-panel-header">
           <h2 id="personal-heading">My playoff scenario</h2>
@@ -140,11 +149,11 @@
           <p class="playoff-note">Published title lines match the Committee Sportsbook. American odds are rounded to the nearest 10, with no vig. A dash means no line is available.</p>
           <p class="playoff-note">Last place means losing three straight in the Week 15–17 relegation bracket, not finishing 16th in the regular season. Seeds 9–16 enter; winners escape. These odds update with your picks. A dash means no sportsbook line is available; it does not necessarily mean mathematical safety.</p>
           <p id="playoff-title-note" class="playoff-note"></p>
-          <h3 class="playoff-bracket-title">Championship matchup odds</h3>
-          <p class="playoff-note">Winners advance. The semifinals reseed: the highest remaining seed plays the lowest.</p>
+          <h3 class="playoff-bracket-title">Championship bracket &mdash; earlier rounds</h3>
+          <p class="playoff-note">Rounds already played, kept for reference. Winners advance and each round reseeds: the highest remaining seed plays the lowest. The round being played now is at the top of this page.</p>
           <div id="playoff-bracket"></div>
-          <h3 id="relegation-heading" class="playoff-bracket-title">Relegation matchup odds</h3>
-          <p class="playoff-note">These are odds to win the matchup and escape relegation. Losers continue. The semifinals reseed: the highest remaining seed faces the lowest remaining seed.</p>
+          <h3 id="relegation-heading" class="playoff-bracket-title">Relegation bracket &mdash; earlier rounds</h3>
+          <p class="playoff-note">Rounds already played. These are odds to win the matchup and escape relegation; winners are safe and losers continue toward the final. Each round reseeds, highest remaining seed against lowest.</p>
           <div id="relegation-bracket" aria-labelledby="relegation-heading"></div>
           <p class="playoff-note">Win odds are conditional on the two teams meeting; chance of meeting shows how often that pairing occurs in the simulations. Future rounds show possible pairings. Lines have no vig and are rounded to the nearest 10. Before the regular season ends, seeds follow your projected standings.</p>
         </section>
@@ -170,8 +179,8 @@
     <p>Free Chee Headquarters &copy; 2024-2026 &bull; The Committee</p>
   </footer>
 
-  <script src="js/data-loader.js?v=ba2f9682d4"></script>
-  <script src="js/playoffs.js?v=384df06002" type="module"></script>
+  <script src="js/data-loader.js?v=eb598cd131"></script>
+  <script src="js/playoffs.js?v=ee9cfa3345" type="module"></script>
   <script src="js/nav-menu.js?v=1c4ce25fc9"></script>
 </body>
 </html>

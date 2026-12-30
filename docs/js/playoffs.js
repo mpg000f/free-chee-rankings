@@ -449,6 +449,16 @@ async function init() {
       }).format(timestamp) : 'timestamp unavailable';
       get('playoff-title-note').textContent = `Championship board saved ${label}. Title lines use this separate snapshot and do not change with your scenario picks.`;
     }
+    // Which postseason round is still being played. The live round leads the
+    // page; rounds already decided stay on it, collapsed, further down.
+    const PLAYOFF_WEEKS = [15, 16, CHAMPIONSHIP_WEEK];
+    const roundComplete = week => {
+      const slate = schedule.postseason.filter(game => game.week === week);
+      return slate.length > 0 && slate.every(game =>
+        Number.isFinite(game.p1) && Number.isFinite(game.p2) && !game.live);
+    };
+    const activePlayoffWeek = PLAYOFF_WEEKS.find(week => !roundComplete(week)) ?? CHAMPIONSHIP_WEEK;
+
     const teamSelect = get('playoff-team');
     const gameSelect = get('playoff-game');
     const personalGames = get('playoff-personal-games');
@@ -606,13 +616,15 @@ async function init() {
       }).join('');
       const seedOf = id => standings.findIndex(team => team.id === id) + 1;
       const teamLabel = id => `<strong>#${seedOf(id)} ${escapeHtml(teams[id].owner)}</strong><small>${escapeHtml(teams[id].name)}</small>`;
-      function renderMatchups(bracket) {
-        const rows = result.matchups.filter(row => row.bracket === bracket);
-        return [15, 16, 17].map(week => {
-          const slate = rows.filter(row => row.week === week).sort((a, b) =>
-            b.meetings - a.meetings || seedOf(a.a) - seedOf(b.a) || seedOf(a.b) - seedOf(b.b));
-          const label = week === 15 ? (bracket === 'championship' ? 'Quarterfinals' : 'First round') :
-            week === 16 ? 'Semifinals' : (bracket === 'championship' ? 'Championship' : 'Last-place game');
+      const roundLabel = (bracket, week) => week === 15
+        ? (bracket === 'championship' ? 'Quarterfinals' : 'First round')
+        : week === 16 ? 'Semifinals'
+        : (bracket === 'championship' ? 'Championship' : 'Relegation final');
+      function matchupTable(bracket, week) {
+          const label = roundLabel(bracket, week);
+          const slate = result.matchups.filter(row => row.bracket === bracket && row.week === week)
+            .sort((a, b) => b.meetings - a.meetings || seedOf(a.a) - seedOf(b.a) || seedOf(a.b) - seedOf(b.b));
+          if (!slate.length) return '';
           const table = `<div class="playoff-table-wrap"><table class="playoff-table playoff-matchup-odds">
             <caption>Week ${week} · ${label}</caption>
             <thead><tr><th scope="col">Matchup</th><th scope="col">Win probability / line</th><th scope="col">Chance of meeting</th></tr></thead>
@@ -621,7 +633,7 @@ async function init() {
               const line = count => americanOdds(Math.round(TRIALS * count / row.meetings));
               const final = schedule.postseason.find(g => g.week === week && [g.o1, g.o2].includes(teams[row.a].owner) && [g.o1, g.o2].includes(teams[row.b].owner) && Number.isFinite(g.p1) && Number.isFinite(g.p2));
               const finalScores = final ? (final.o1 === teams[row.a].owner ? [final.p1, final.p2] : [final.p2, final.p1]) : null;
-              const estimate = !final && week === 15 ? [row.a, row.b].map(id => {
+              const estimate = !final && week === activePlayoffWeek ? [row.a, row.b].map(id => {
                 const owner = teams[id].owner;
                 if (Number.isFinite(schedule.playoffProjections[week]?.[owner])) return 'weekly projection';
                 const game = schedule.postseason.find(g => g.week === week && [g.o1, g.o2].includes(owner));
@@ -634,11 +646,56 @@ async function init() {
                 <span>${(100 * (1 - probability)).toFixed(1)}% / ${line(row.winsB)}</span></td>
                 <td>${percent(row.meetings)}</td></tr>`;
             }).join('')}</tbody></table></div>`;
-          return week === 15 ? table : `<details class="playoff-week"><summary>Week ${week} · ${label} · possible matchups</summary>${table}</details>`;
+          return table;
+      }
+      function renderMatchups(bracket, weeks) {
+        return weeks.map(week => {
+          const table = matchupTable(bracket, week);
+          if (!table) return '';
+          const state = week < activePlayoffWeek ? 'decided' : 'possible matchups';
+          return `<details class="playoff-week"><summary>Week ${week} · ${roundLabel(bracket, week)} · ${state}</summary>${table}</details>`;
         }).join('');
       }
-      get('playoff-bracket').innerHTML = renderMatchups('championship');
-      get('relegation-bracket').innerHTML = renderMatchups('relegation');
+      const earlierWeeks = PLAYOFF_WEEKS.filter(week => week !== activePlayoffWeek);
+      get('playoff-bracket').innerHTML = renderMatchups('championship', earlierWeeks);
+      get('relegation-bracket').innerHTML = renderMatchups('relegation', earlierWeeks);
+
+      // The live round, rendered up top where it belongs.
+      const headline = ['championship', 'relegation']
+        .map(bracket => matchupTable(bracket, activePlayoffWeek)).filter(Boolean).join('');
+      get('playoff-now-bracket').innerHTML = headline;
+      get('playoff-now').hidden = !headline;
+      get('playoff-now-heading').textContent = activePlayoffWeek === CHAMPIONSHIP_WEEK
+        ? 'Championship week' : `Week ${activePlayoffWeek} matchups`;
+      get('playoff-now-note').textContent = activePlayoffWeek === CHAMPIONSHIP_WEEK
+        ? 'The title game and the relegation final. Every round below these two tables is already settled.'
+        : `Week ${activePlayoffWeek} is being played now. Earlier rounds are collapsed further down the page.`;
+
+      // Placement games sit outside both brackets, so the model never prices
+      // them; list them anyway so the week reads complete.
+      const priced = new Set(result.matchups.filter(row => row.week === activePlayoffWeek)
+        .flatMap(row => [teams[row.a].owner, teams[row.b].owner]));
+      const idByOwner = new Map(teams.map((team, id) => [team.owner, id]));
+      const side = (game, n) => {
+        const id = idByOwner.get(game[`o${n}`]);
+        return id === undefined ? escapeHtml(game[`o${n}`]) : `#${seedOf(id)} ${escapeHtml(game[`o${n}`])}`;
+      };
+      const placement = schedule.postseason.filter(game => game.week === activePlayoffWeek
+        && !priced.has(game.o1) && !priced.has(game.o2));
+      get('playoff-now-placement').innerHTML = placement.length
+        ? `<h3 class="playoff-bracket-title">Other Week ${activePlayoffWeek} games</h3>
+           <p class="playoff-note">Placement games. They decide finishing order only, sit outside both brackets, and the model does not price them.</p>
+           <div class="playoff-table-wrap"><table class="playoff-table"><thead><tr>
+             <th scope="col">Game</th><th scope="col">Projected</th><th scope="col">Score so far</th></tr></thead>
+           <tbody>${placement.map(game => {
+             const proj = n => schedule.playoffProjections[activePlayoffWeek]?.[game[`o${n}`]];
+             const projected = [proj(1), proj(2)].every(Number.isFinite)
+               ? `${score(proj(1))}–${score(proj(2))}` : '—';
+             const sofar = game.live ? `${score(game.live.p1)}–${score(game.live.p2)}`
+               : Number.isFinite(game.p1) ? `${score(game.p1)}–${score(game.p2)}` : '—';
+             return `<tr><td>${side(game, 1)} vs. ${side(game, 2)}</td><td>${projected}</td><td>${sofar}</td></tr>`;
+           }).join('')}</tbody></table></div>`
+        : '';
     }
 
     function updatePick(target) {

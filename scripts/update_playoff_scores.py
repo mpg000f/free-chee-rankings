@@ -17,6 +17,9 @@ ROOT = Path(__file__).resolve().parent.parent
 SNAPSHOT = ROOT / "yahoo_data/playoff_snapshot.json"
 TITLE_SNAPSHOT = SNAPSHOT.with_name("championship_snapshot.json")
 LIVE_STATUSES = {"midevent", "inevent"}
+# Fantasy weeks 15-17 are the postseason but are still NFL regular-season
+# weeks, so their kickoffs must count when deciding if a game window is open.
+LAST_FANTASY_WEEK = 17
 
 
 def read_json(path):
@@ -87,10 +90,10 @@ def main():
     now = datetime.now(timezone.utc)
     if args.game_window and not any(
         kickoff - timedelta(hours=1) <= now <= kickoff + timedelta(hours=5)
-        for week, teams in nfl_kickoffs(season).items() if week <= REG_SEASON_LAST_WEEK
+        for week, teams in nfl_kickoffs(season).items() if week <= LAST_FANTASY_WEEK
         for kickoff, _ in teams.values()
     ):
-        print("No regular-season NFL game window.")
+        print("No NFL game window.")
         return
     # Rebuild the title board on every daily pass, not just Tuesdays: an injury
     # designation that lands mid-week otherwise sits in the posted odds for six days.

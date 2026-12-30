@@ -158,12 +158,12 @@
    "owner": "Chris",
    "seasons_played": 5,
    "wins": 36,
-   "losses": 41,
+   "losses": 42,
    "ties": 0,
-   "win_pct": 0.468,
-   "pf": 8540.0,
-   "pa": 8603.0,
-   "ppg": 110.9,
+   "win_pct": 0.462,
+   "pf": 8629.2,
+   "pa": 8703.6,
+   "ppg": 110.6,
    "championships": 0,
    "finals": 0,
    "semis": 1,
@@ -180,7 +180,7 @@
     {
      "opp": "Joey",
      "w": 4,
-     "l": 1,
+     "l": 2,
      "t": 0
     },
     {
@@ -832,13 +832,13 @@
   "Joey": {
    "owner": "Joey",
    "seasons_played": 5,
-   "wins": 34,
+   "wins": 35,
    "losses": 43,
    "ties": 0,
-   "win_pct": 0.442,
-   "pf": 8759.3,
-   "pa": 8726.9,
-   "ppg": 113.8,
+   "win_pct": 0.449,
+   "pf": 8859.9,
+   "pa": 8816.1,
+   "ppg": 113.6,
    "championships": 0,
    "finals": 0,
    "semis": 1,
@@ -907,6 +907,12 @@
      "t": 0
     },
     {
+     "opp": "Chris",
+     "w": 2,
+     "l": 4,
+     "t": 0
+    },
+    {
      "opp": "Gallo",
      "w": 2,
      "l": 4,
@@ -916,12 +922,6 @@
      "opp": "Boyle",
      "w": 1,
      "l": 3,
-     "t": 0
-    },
-    {
-     "opp": "Chris",
-     "w": 1,
-     "l": 4,
      "t": 0
     },
     {
@@ -968,12 +968,12 @@
    "owner": "Justin",
    "seasons_played": 5,
    "wins": 33,
-   "losses": 41,
+   "losses": 42,
    "ties": 0,
-   "win_pct": 0.446,
-   "pf": 8088.0,
-   "pa": 8280.6,
-   "ppg": 109.3,
+   "win_pct": 0.44,
+   "pf": 8168.1,
+   "pa": 8381.1,
+   "ppg": 108.9,
    "championships": 0,
    "finals": 0,
    "semis": 0,
@@ -994,15 +994,15 @@
      "t": 0
     },
     {
-     "opp": "Mitch",
+     "opp": "Paul",
      "w": 4,
      "l": 0,
      "t": 0
     },
     {
-     "opp": "Paul",
+     "opp": "Mitch",
      "w": 4,
-     "l": 0,
+     "l": 1,
      "t": 0
     },
     {
@@ -1501,13 +1501,13 @@
   "Mitch": {
    "owner": "Mitch",
    "seasons_played": 5,
-   "wins": 42,
+   "wins": 43,
    "losses": 38,
    "ties": 0,
-   "win_pct": 0.525,
-   "pf": 8836.2,
-   "pa": 8742.8,
-   "ppg": 110.5,
+   "win_pct": 0.531,
+   "pf": 8936.6,
+   "pa": 8822.9,
+   "ppg": 110.3,
    "championships": 1,
    "finals": 1,
    "semis": 0,
@@ -1613,7 +1613,7 @@
     },
     {
      "opp": "Justin",
-     "w": 0,
+     "w": 1,
      "l": 4,
      "t": 0
     }

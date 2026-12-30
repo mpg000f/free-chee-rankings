@@ -6087,7 +6087,7 @@
    "t1": "Pelosi's Powder",
    "p1": 105.9,
    "o2": "Kevin",
-   "t2": "Tuanigamanuolepola Donny",
+   "t2": "BEST Margarita Recipe",
    "p2": 83.6,
    "consolation": false
   },
@@ -6183,7 +6183,7 @@
    "t1": "The Art of the Deal",
    "p1": 103.48,
    "o2": "Kevin",
-   "t2": "Tuanigamanuolepola Donny",
+   "t2": "BEST Margarita Recipe",
    "p2": 71.84,
    "consolation": false
   },
@@ -6255,7 +6255,7 @@
    "t1": "Charles Dickens",
    "p1": 83.8,
    "o2": "Kevin",
-   "t2": "Tuanigamanuolepola Donny",
+   "t2": "BEST Margarita Recipe",
    "p2": 123.92,
    "consolation": false
   },
@@ -6399,7 +6399,7 @@
    "t1": "Work Ass",
    "p1": 88.2,
    "o2": "Kevin",
-   "t2": "Tuanigamanuolepola Donny",
+   "t2": "BEST Margarita Recipe",
    "p2": 110.54,
    "consolation": false
   },
@@ -6471,7 +6471,7 @@
    "t1": "Stewed C",
    "p1": 131.7,
    "o2": "Kevin",
-   "t2": "Tuanigamanuolepola Donny",
+   "t2": "BEST Margarita Recipe",
    "p2": 135.62,
    "consolation": false
   },
@@ -6543,7 +6543,7 @@
    "t1": "Free Paid",
    "p1": 55.2,
    "o2": "Kevin",
-   "t2": "Tuanigamanuolepola Donny",
+   "t2": "BEST Margarita Recipe",
    "p2": 93.9,
    "consolation": false
   },
@@ -6687,7 +6687,7 @@
    "t1": "Phenom",
    "p1": 125.68,
    "o2": "Kevin",
-   "t2": "Tuanigamanuolepola Donny",
+   "t2": "BEST Margarita Recipe",
    "p2": 138.1,
    "consolation": false
   },
@@ -6783,7 +6783,7 @@
    "t1": "Pigs on the 7th Rank",
    "p1": 136.34,
    "o2": "Kevin",
-   "t2": "Tuanigamanuolepola Donny",
+   "t2": "BEST Margarita Recipe",
    "p2": 90.26,
    "consolation": false
   },
@@ -6807,7 +6807,7 @@
    "t1": "Shough and F#ck",
    "p1": 106.12,
    "o2": "Kevin",
-   "t2": "Tuanigamanuolepola Donny",
+   "t2": "BEST Margarita Recipe",
    "p2": 110.58,
    "consolation": false
   },
@@ -6975,7 +6975,7 @@
    "t1": "Hello Darkness My Old Friend",
    "p1": 113.18,
    "o2": "Kevin",
-   "t2": "Tuanigamanuolepola Donny",
+   "t2": "BEST Margarita Recipe",
    "p2": 116.0,
    "consolation": false
   },
@@ -7071,7 +7071,7 @@
    "t1": "Ginny Sack",
    "p1": 61.46,
    "o2": "Kevin",
-   "t2": "Tuanigamanuolepola Donny",
+   "t2": "BEST Margarita Recipe",
    "p2": 117.54,
    "consolation": false
   },
@@ -7155,7 +7155,7 @@
    "t1": "Healthy as a Fucking Rhino",
    "p1": 148.24,
    "o2": "Kevin",
-   "t2": "Tuanigamanuolepola Donny",
+   "t2": "BEST Margarita Recipe",
    "p2": 156.1,
    "consolation": false
   },
@@ -7239,7 +7239,7 @@
    "t1": "Ger",
    "p1": 121.86,
    "o2": "Kevin",
-   "t2": "Tuanigamanuolepola Donny",
+   "t2": "BEST Margarita Recipe",
    "p2": 113.52,
    "consolation": false
   },
@@ -7275,7 +7275,7 @@
    "t1": "Boone",
    "p1": 145.9,
    "o2": "Kevin",
-   "t2": "Tuanigamanuolepola Donny",
+   "t2": "BEST Margarita Recipe",
    "p2": 138.68,
    "consolation": false
   },
@@ -7449,13 +7449,13 @@
    "playoff": true,
    "bracket": "relegation",
    "round": "Relegation First Round",
-   "o1": "Justin",
-   "t1": "Phenom",
-   "p1": 117.14,
-   "o2": "Sweeney",
-   "t2": "Work Ass",
-   "p2": 124.9,
-   "winner": 2,
+   "o1": "Deez",
+   "t1": "Pigs on the 7th Rank",
+   "p1": 86.96,
+   "o2": "Joey",
+   "t2": "Stewed C",
+   "p2": 84.2,
+   "winner": 1,
    "consolation": true,
    "source": "Final Week 15 league workbook"
   },
@@ -7465,13 +7465,13 @@
    "playoff": true,
    "bracket": "relegation",
    "round": "Relegation First Round",
-   "o1": "Deez",
-   "t1": "Pigs on the 7th Rank",
-   "p1": 86.96,
-   "o2": "Joey",
-   "t2": "Stewed C",
-   "p2": 84.2,
-   "winner": 1,
+   "o1": "Justin",
+   "t1": "Phenom",
+   "p1": 117.14,
+   "o2": "Sweeney",
+   "t2": "Work Ass",
+   "p2": 124.9,
+   "winner": 2,
    "consolation": true,
    "source": "Final Week 15 league workbook"
   },
@@ -7511,7 +7511,7 @@
    "t1": "Nick Wright Barely Legal",
    "p1": 100.42,
    "o2": "Kevin",
-   "t2": "Tuanigamanuolepola Donny",
+   "t2": "BEST Margarita Recipe",
    "p2": 105.62,
    "consolation": false
   },
@@ -7538,6 +7538,38 @@
    "t2": "Hello Darkness My Old Friend",
    "p2": 93.12,
    "consolation": false
+  },
+  {
+   "season": "2026",
+   "week": 16,
+   "playoff": true,
+   "bracket": "relegation",
+   "round": "Relegation semifinal",
+   "o1": "Chris",
+   "t1": "Ginny Sack",
+   "p1": 89.2,
+   "o2": "Joey",
+   "t2": "Stewed C",
+   "p2": 100.62,
+   "winner": 2,
+   "consolation": true,
+   "source": "Final Week 16 league workbook"
+  },
+  {
+   "season": "2026",
+   "week": 16,
+   "playoff": true,
+   "bracket": "relegation",
+   "round": "Relegation semifinal",
+   "o1": "Justin",
+   "t1": "Phenom",
+   "p1": 80.16,
+   "o2": "Mitch",
+   "t2": "Charles Dickens",
+   "p2": 100.46,
+   "winner": 2,
+   "consolation": true,
+   "source": "Final Week 16 league workbook"
   }
  ],
  "upcoming": [
@@ -7548,7 +7580,7 @@
    "o1": "TJ",
    "t1": "Boone",
    "o2": "Kevin",
-   "t2": "Tuanigamanuolepola Donny"
+   "t2": "BEST Margarita Recipe"
   },
   {
    "season": "2026",
